@@ -1,6 +1,6 @@
 {
   "date": "2026-05-21",
-  "updated_at": "2026-11-30T19:03",
+  "updated_at": "2026-11-30T19:32",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -2447,54 +2447,6 @@
       ]
     },
     {
-      "name": "BENEFICIAMENTO  MILHO",
-      "horas": 0.8333,
-      "horas_disponiveis": 22.0,
-      "falhas": 2,
-      "por_turno": {
-        "1": {
-          "horas": 0.1667,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.6667,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-21",
-          "inicio": "07:10",
-          "fim": "07:20",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "",
-          "tag": "30136",
-          "componente": "MOTOR ELETRICO DO TRITURADOR DE PALHA E SABUGO 001"
-        },
-        {
-          "data": "2026-05-21",
-          "inicio": "23:12",
-          "fim": "23:52",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.6667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "",
-          "tag": "30138",
-          "componente": "REDUTOR DA ROSCA DE ALIMENTACAO DO TRITURADOR 001"
-        }
-      ]
-    },
-    {
       "name": "60L1",
       "horas": 0.3667,
       "horas_disponiveis": 22.0,
@@ -2703,14 +2655,14 @@
       "3": 5.3833
     },
     "Elétrica": {
-      "1": 2.5833,
+      "1": 2.4167,
       "2": 1.5333,
       "3": 2.5333
     },
     "Mecânica": {
       "1": 0.9167,
       "2": 5.4833,
-      "3": 3.6
+      "3": 2.9333
     }
   },
   "top_falhas": [
@@ -4361,73 +4313,6 @@
       ]
     },
     {
-      "tag": "INK03",
-      "componente": "INKJET MESPACK C",
-      "equipamento": "MESPACK C",
-      "falhas": 4,
-      "horas": 0.9667,
-      "por_turno": {
-        "1": {
-          "horas": 0.6167,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.35,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-21",
-          "inicio": "09:22",
-          "fim": "09:49",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.45,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "Limpeza do canhão do Inkjet e limpeza da eletroválvula."
-        },
-        {
-          "data": "2026-05-21",
-          "inicio": "12:10",
-          "fim": "12:20",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "Alinhamento do jato do canhão do Inkjet."
-        },
-        {
-          "data": "2026-05-21",
-          "inicio": "16:30",
-          "fim": "16:44",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.2333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "limpeza do canhão do Inkjet e ajuste no Inkjet "
-        },
-        {
-          "data": "2026-05-21",
-          "inicio": "19:05",
-          "fim": "19:12",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1167,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "troca da impressora "
-        }
-      ]
-    },
-    {
       "tag": "20572",
       "componente": "SISTEMA DE DOSAGEM BICOS MESPACK E",
       "equipamento": "MESPACK E",
@@ -4495,6 +4380,129 @@
       ]
     },
     {
+      "tag": "INK03",
+      "componente": "INKJET MESPACK C",
+      "equipamento": "MESPACK C",
+      "falhas": 4,
+      "horas": 0.9667,
+      "por_turno": {
+        "1": {
+          "horas": 0.6167,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.35,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-21",
+          "inicio": "09:22",
+          "fim": "09:49",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.45,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "Limpeza do canhão do Inkjet e limpeza da eletroválvula."
+        },
+        {
+          "data": "2026-05-21",
+          "inicio": "12:10",
+          "fim": "12:20",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "Alinhamento do jato do canhão do Inkjet."
+        },
+        {
+          "data": "2026-05-21",
+          "inicio": "16:30",
+          "fim": "16:44",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "limpeza do canhão do Inkjet e ajuste no Inkjet "
+        },
+        {
+          "data": "2026-05-21",
+          "inicio": "19:05",
+          "fim": "19:12",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "troca da impressora "
+        }
+      ]
+    },
+    {
+      "tag": "31404",
+      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 3,
+      "horas": 0.3167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.3167,
+          "falhas": 3
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-21",
+          "inicio": "18:36",
+          "fim": "18:41",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "TROCA DE VENTOSAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-21",
+          "inicio": "19:31",
+          "fim": "19:37",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE DE VENTOSAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-21",
+          "inicio": "19:50",
+          "fim": "19:58",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "AJUSTE DE VENTOSAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "31319",
       "componente": "SISTEMA DE DOSAGEM BICOS MESPACK F",
       "equipamento": "MESPACK F",
@@ -4551,113 +4559,57 @@
       ]
     },
     {
-      "tag": "MECANICA01",
-      "componente": "AGUARDANDO MECANICO",
+      "tag": "32285",
+      "componente": "MOTOR 01 DE TRACIONAMENTO DAS CORREIAS FECH ATOMATADOS",
       "equipamento": "MESPACK F",
       "falhas": 3,
-      "horas": 0.1667,
+      "horas": 3.7333,
       "por_turno": {
         "1": {
           "horas": 0.0,
           "falhas": 0
         },
         "2": {
-          "horas": 0.0667,
-          "falhas": 1
+          "horas": 0.0,
+          "falhas": 0
         },
         "3": {
-          "horas": 0.1,
-          "falhas": 2
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-21",
-          "inicio": "03:12",
-          "fim": "03:15",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-21",
-          "inicio": "20:16",
-          "fim": "20:20",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-21",
-          "inicio": "23:17",
-          "fim": "23:20",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "31404",
-      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R2",
-      "equipamento": "MESPACK R2",
-      "falhas": 3,
-      "horas": 0.3167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.3167,
+          "horas": 3.7333,
           "falhas": 3
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
         }
       },
       "ocorrencias": [
         {
           "data": "2026-05-21",
-          "inicio": "18:36",
-          "fim": "18:41",
-          "turno": 2,
-          "departamento": "Mecânica",
+          "inicio": "00:12",
+          "fim": "01:28",
+          "turno": 3,
+          "departamento": "Elétrica",
           "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "TROCA DE VENTOSAS",
+          "horas": 1.2667,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": ""
         },
         {
           "data": "2026-05-21",
-          "inicio": "19:31",
-          "fim": "19:37",
-          "turno": 2,
-          "departamento": "Mecânica",
+          "inicio": "00:12",
+          "fim": "01:28",
+          "turno": 3,
+          "departamento": "Elétrica",
           "falhas": 1,
-          "horas": 0.1,
-          "motivo": "AJUSTE DE VENTOSAS",
+          "horas": 1.2667,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": ""
         },
         {
           "data": "2026-05-21",
-          "inicio": "19:50",
-          "fim": "19:58",
-          "turno": 2,
-          "departamento": "Mecânica",
+          "inicio": "00:15",
+          "fim": "01:27",
+          "turno": 3,
+          "departamento": "Automação",
           "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "AJUSTE DE VENTOSAS",
+          "horas": 1.2,
+          "motivo": "ESTEIRÃO PARADO (AUTOMAÇÃO)",
           "obs": ""
         }
       ]
@@ -6435,40 +6387,6 @@
       ]
     },
     {
-      "tag": "30138",
-      "componente": "REDUTOR DA ROSCA DE ALIMENTACAO DO TRITURADOR 001",
-      "equipamento": "BENEFICIAMENTO  MILHO",
-      "falhas": 1,
-      "horas": 0.6667,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.6667,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-21",
-          "inicio": "23:12",
-          "fim": "23:52",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.6667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": ""
-        }
-      ]
-    },
-    {
       "tag": "20572",
       "componente": "SISTEMA DE DOSAGEM BICOS MESPACK E",
       "equipamento": "MESPACK E",
@@ -6691,6 +6609,62 @@
           "obs": "polimento da placa 3 e 4 "
         }
       ]
+    },
+    {
+      "tag": "31319",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK F",
+      "equipamento": "MESPACK F",
+      "falhas": 3,
+      "horas": 0.4167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.4167,
+          "falhas": 3
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-21",
+          "inicio": "15:32",
+          "fim": "15:39",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-21",
+          "inicio": "15:48",
+          "fim": "15:56",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-21",
+          "inicio": "16:25",
+          "fim": "16:35",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "TROCA DE BICO",
+          "obs": ""
+        }
+      ]
     }
   ],
   "evolucao_mensal": [
@@ -6704,7 +6678,7 @@
     },
     {
       "mes": "maio",
-      "falhas": 3041
+      "falhas": 3032
     },
     {
       "mes": "junho",
@@ -6734,22 +6708,22 @@
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 286.0,
-      "horas_paradas": 29.8667,
-      "disponibilidade_pct": 89.5571,
-      "indisponibilidade_pct": 10.4429
+      "horas_paradas": 29.0333,
+      "disponibilidade_pct": 89.8485,
+      "indisponibilidade_pct": 10.1515
     },
     "departamentos": {
       "Elétrica": {
         "horas_disponiveis": 286.0,
-        "horas_paradas": 6.65,
-        "disponibilidade_pct": 97.6748,
-        "indisponibilidade_pct": 2.3252
+        "horas_paradas": 6.4833,
+        "disponibilidade_pct": 97.7331,
+        "indisponibilidade_pct": 2.2669
       },
       "Mecânica": {
         "horas_disponiveis": 286.0,
-        "horas_paradas": 10.0,
-        "disponibilidade_pct": 96.5035,
-        "indisponibilidade_pct": 3.4965
+        "horas_paradas": 9.3333,
+        "disponibilidade_pct": 96.7366,
+        "indisponibilidade_pct": 3.2634
       },
       "Automação": {
         "horas_disponiveis": 88.0,
@@ -6763,12 +6737,12 @@
     "mes": "maio",
     "ano": 2026,
     "ate": "2026-05-21",
-    "falhas": 2156,
-    "horas_paradas": 390.5353,
+    "falhas": 2147,
+    "horas_paradas": 385.1519,
     "horas_disponiveis": 4576.0,
-    "mtbf_min": 116.4786,
-    "disponibilidade_pct": 91.4656,
-    "indisponibilidade_pct": 8.5344,
+    "mtbf_min": 117.1173,
+    "disponibilidade_pct": 91.5832,
+    "indisponibilidade_pct": 8.4168,
     "meta_mtbf": 300,
     "status": "abaixo"
   }

@@ -1,6 +1,6 @@
 {
   "date": "2026-05-11",
-  "updated_at": "2026-11-30T19:02",
+  "updated_at": "2026-11-30T19:32",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1758,54 +1758,6 @@
       ]
     },
     {
-      "name": "BENEFICIAMENTO  MILHO",
-      "horas": 1.2,
-      "horas_disponiveis": 22.0,
-      "falhas": 2,
-      "por_turno": {
-        "1": {
-          "horas": 1.2,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-11",
-          "inicio": "07:40",
-          "fim": "08:41",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 1.0167,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "queimou o motor da esteira   q vai por picador ",
-          "tag": "30116",
-          "componente": "MOTOR ELETRICO DA ESTEIRA DE RETORNO DE SABUGO / PALHA"
-        },
-        {
-          "data": "2026-05-11",
-          "inicio": "11:08",
-          "fim": "11:19",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1833,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "desarmou o picador número 2",
-          "tag": "30136",
-          "componente": "MOTOR ELETRICO DO TRITURADOR DE PALHA E SABUGO 001"
-        }
-      ]
-    },
-    {
       "name": "MESPACK C",
       "horas": 0.45,
       "horas_disponiveis": 22.0,
@@ -2070,7 +2022,7 @@
       "3": 1.7333
     },
     "Elétrica": {
-      "1": 2.75,
+      "1": 1.55,
       "2": 0.7167,
       "3": 2.7167
     },
@@ -3056,73 +3008,6 @@
       ]
     },
     {
-      "tag": "30433",
-      "componente": "CABEÇOTE SUPERIOR 60L1",
-      "equipamento": "60L1",
-      "falhas": 4,
-      "horas": 0.4167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.4167,
-          "falhas": 4
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-11",
-          "inicio": "17:14",
-          "fim": "17:17",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa 6"
-        },
-        {
-          "data": "2026-05-11",
-          "inicio": "20:39",
-          "fim": "20:49",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa\n"
-        },
-        {
-          "data": "2026-05-11",
-          "inicio": "20:50",
-          "fim": "20:55",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "lata virada"
-        },
-        {
-          "data": "2026-05-11",
-          "inicio": "20:58",
-          "fim": "21:05",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1167,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento "
-        }
-      ]
-    },
-    {
       "tag": "30463",
       "componente": "CABEÇOTE SUPERIOR 60L2",
       "equipamento": "60l2",
@@ -3190,58 +3075,69 @@
       ]
     },
     {
-      "tag": "MP07",
-      "componente": "MESPACK F",
-      "equipamento": "MESPACK F",
-      "falhas": 3,
-      "horas": 0.35,
+      "tag": "30433",
+      "componente": "CABEÇOTE SUPERIOR 60L1",
+      "equipamento": "60L1",
+      "falhas": 4,
+      "horas": 0.4167,
       "por_turno": {
         "1": {
           "horas": 0.0,
           "falhas": 0
         },
         "2": {
-          "horas": 0.2833,
-          "falhas": 2
+          "horas": 0.4167,
+          "falhas": 4
         },
         "3": {
-          "horas": 0.0667,
-          "falhas": 1
+          "horas": 0.0,
+          "falhas": 0
         }
       },
       "ocorrencias": [
         {
           "data": "2026-05-11",
-          "inicio": "03:02",
-          "fim": "03:06",
-          "turno": 3,
-          "departamento": "Elétrica",
+          "inicio": "17:14",
+          "fim": "17:17",
+          "turno": 2,
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "falha no sensor de segurança "
+          "horas": 0.05,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa 6"
         },
         {
           "data": "2026-05-11",
-          "inicio": "14:51",
-          "fim": "14:53",
+          "inicio": "20:39",
+          "fim": "20:49",
           "turno": 2,
-          "departamento": "Elétrica",
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "alarma das portas"
+          "horas": 0.1667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa\n"
         },
         {
           "data": "2026-05-11",
-          "inicio": "21:15",
-          "fim": "21:30",
+          "inicio": "20:50",
+          "fim": "20:55",
           "turno": 2,
-          "departamento": "Elétrica",
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.25,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "alarme das portas "
+          "horas": 0.0833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "lata virada"
+        },
+        {
+          "data": "2026-05-11",
+          "inicio": "20:58",
+          "fim": "21:05",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento "
         }
       ]
     },
@@ -3358,10 +3254,10 @@
       ]
     },
     {
-      "tag": "INK07",
-      "componente": "INKJET MESPACK R1",
-      "equipamento": "MESPACK R1",
-      "falhas": 2,
+      "tag": "MP07",
+      "componente": "MESPACK F",
+      "equipamento": "MESPACK F",
+      "falhas": 3,
       "horas": 0.35,
       "por_turno": {
         "1": {
@@ -3369,36 +3265,92 @@
           "falhas": 0
         },
         "2": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.2833,
+          "falhas": 2
         },
         "3": {
-          "horas": 0.35,
-          "falhas": 2
+          "horas": 0.0667,
+          "falhas": 1
         }
       },
       "ocorrencias": [
         {
           "data": "2026-05-11",
-          "inicio": "00:30",
-          "fim": "00:43",
+          "inicio": "03:02",
+          "fim": "03:06",
           "turno": 3,
           "departamento": "Elétrica",
           "falhas": 1,
-          "horas": 0.2167,
+          "horas": 0.0667,
           "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "calibragem da fotocélula do inkijet "
+          "obs": "falha no sensor de segurança "
         },
         {
           "data": "2026-05-11",
-          "inicio": "00:52",
-          "fim": "01:00",
-          "turno": 3,
+          "inicio": "14:51",
+          "fim": "14:53",
+          "turno": 2,
           "departamento": "Elétrica",
           "falhas": 1,
-          "horas": 0.1333,
+          "horas": 0.0333,
           "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "calibragem da fotocélula do inkijet "
+          "obs": "alarma das portas"
+        },
+        {
+          "data": "2026-05-11",
+          "inicio": "21:15",
+          "fim": "21:30",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.25,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "alarme das portas "
+        }
+      ]
+    },
+    {
+      "tag": "RB09",
+      "componente": "ROBO  EMPILHADOR DE BANDEJA VEGETAIS",
+      "equipamento": "MESPACK R2",
+      "falhas": 2,
+      "horas": 0.1167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0833,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0333,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-11",
+          "inicio": "12:38",
+          "fim": "12:43",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "FALHA DO EMPILHADOR E DESEMPILHADOR",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-11",
+          "inicio": "15:24",
+          "fim": "15:26",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "ROBO EMPILHADOR EM FALHA",
+          "obs": ""
         }
       ]
     }
@@ -3932,51 +3884,6 @@
           "horas": 0.0667,
           "motivo": "ESTEIRÃO PARADO (AUTOMAÇÃO)",
           "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "30116",
-      "componente": "MOTOR ELETRICO DA ESTEIRA DE RETORNO DE SABUGO / PALHA",
-      "equipamento": "60l2",
-      "falhas": 2,
-      "horas": 1.6333,
-      "por_turno": {
-        "1": {
-          "horas": 1.6333,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-11",
-          "inicio": "07:40",
-          "fim": "08:41",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 1.0167,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "queimou o motor da esteira   q vai por picador "
-        },
-        {
-          "data": "2026-05-11",
-          "inicio": "08:03",
-          "fim": "08:40",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.6167,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "manutenção na despalhadeira"
         }
       ]
     },
@@ -4516,6 +4423,40 @@
       ]
     },
     {
+      "tag": "30116",
+      "componente": "MOTOR ELETRICO DA ESTEIRA DE RETORNO DE SABUGO / PALHA",
+      "equipamento": "60l2",
+      "falhas": 1,
+      "horas": 0.6167,
+      "por_turno": {
+        "1": {
+          "horas": 0.6167,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-11",
+          "inicio": "08:03",
+          "fim": "08:40",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.6167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "manutenção na despalhadeira"
+        }
+      ]
+    },
+    {
       "tag": "20556",
       "componente": "CONJUNTO DESBOBINADOR MESPACK E ",
       "equipamento": "MESPACK E",
@@ -4795,7 +4736,7 @@
     },
     {
       "mes": "maio",
-      "falhas": 3041
+      "falhas": 3032
     },
     {
       "mes": "junho",
@@ -4825,16 +4766,16 @@
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 286.0,
-      "horas_paradas": 24.35,
-      "disponibilidade_pct": 91.486,
-      "indisponibilidade_pct": 8.514
+      "horas_paradas": 23.15,
+      "disponibilidade_pct": 91.9056,
+      "indisponibilidade_pct": 8.0944
     },
     "departamentos": {
       "Elétrica": {
         "horas_disponiveis": 286.0,
-        "horas_paradas": 6.1833,
-        "disponibilidade_pct": 97.838,
-        "indisponibilidade_pct": 2.162
+        "horas_paradas": 4.9833,
+        "disponibilidade_pct": 98.2576,
+        "indisponibilidade_pct": 1.7424
       },
       "Mecânica": {
         "horas_disponiveis": 286.0,
@@ -4854,12 +4795,12 @@
     "mes": "maio",
     "ano": 2026,
     "ate": "2026-05-11",
-    "falhas": 880,
-    "horas_paradas": 164.895,
+    "falhas": 876,
+    "horas_paradas": 163.2283,
     "horas_disponiveis": 2002.0,
-    "mtbf_min": 125.2572,
-    "disponibilidade_pct": 91.7635,
-    "indisponibilidade_pct": 8.2365,
+    "mtbf_min": 125.9433,
+    "disponibilidade_pct": 91.8467,
+    "indisponibilidade_pct": 8.1533,
     "meta_mtbf": 300,
     "status": "abaixo"
   }

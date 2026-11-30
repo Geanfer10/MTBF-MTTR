@@ -1,6 +1,6 @@
 {
   "date": "2026-05-14",
-  "updated_at": "2026-11-30T19:03",
+  "updated_at": "2026-11-30T19:32",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -2139,54 +2139,6 @@
       ]
     },
     {
-      "name": "BENEFICIAMENTO  MILHO",
-      "horas": 0.75,
-      "horas_disponiveis": 22.0,
-      "falhas": 2,
-      "por_turno": {
-        "1": {
-          "horas": 0.75,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-14",
-          "inicio": "09:19",
-          "fim": "09:55",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.6,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "manutenção na esteira a joga a palha para casamba ",
-          "tag": "30.94",
-          "componente": " REDUTOR DA ESTEIRA DE RETORNO DE MILHO COM PALHA"
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "14:16",
-          "fim": "14:25",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.15,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "desarmou o picador número 2",
-          "tag": "30136",
-          "componente": "MOTOR ELETRICO DO TRITURADOR DE PALHA E SABUGO 001"
-        }
-      ]
-    },
-    {
       "name": "MESPACK A",
       "horas": 0.4833,
       "horas_disponiveis": 22.0,
@@ -2242,12 +2194,12 @@
       "3": 2.5167
     },
     "Elétrica": {
-      "1": 3.75,
+      "1": 3.6,
       "2": 2.0667,
       "3": 0.4167
     },
     "Mecânica": {
-      "1": 2.8167,
+      "1": 2.2167,
       "2": 4.1833,
       "3": 3.25
     }
@@ -3326,84 +3278,6 @@
       ]
     },
     {
-      "tag": "20567",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK E ",
-      "equipamento": "MESPACK E",
-      "falhas": 5,
-      "horas": 0.9167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.8667,
-          "falhas": 4
-        },
-        "3": {
-          "horas": 0.05,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-14",
-          "inicio": "03:33",
-          "fim": "03:36",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "15:08",
-          "fim": "15:12",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "TROCA DE PINÇAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "19:05",
-          "fim": "19:31",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.4333,
-          "motivo": "TROCA DE PINÇAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "20:11",
-          "fim": "20:28",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.2833,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "21:53",
-          "fim": "21:58",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        }
-      ]
-    },
-    {
       "tag": "RL01",
       "componente": " ROTULADEIRA TOPDONW",
       "equipamento": "ENCHEDEIRA TOP DOWN",
@@ -3560,6 +3434,151 @@
       ]
     },
     {
+      "tag": "20567",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK E ",
+      "equipamento": "MESPACK E",
+      "falhas": 5,
+      "horas": 0.9167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.8667,
+          "falhas": 4
+        },
+        "3": {
+          "horas": 0.05,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-14",
+          "inicio": "03:33",
+          "fim": "03:36",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "15:08",
+          "fim": "15:12",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "TROCA DE PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "19:05",
+          "fim": "19:31",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.4333,
+          "motivo": "TROCA DE PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "20:11",
+          "fim": "20:28",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2833,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "21:53",
+          "fim": "21:58",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "31198",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R1",
+      "equipamento": "MESPACK R1",
+      "falhas": 4,
+      "horas": 0.4,
+      "por_turno": {
+        "1": {
+          "horas": 0.1167,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.1833,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.1,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-14",
+          "inicio": "04:55",
+          "fim": "05:01",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "08:36",
+          "fim": "08:38",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "13:50",
+          "fim": "13:55",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "22:24",
+          "fim": "22:35",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "20556",
       "componente": "CONJUNTO DESBOBINADOR MESPACK E ",
       "equipamento": "MESPACK E",
@@ -3694,125 +3713,58 @@
       ]
     },
     {
-      "tag": "31198",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R1",
+      "tag": "FEL01",
+      "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
       "equipamento": "MESPACK R1",
-      "falhas": 4,
-      "horas": 0.4,
-      "por_turno": {
-        "1": {
-          "horas": 0.1167,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.1833,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.1,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-14",
-          "inicio": "04:55",
-          "fim": "05:01",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1,
-          "motivo": "AJUSTE NO BICO DE DOSAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "08:36",
-          "fim": "08:38",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "BICO DOSADOR ENTUPIDO",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "13:50",
-          "fim": "13:55",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "AJUSTE NO BICO DE DOSAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-14",
-          "inicio": "22:24",
-          "fim": "22:35",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "20390",
-      "componente": "LIMITADOR DE FRASCOS ROTULADEIRA TOPDOWN",
-      "equipamento": "ENCHEDEIRA TOP DOWN",
       "falhas": 3,
       "horas": 0.2833,
       "por_turno": {
         "1": {
-          "horas": 0.2833,
-          "falhas": 3
+          "horas": 0.0,
+          "falhas": 0
         },
         "2": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.1,
+          "falhas": 1
         },
         "3": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.1833,
+          "falhas": 2
         }
       },
       "ocorrencias": [
         {
           "data": "2026-05-14",
-          "inicio": "10:21",
-          "fim": "10:25",
-          "turno": 1,
-          "departamento": "Mecânica",
+          "inicio": "01:35",
+          "fim": "01:41",
+          "turno": 3,
+          "departamento": "Automação",
           "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste na seladora de caixas "
+          "horas": 0.1,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
         },
         {
           "data": "2026-05-14",
-          "inicio": "12:50",
-          "fim": "12:54",
-          "turno": 1,
-          "departamento": "Mecânica",
+          "inicio": "01:40",
+          "fim": "01:45",
+          "turno": 3,
+          "departamento": "Automação",
           "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste na seladora "
+          "horas": 0.0833,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
         },
         {
           "data": "2026-05-14",
-          "inicio": "14:00",
-          "fim": "14:09",
-          "turno": 1,
-          "departamento": "Mecânica",
+          "inicio": "21:20",
+          "fim": "21:26",
+          "turno": 2,
+          "departamento": "Automação",
           "falhas": 1,
-          "horas": 0.15,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste na seladora "
+          "horas": 0.1,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
         }
       ]
     }
@@ -5295,40 +5247,6 @@
       ]
     },
     {
-      "tag": "30.94",
-      "componente": " REDUTOR DA ESTEIRA DE RETORNO DE MILHO COM PALHA",
-      "equipamento": "BENEFICIAMENTO  MILHO",
-      "falhas": 1,
-      "horas": 0.6,
-      "por_turno": {
-        "1": {
-          "horas": 0.6,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-14",
-          "inicio": "09:19",
-          "fim": "09:55",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.6,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "manutenção na esteira a joga a palha para casamba "
-        }
-      ]
-    },
-    {
       "tag": "31194",
       "componente": "CONJUNTO CARRO MOVEL MESPACK R1",
       "equipamento": "MESPACK R1",
@@ -5405,6 +5323,51 @@
           "obs": ""
         }
       ]
+    },
+    {
+      "tag": "20492",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK A",
+      "equipamento": "MESPACK A",
+      "falhas": 2,
+      "horas": 0.4833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.4833,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-14",
+          "inicio": "17:04",
+          "fim": "17:11",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-14",
+          "inicio": "19:11",
+          "fim": "19:33",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.3667,
+          "motivo": "TROCA DE BICO",
+          "obs": ""
+        }
+      ]
     }
   ],
   "evolucao_mensal": [
@@ -5418,7 +5381,7 @@
     },
     {
       "mes": "maio",
-      "falhas": 3041
+      "falhas": 3032
     },
     {
       "mes": "junho",
@@ -5448,22 +5411,22 @@
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 286.0,
-      "horas_paradas": 25.05,
-      "disponibilidade_pct": 91.2413,
-      "indisponibilidade_pct": 8.7587
+      "horas_paradas": 24.3,
+      "disponibilidade_pct": 91.5035,
+      "indisponibilidade_pct": 8.4965
     },
     "departamentos": {
       "Elétrica": {
         "horas_disponiveis": 286.0,
-        "horas_paradas": 6.2333,
-        "disponibilidade_pct": 97.8205,
-        "indisponibilidade_pct": 2.1795
+        "horas_paradas": 6.0833,
+        "disponibilidade_pct": 97.873,
+        "indisponibilidade_pct": 2.127
       },
       "Mecânica": {
         "horas_disponiveis": 286.0,
-        "horas_paradas": 10.25,
-        "disponibilidade_pct": 96.4161,
-        "indisponibilidade_pct": 3.5839
+        "horas_paradas": 9.65,
+        "disponibilidade_pct": 96.6259,
+        "indisponibilidade_pct": 3.3741
       },
       "Automação": {
         "horas_disponiveis": 88.0,
@@ -5477,12 +5440,12 @@
     "mes": "maio",
     "ano": 2026,
     "ate": "2026-05-14",
-    "falhas": 1323,
-    "horas_paradas": 237.8428,
+    "falhas": 1317,
+    "horas_paradas": 235.4261,
     "horas_disponiveis": 2860.0,
-    "mtbf_min": 118.9187,
-    "disponibilidade_pct": 91.6838,
-    "indisponibilidade_pct": 8.3162,
+    "mtbf_min": 119.5706,
+    "disponibilidade_pct": 91.7683,
+    "indisponibilidade_pct": 8.2317,
     "meta_mtbf": 300,
     "status": "abaixo"
   }

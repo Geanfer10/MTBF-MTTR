@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "updated_at": "2026-11-30T19:03",
+  "updated_at": "2026-11-30T19:33",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1223,8 +1223,8 @@
           "horas": 0.1,
           "motivo": "AGUARDANDO MECÂNICO",
           "obs": "",
-          "tag": "",
-          "componente": "AGUARDANDO MECÂNICO"
+          "tag": "MECANICA01",
+          "componente": "AGUARDANDO MECANICO"
         },
         {
           "data": "2026-11-27",
@@ -1236,8 +1236,8 @@
           "horas": 0.1667,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "Ajuste de recravadeira.",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
         },
         {
           "data": "2026-11-27",
@@ -1249,8 +1249,8 @@
           "horas": 0.1333,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "ajustes no cabeçote 2",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
         },
         {
           "data": "2026-11-27",
@@ -1262,8 +1262,8 @@
           "horas": 0.15,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "polimento da placa 6 e 2",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
         },
         {
           "data": "2026-11-27",
@@ -1275,8 +1275,8 @@
           "horas": 0.05,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "polimento placa 2",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
         },
         {
           "data": "2026-11-27",
@@ -1288,8 +1288,8 @@
           "horas": 0.05,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "polimento placa 6",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
         },
         {
           "data": "2026-11-27",
@@ -1301,8 +1301,8 @@
           "horas": 0.2167,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "polimento placa 2,4 e 6",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
         }
       ]
     },
@@ -1484,8 +1484,8 @@
           "horas": 0.05,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "polimento no cabeçote 2",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
         },
         {
           "data": "2026-11-27",
@@ -1497,8 +1497,8 @@
           "horas": 0.15,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "soldando pistao do despaletizador ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30833",
+          "componente": "ELEVADOR MAGNETICO DESPALETIZADOR LINHA 60L1"
         },
         {
           "data": "2026-11-27",
@@ -1510,8 +1510,8 @@
           "horas": 0.1167,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "polimento cabeçote 1",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
         }
       ]
     },
@@ -1568,8 +1568,414 @@
       "3": 4.4
     }
   },
-  "top_falhas": [],
-  "parada_componentes": [],
+  "top_falhas": [
+    {
+      "tag": "30463",
+      "componente": "CABEÇOTE SUPERIOR 60L2",
+      "equipamento": "60l2",
+      "falhas": 6,
+      "horas": 0.7667,
+      "por_turno": {
+        "1": {
+          "horas": 0.2833,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.3167,
+          "falhas": 3
+        },
+        "3": {
+          "horas": 0.1667,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "05:36",
+          "fim": "05:46",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Ajuste de recravadeira."
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "09:07",
+          "fim": "09:15",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajustes no cabeçote 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "09:28",
+          "fim": "09:37",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa 6 e 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "17:48",
+          "fim": "17:51",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento placa 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "18:27",
+          "fim": "18:30",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento placa 6"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "18:45",
+          "fim": "18:58",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento placa 2,4 e 6"
+        }
+      ]
+    },
+    {
+      "tag": "30433",
+      "componente": "CABEÇOTE SUPERIOR 60L1",
+      "equipamento": "60L1",
+      "falhas": 2,
+      "horas": 0.1667,
+      "por_turno": {
+        "1": {
+          "horas": 0.05,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.1167,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "08:59",
+          "fim": "09:02",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento no cabeçote 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "18:27",
+          "fim": "18:34",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento cabeçote 1"
+        }
+      ]
+    },
+    {
+      "tag": "30833",
+      "componente": "ELEVADOR MAGNETICO DESPALETIZADOR LINHA 60L1",
+      "equipamento": "60L1",
+      "falhas": 1,
+      "horas": 0.15,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.15,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "16:50",
+          "fim": "16:59",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "soldando pistao do despaletizador "
+        }
+      ]
+    },
+    {
+      "tag": "MECANICA01",
+      "componente": "AGUARDANDO MECANICO",
+      "equipamento": "60l2",
+      "falhas": 1,
+      "horas": 0.1,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.1,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "05:30",
+          "fim": "05:36",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": ""
+        }
+      ]
+    }
+  ],
+  "parada_componentes": [
+    {
+      "tag": "30463",
+      "componente": "CABEÇOTE SUPERIOR 60L2",
+      "equipamento": "60l2",
+      "falhas": 6,
+      "horas": 0.7667,
+      "por_turno": {
+        "1": {
+          "horas": 0.2833,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.3167,
+          "falhas": 3
+        },
+        "3": {
+          "horas": 0.1667,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "05:36",
+          "fim": "05:46",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Ajuste de recravadeira."
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "09:07",
+          "fim": "09:15",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajustes no cabeçote 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "09:28",
+          "fim": "09:37",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa 6 e 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "17:48",
+          "fim": "17:51",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento placa 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "18:27",
+          "fim": "18:30",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento placa 6"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "18:45",
+          "fim": "18:58",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento placa 2,4 e 6"
+        }
+      ]
+    },
+    {
+      "tag": "30433",
+      "componente": "CABEÇOTE SUPERIOR 60L1",
+      "equipamento": "60L1",
+      "falhas": 2,
+      "horas": 0.1667,
+      "por_turno": {
+        "1": {
+          "horas": 0.05,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.1167,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "08:59",
+          "fim": "09:02",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento no cabeçote 2"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "18:27",
+          "fim": "18:34",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento cabeçote 1"
+        }
+      ]
+    },
+    {
+      "tag": "30833",
+      "componente": "ELEVADOR MAGNETICO DESPALETIZADOR LINHA 60L1",
+      "equipamento": "60L1",
+      "falhas": 1,
+      "horas": 0.15,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.15,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "16:50",
+          "fim": "16:59",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "soldando pistao do despaletizador "
+        }
+      ]
+    },
+    {
+      "tag": "MECANICA01",
+      "componente": "AGUARDANDO MECANICO",
+      "equipamento": "60l2",
+      "falhas": 1,
+      "horas": 0.1,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.1,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "05:30",
+          "fim": "05:36",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": ""
+        }
+      ]
+    }
+  ],
   "evolucao_mensal": [
     {
       "mes": "março",
@@ -1581,7 +1987,7 @@
     },
     {
       "mes": "maio",
-      "falhas": 3041
+      "falhas": 3032
     },
     {
       "mes": "junho",

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-30T19:03",
+  "updated_at": "2026-11-30T19:33",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1487,8 +1487,8 @@
           "horas": 0.45,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "ajuste na placa de saída da 4 kilos ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "30777",
+          "componente": "CABEÇOTE SUPERIOR MOCOCA M3"
         },
         {
           "data": "2026-11-29",
@@ -1500,8 +1500,8 @@
           "horas": 1.75,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "painel hv desarmou",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "20659",
+          "componente": "PAINEL DE OPERAÇÃO - ENCHEDEIRA 3100/4KG"
         }
       ]
     },
@@ -1719,8 +1719,146 @@
       "3": 13.7833
     }
   },
-  "top_falhas": [],
-  "parada_componentes": [],
+  "top_falhas": [
+    {
+      "tag": "20659",
+      "componente": "PAINEL DE OPERAÇÃO - ENCHEDEIRA 3100/4KG",
+      "equipamento": "ENCHEDEIRA COPO/LATA",
+      "falhas": 1,
+      "horas": 1.75,
+      "por_turno": {
+        "1": {
+          "horas": 1.75,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "12:50",
+          "fim": "14:35",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 1.75,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "painel hv desarmou"
+        }
+      ]
+    },
+    {
+      "tag": "30777",
+      "componente": "CABEÇOTE SUPERIOR MOCOCA M3",
+      "equipamento": "ENCHEDEIRA COPO/LATA",
+      "falhas": 1,
+      "horas": 0.45,
+      "por_turno": {
+        "1": {
+          "horas": 0.45,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "12:20",
+          "fim": "12:47",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.45,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste na placa de saída da 4 kilos "
+        }
+      ]
+    }
+  ],
+  "parada_componentes": [
+    {
+      "tag": "20659",
+      "componente": "PAINEL DE OPERAÇÃO - ENCHEDEIRA 3100/4KG",
+      "equipamento": "ENCHEDEIRA COPO/LATA",
+      "falhas": 1,
+      "horas": 1.75,
+      "por_turno": {
+        "1": {
+          "horas": 1.75,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "12:50",
+          "fim": "14:35",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 1.75,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "painel hv desarmou"
+        }
+      ]
+    },
+    {
+      "tag": "30777",
+      "componente": "CABEÇOTE SUPERIOR MOCOCA M3",
+      "equipamento": "ENCHEDEIRA COPO/LATA",
+      "falhas": 1,
+      "horas": 0.45,
+      "por_turno": {
+        "1": {
+          "horas": 0.45,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "12:20",
+          "fim": "12:47",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.45,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste na placa de saída da 4 kilos "
+        }
+      ]
+    }
+  ],
   "evolucao_mensal": [
     {
       "mes": "março",
@@ -1732,7 +1870,7 @@
     },
     {
       "mes": "maio",
-      "falhas": 3041
+      "falhas": 3032
     },
     {
       "mes": "junho",

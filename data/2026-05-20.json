@@ -1,6 +1,6 @@
 {
   "date": "2026-05-20",
-  "updated_at": "2026-11-30T19:03",
+  "updated_at": "2026-11-30T19:32",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1779,41 +1779,6 @@
       ]
     },
     {
-      "name": "BENEFICIAMENTO  MILHO",
-      "horas": 2.1333,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 2.1333,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-20",
-          "inicio": "07:37",
-          "fim": "09:45",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 2.1333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "",
-          "tag": "30.9",
-          "componente": " MOTOR ELETRICO ESTEIRA DE DOSAGEM DE ESPIGAS"
-        }
-      ]
-    },
-    {
       "name": "MESPACK C",
       "horas": 1.7667,
       "horas_disponiveis": 22.0,
@@ -2178,7 +2143,7 @@
       "3": 2.2333
     },
     "Elétrica": {
-      "1": 8.1,
+      "1": 5.9667,
       "2": 1.2167,
       "3": 6.9833
     },
@@ -3528,6 +3493,73 @@
       ]
     },
     {
+      "tag": "31411",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 4,
+      "horas": 0.4,
+      "por_turno": {
+        "1": {
+          "horas": 0.3667,
+          "falhas": 3
+        },
+        "2": {
+          "horas": 0.0333,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-05-20",
+          "inicio": "12:46",
+          "fim": "12:57",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-20",
+          "inicio": "13:25",
+          "fim": "13:28",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-20",
+          "inicio": "14:10",
+          "fim": "14:18",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
+        },
+        {
+          "data": "2026-05-20",
+          "inicio": "17:33",
+          "fim": "17:35",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "31407",
       "componente": "CONJUNTO CARRO MOVEL MESPACK R2",
       "equipamento": "MESPACK R2",
@@ -3597,13 +3629,13 @@
     {
       "tag": "30.9",
       "componente": " MOTOR ELETRICO ESTEIRA DE DOSAGEM DE ESPIGAS",
-      "equipamento": "BENEFICIAMENTO  MILHO",
-      "falhas": 4,
-      "horas": 7.7667,
+      "equipamento": "CONDOR",
+      "falhas": 3,
+      "horas": 5.6333,
       "por_turno": {
         "1": {
-          "horas": 7.7667,
-          "falhas": 4
+          "horas": 5.6333,
+          "falhas": 3
         },
         "2": {
           "horas": 0.0,
@@ -3615,17 +3647,6 @@
         }
       },
       "ocorrencias": [
-        {
-          "data": "2026-05-20",
-          "inicio": "07:37",
-          "fim": "09:45",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 2.1333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": ""
-        },
         {
           "data": "2026-05-20",
           "inicio": "08:00",
@@ -3657,73 +3678,6 @@
           "falhas": 1,
           "horas": 1.8167,
           "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "31411",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2",
-      "equipamento": "MESPACK R2",
-      "falhas": 4,
-      "horas": 0.4,
-      "por_turno": {
-        "1": {
-          "horas": 0.3667,
-          "falhas": 3
-        },
-        "2": {
-          "horas": 0.0333,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-05-20",
-          "inicio": "12:46",
-          "fim": "12:57",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-20",
-          "inicio": "13:25",
-          "fim": "13:28",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "BICO DOSADOR ENTUPIDO",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-20",
-          "inicio": "14:10",
-          "fim": "14:18",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "BICO DOSADOR ENTUPIDO",
-          "obs": ""
-        },
-        {
-          "data": "2026-05-20",
-          "inicio": "17:33",
-          "fim": "17:35",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "BICO DOSADOR ENTUPIDO",
           "obs": ""
         }
       ]
@@ -4000,13 +3954,13 @@
     {
       "tag": "30.9",
       "componente": " MOTOR ELETRICO ESTEIRA DE DOSAGEM DE ESPIGAS",
-      "equipamento": "BENEFICIAMENTO  MILHO",
-      "falhas": 4,
-      "horas": 7.7667,
+      "equipamento": "CONDOR",
+      "falhas": 3,
+      "horas": 5.6333,
       "por_turno": {
         "1": {
-          "horas": 7.7667,
-          "falhas": 4
+          "horas": 5.6333,
+          "falhas": 3
         },
         "2": {
           "horas": 0.0,
@@ -4018,17 +3972,6 @@
         }
       },
       "ocorrencias": [
-        {
-          "data": "2026-05-20",
-          "inicio": "07:37",
-          "fim": "09:45",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 2.1333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": ""
-        },
         {
           "data": "2026-05-20",
           "inicio": "08:00",
@@ -5519,7 +5462,7 @@
     },
     {
       "mes": "maio",
-      "falhas": 3041
+      "falhas": 3032
     },
     {
       "mes": "junho",
@@ -5549,16 +5492,16 @@
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 286.0,
-      "horas_paradas": 35.9333,
-      "disponibilidade_pct": 87.4359,
-      "indisponibilidade_pct": 12.5641
+      "horas_paradas": 33.8,
+      "disponibilidade_pct": 88.1818,
+      "indisponibilidade_pct": 11.8182
     },
     "departamentos": {
       "Elétrica": {
         "horas_disponiveis": 286.0,
-        "horas_paradas": 16.3,
-        "disponibilidade_pct": 94.3007,
-        "indisponibilidade_pct": 5.6993
+        "horas_paradas": 14.1667,
+        "disponibilidade_pct": 95.0466,
+        "indisponibilidade_pct": 4.9534
       },
       "Mecânica": {
         "horas_disponiveis": 286.0,
@@ -5578,12 +5521,12 @@
     "mes": "maio",
     "ano": 2026,
     "ate": "2026-05-20",
-    "falhas": 1971,
-    "horas_paradas": 360.6686,
+    "falhas": 1964,
+    "horas_paradas": 356.1186,
     "horas_disponiveis": 4290.0,
-    "mtbf_min": 119.6143,
-    "disponibilidade_pct": 91.5928,
-    "indisponibilidade_pct": 8.4072,
+    "mtbf_min": 120.1797,
+    "disponibilidade_pct": 91.6989,
+    "indisponibilidade_pct": 8.3011,
     "meta_mtbf": 300,
     "status": "abaixo"
   }
