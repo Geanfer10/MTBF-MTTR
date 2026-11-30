@@ -1,13 +1,13 @@
 {
   "date": "2026-11-27",
-  "updated_at": "2026-11-30T15:18",
+  "updated_at": "2026-11-30T19:03",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
     {
       "name": "MESPACK R2",
       "horas": 3.7089,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 22.6667,
       "falhas": 31,
       "por_turno": {
         "1": {
@@ -432,7 +432,7 @@
     {
       "name": "MESPACK R1",
       "horas": 2.6833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 22.6667,
       "falhas": 25,
       "por_turno": {
         "1": {
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "name": "MESPACK G ",
+      "name": "MESPACK G",
       "horas": 2.3833,
       "horas_disponiveis": 22.0,
       "falhas": 7,
@@ -892,7 +892,7 @@
     {
       "name": "MESPACK E",
       "horas": 2.15,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 19.0,
       "falhas": 15,
       "por_turno": {
         "1": {
@@ -1109,7 +1109,7 @@
     {
       "name": "MESPACK B",
       "horas": 0.9667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 5,
       "por_turno": {
         "1": {
@@ -1194,7 +1194,7 @@
       ]
     },
     {
-      "name": "RECRAVADEIRA 60L2",
+      "name": "60l2",
       "horas": 0.8667,
       "horas_disponiveis": 22.0,
       "falhas": 7,
@@ -1309,7 +1309,7 @@
     {
       "name": "MESPACK D",
       "horas": 0.8333,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 4,
       "por_turno": {
         "1": {
@@ -1383,7 +1383,7 @@
     {
       "name": "MESPACK C",
       "horas": 0.7833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 4,
       "por_turno": {
         "1": {
@@ -1455,170 +1455,9 @@
       ]
     },
     {
-      "name": "ROBO 07 MESPACK R1 COLETA DE SACHE",
-      "horas": 0.5623,
-      "horas_disponiveis": 22.0,
-      "falhas": 4,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.5623,
-          "falhas": 4
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-27",
-          "inicio": "16:40",
-          "fim": "16:50",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "acúmulo de bandeja ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "19:20",
-          "fim": "19:28",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "acúmulo de bandeja ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "19:35",
-          "fim": "19:40",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "acúmulo de bandeja ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "22:00",
-          "fim": "22:10",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.179,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "acúmulo de bandeja ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        }
-      ]
-    },
-    {
-      "name": "ENCAIXOTAMENTO AUTOMATICO VEGETAIS",
-      "horas": 0.5167,
-      "horas_disponiveis": 22.0,
-      "falhas": 5,
-      "por_turno": {
-        "1": {
-          "horas": 0.3667,
-          "falhas": 4
-        },
-        "2": {
-          "horas": 0.15,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-27",
-          "inicio": "06:30",
-          "fim": "06:35",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "início de turno linha em manutenção da corrente da cadena 7(quebrada)",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "08:37",
-          "fim": "08:40",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "FALHA NO TRANSFERIDOR 4",
-          "obs": "",
-          "tag": "",
-          "componente": "FALHA NO TRANSFERIDOR 4"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "12:00",
-          "fim": "12:06",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1,
-          "motivo": "FALHA NO TRANSFERIDOR 4",
-          "obs": "",
-          "tag": "",
-          "componente": "FALHA NO TRANSFERIDOR 4"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "12:12",
-          "fim": "12:20",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "FALHA NO TRANSFERIDOR 4",
-          "obs": "",
-          "tag": "",
-          "componente": "FALHA NO TRANSFERIDOR 4"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "20:31",
-          "fim": "20:40",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.15,
-          "motivo": "ARMADORA DE CAIXAS EM FALHA",
-          "obs": "trocou a peça na armaduro de caixas.",
-          "tag": "",
-          "componente": "ARMADORA DE CAIXAS EM FALHA"
-        }
-      ]
-    },
-    {
-      "name": "RECRAVADEIRA 60L1",
+      "name": "60L1",
       "horas": 0.3167,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 3,
       "por_turno": {
         "1": {
@@ -1679,7 +1518,7 @@
     {
       "name": "MESPACK A",
       "horas": 0.15,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 1,
       "por_turno": {
         "1": {
@@ -1710,104 +1549,21 @@
           "componente": "TROCA DE MOLA DAS PINÇAS"
         }
       ]
-    },
-    {
-      "name": "ROBO 012 ENCAIXOTAMENTO VEGETAIS LADO DIREITO",
-      "horas": 0.1,
-      "horas_disponiveis": 22.0,
-      "falhas": 2,
-      "por_turno": {
-        "1": {
-          "horas": 0.1,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-27",
-          "inicio": "07:26",
-          "fim": "07:29",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
-          "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
-        },
-        {
-          "data": "2026-11-27",
-          "inicio": "13:02",
-          "fim": "13:05",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
-          "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
-        }
-      ]
-    },
-    {
-      "name": "ROBO 010 DESEMPILHADOR DE BANDEJA ",
-      "horas": 0.05,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 0.05,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-27",
-          "inicio": "07:17",
-          "fim": "07:20",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "FALHA DO EMPILHADOR E DESEMPILHADOR",
-          "obs": "",
-          "tag": "",
-          "componente": "FALHA DO EMPILHADOR E DESEMPILHADOR"
-        }
-      ]
     }
   ],
   "turnos": {
     "Automação": {
-      "1": 1.7333,
-      "2": 1.7379,
+      "1": 1.3,
+      "2": 1.1756,
       "3": 1.8167
     },
     "Elétrica": {
       "1": 0.8167,
-      "2": 0.9833,
+      "2": 0.8333,
       "3": 0.7
     },
     "Mecânica": {
-      "1": 1.7,
+      "1": 1.6167,
       "2": 2.1833,
       "3": 4.4
     }
@@ -1849,34 +1605,34 @@
     },
     {
       "mes": "novembro",
-      "falhas": 2925
+      "falhas": 2888
     }
   ],
   "disponibilidade": {
     "geral": {
-      "horas_disponiveis": 286.0,
-      "horas_paradas": 16.0713,
-      "disponibilidade_pct": 94.3807,
-      "indisponibilidade_pct": 5.6193
+      "horas_disponiveis": 230.8333,
+      "horas_paradas": 14.8423,
+      "disponibilidade_pct": 93.5701,
+      "indisponibilidade_pct": 6.4299
     },
     "departamentos": {
       "Elétrica": {
-        "horas_disponiveis": 286.0,
-        "horas_paradas": 2.5,
-        "disponibilidade_pct": 99.1259,
-        "indisponibilidade_pct": 0.8741
+        "horas_disponiveis": 230.8333,
+        "horas_paradas": 2.35,
+        "disponibilidade_pct": 98.9819,
+        "indisponibilidade_pct": 1.0181
       },
       "Mecânica": {
-        "horas_disponiveis": 286.0,
-        "horas_paradas": 8.2833,
-        "disponibilidade_pct": 97.1037,
-        "indisponibilidade_pct": 2.8963
+        "horas_disponiveis": 230.8333,
+        "horas_paradas": 8.2,
+        "disponibilidade_pct": 96.4477,
+        "indisponibilidade_pct": 3.5523
       },
       "Automação": {
-        "horas_disponiveis": 88.0,
-        "horas_paradas": 5.2879,
-        "disponibilidade_pct": 93.991,
-        "indisponibilidade_pct": 6.009
+        "horas_disponiveis": 64.3333,
+        "horas_paradas": 4.2923,
+        "disponibilidade_pct": 93.3281,
+        "indisponibilidade_pct": 6.6719
       }
     }
   },
@@ -1884,12 +1640,12 @@
     "mes": "novembro",
     "ano": 2026,
     "ate": "2026-11-27",
-    "falhas": 2654,
-    "horas_paradas": 489.0886,
-    "horas_disponiveis": 5056.2167,
-    "mtbf_min": 103.2508,
-    "disponibilidade_pct": 90.327,
-    "indisponibilidade_pct": 9.673,
+    "falhas": 2642,
+    "horas_paradas": 487.8596,
+    "horas_disponiveis": 5287.05,
+    "mtbf_min": 108.9899,
+    "disponibilidade_pct": 90.7726,
+    "indisponibilidade_pct": 9.2274,
     "meta_mtbf": 300,
     "status": "abaixo"
   }

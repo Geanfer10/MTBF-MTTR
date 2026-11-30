@@ -1,13 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-30T15:18",
+  "updated_at": "2026-11-30T19:03",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
     {
       "name": "MESPACK E",
       "horas": 15.5833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 25,
       "por_turno": {
         "1": {
@@ -352,7 +352,7 @@
       ]
     },
     {
-      "name": "MESPACK G ",
+      "name": "MESPACK G",
       "horas": 6.6922,
       "horas_disponiveis": 22.0,
       "falhas": 20,
@@ -636,7 +636,7 @@
     {
       "name": "MESPACK R2",
       "horas": 5.0833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 17.5833,
       "falhas": 35,
       "por_turno": {
         "1": {
@@ -1113,7 +1113,7 @@
     {
       "name": "MESPACK R1",
       "horas": 2.7833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 17.5833,
       "falhas": 25,
       "por_turno": {
         "1": {
@@ -1460,7 +1460,7 @@
     {
       "name": "ENCHEDEIRA COPO/LATA",
       "horas": 2.2,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 2,
       "por_turno": {
         "1": {
@@ -1508,7 +1508,7 @@
     {
       "name": "MESPACK D",
       "horas": 1.0667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 5,
       "por_turno": {
         "1": {
@@ -1593,118 +1593,9 @@
       ]
     },
     {
-      "name": "ROBO 07 MESPACK R1 COLETA DE SACHE",
-      "horas": 0.8646,
-      "horas_disponiveis": 22.0,
-      "falhas": 3,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.8646,
-          "falhas": 3
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "17:35",
-          "fim": "17:47",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.2072,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "acúmulo de bandeja ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        },
-        {
-          "data": "2026-11-29",
-          "inicio": "22:00",
-          "fim": "22:19",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.3241,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        },
-        {
-          "data": "2026-11-29",
-          "inicio": "22:25",
-          "fim": "22:44",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.3333,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "acúmulo de bandeja ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        }
-      ]
-    },
-    {
-      "name": "ENCAIXOTAMENTO AUTOMATICO VEGETAIS",
-      "horas": 0.6578,
-      "horas_disponiveis": 22.0,
-      "falhas": 2,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.6578,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "17:12",
-          "fim": "17:22",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1745,
-          "motivo": "PISTÃO DE FREIO DAS BANDEJAS TRAVADO",
-          "obs": "",
-          "tag": "",
-          "componente": "PISTÃO DE FREIO DAS BANDEJAS TRAVADO"
-        },
-        {
-          "data": "2026-11-29",
-          "inicio": "20:10",
-          "fim": "20:39",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.4833,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "Passando bandejas vazias.",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        }
-      ]
-    },
-    {
       "name": "MESPACK C",
       "horas": 0.3667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 3,
       "por_turno": {
         "1": {
@@ -1763,79 +1654,9 @@
       ]
     },
     {
-      "name": "ROBO 011 ENCAIXOTAMENTO VEGETAIS LADO ESQUERDO",
-      "horas": 0.2333,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.2333,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "04:36",
-          "fim": "04:50",
-          "turno": 3,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.2333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "troca da eletro valvula  do sistema da valvula do vaco do robô \n",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
-        }
-      ]
-    },
-    {
-      "name": "ROBO 012 ENCAIXOTAMENTO VEGETAIS LADO DIREITO",
-      "horas": 0.2167,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 0.2167,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "13:14",
-          "fim": "13:27",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.2167,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "troca do suporte da ventosa ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
-        }
-      ]
-    },
-    {
       "name": "MESPACK A",
       "horas": 0.1833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 19.5,
       "falhas": 2,
       "por_turno": {
         "1": {
@@ -1879,56 +1700,21 @@
           "componente": "AJUSTE NAS PINÇAS"
         }
       ]
-    },
-    {
-      "name": "ROBO 010 DESEMPILHADOR DE BANDEJA ",
-      "horas": 0.05,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 0.05,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "13:38",
-          "fim": "13:41",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "PISTÃO DE FREIO DAS BANDEJAS TRAVADO",
-          "obs": "",
-          "tag": "",
-          "componente": "PISTÃO DE FREIO DAS BANDEJAS TRAVADO"
-        }
-      ]
     }
   ],
   "turnos": {
     "Automação": {
-      "1": 2.5167,
-      "2": 3.0724,
+      "1": 2.4667,
+      "2": 1.55,
       "3": 1.4667
     },
     "Elétrica": {
       "1": 2.5,
       "2": 3.1667,
-      "3": 1.35
+      "3": 1.1167
     },
     "Mecânica": {
-      "1": 2.4667,
+      "1": 2.25,
       "2": 5.6588,
       "3": 13.7833
     }
@@ -1970,34 +1756,34 @@
     },
     {
       "mes": "novembro",
-      "falhas": 2925
+      "falhas": 2888
     }
   ],
   "disponibilidade": {
     "geral": {
-      "horas_disponiveis": 286.0,
-      "horas_paradas": 35.9813,
-      "disponibilidade_pct": 87.4191,
-      "indisponibilidade_pct": 12.5809
+      "horas_disponiveis": 186.25,
+      "horas_paradas": 33.9588,
+      "disponibilidade_pct": 81.7671,
+      "indisponibilidade_pct": 18.2329
     },
     "departamentos": {
       "Elétrica": {
-        "horas_disponiveis": 286.0,
-        "horas_paradas": 7.0167,
-        "disponibilidade_pct": 97.5466,
-        "indisponibilidade_pct": 2.4534
+        "horas_disponiveis": 186.25,
+        "horas_paradas": 6.7833,
+        "disponibilidade_pct": 96.3579,
+        "indisponibilidade_pct": 3.6421
       },
       "Mecânica": {
-        "horas_disponiveis": 286.0,
-        "horas_paradas": 21.9088,
-        "disponibilidade_pct": 92.3396,
-        "indisponibilidade_pct": 7.6604
+        "horas_disponiveis": 186.25,
+        "horas_paradas": 21.6922,
+        "disponibilidade_pct": 88.3532,
+        "indisponibilidade_pct": 11.6468
       },
       "Automação": {
-        "horas_disponiveis": 88.0,
-        "horas_paradas": 7.0558,
-        "disponibilidade_pct": 91.9821,
-        "indisponibilidade_pct": 8.0179
+        "horas_disponiveis": 59.1667,
+        "horas_paradas": 5.4833,
+        "disponibilidade_pct": 90.7324,
+        "indisponibilidade_pct": 9.2676
       }
     }
   },
@@ -2005,12 +1791,12 @@
     "mes": "novembro",
     "ano": 2026,
     "ate": "2026-11-29",
-    "falhas": 2925,
-    "horas_paradas": 548.7332,
-    "horas_disponiveis": 5056.2167,
-    "mtbf_min": 92.4612,
-    "disponibilidade_pct": 89.1474,
-    "indisponibilidade_pct": 10.8526,
+    "falhas": 2888,
+    "horas_paradas": 542.5185,
+    "horas_disponiveis": 5728.6333,
+    "mtbf_min": 107.7448,
+    "disponibilidade_pct": 90.5297,
+    "indisponibilidade_pct": 9.4703,
     "meta_mtbf": 300,
     "status": "abaixo"
   }
