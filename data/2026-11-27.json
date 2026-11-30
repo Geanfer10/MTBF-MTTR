@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "updated_at": "2026-11-30T19:33",
+  "updated_at": "2026-11-30T19:48",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1136,8 +1136,8 @@
           "horas": 0.2333,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "20507",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK B "
         },
         {
           "data": "2026-11-27",
@@ -1149,8 +1149,8 @@
           "horas": 0.0833,
           "motivo": "AJUSTE DO ESTICADOR",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DO ESTICADOR"
+          "tag": "20505",
+          "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK B "
         },
         {
           "data": "2026-11-27",
@@ -1162,8 +1162,8 @@
           "horas": 0.0833,
           "motivo": "AJUSTE DE VENTOSAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DE VENTOSAS"
+          "tag": "20504",
+          "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK B "
         },
         {
           "data": "2026-11-27",
@@ -1175,8 +1175,8 @@
           "horas": 0.25,
           "motivo": "LIMPEZA ELETROVÁLVULA",
           "obs": "",
-          "tag": "",
-          "componente": "LIMPEZA ELETROVÁLVULA"
+          "tag": "20512",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK B"
         },
         {
           "data": "2026-11-27",
@@ -1188,8 +1188,8 @@
           "horas": 0.3167,
           "motivo": "AJUSTE NA MORDAÇA SUPERIOR",
           "obs": "troca de mola e ajustes ",
-          "tag": "",
-          "componente": "AJUSTE NA MORDAÇA SUPERIOR"
+          "tag": "20507",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK B "
         }
       ]
     },
@@ -1410,8 +1410,8 @@
           "horas": 0.0667,
           "motivo": "AGUARDANDO ELETRICISTA",
           "obs": "",
-          "tag": "",
-          "componente": "AGUARDANDO ELETRICISTA"
+          "tag": "ELETRICA01",
+          "componente": "AGUARDANDO ELETRICA"
         },
         {
           "data": "2026-11-27",
@@ -1423,8 +1423,8 @@
           "horas": 0.15,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "Foi realizada a manutenção na valvula do bico n° 03",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "20532",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK C"
         },
         {
           "data": "2026-11-27",
@@ -1436,8 +1436,8 @@
           "horas": 0.15,
           "motivo": "LIMPEZA ELETROVÁLVULA",
           "obs": "",
-          "tag": "",
-          "componente": "LIMPEZA ELETROVÁLVULA"
+          "tag": "20532",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK C"
         },
         {
           "data": "2026-11-27",
@@ -1449,8 +1449,8 @@
           "horas": 0.4167,
           "motivo": "LIMPEZA ELETROVÁLVULA",
           "obs": "Limpeza da eletro valvula e troca da eletro valvula .",
-          "tag": "",
-          "componente": "LIMPEZA ELETROVÁLVULA"
+          "tag": "20532",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK C"
         }
       ]
     },
@@ -1545,8 +1545,8 @@
           "horas": 0.15,
           "motivo": "TROCA DE MOLA DAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "TROCA DE MOLA DAS PINÇAS"
+          "tag": "20487",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK A "
         }
       ]
     }
@@ -1659,6 +1659,62 @@
       ]
     },
     {
+      "tag": "20532",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK C",
+      "equipamento": "MESPACK C",
+      "falhas": 3,
+      "horas": 0.7167,
+      "por_turno": {
+        "1": {
+          "horas": 0.5667,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.15,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "00:26",
+          "fim": "00:35",
+          "turno": 3,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "Foi realizada a manutenção na valvula do bico n° 03"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "08:14",
+          "fim": "08:23",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "11:51",
+          "fim": "12:16",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.4167,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": "Limpeza da eletro valvula e troca da eletro valvula ."
+        }
+      ]
+    },
+    {
       "tag": "30433",
       "componente": "CABEÇOTE SUPERIOR 60L1",
       "equipamento": "60L1",
@@ -1704,6 +1760,187 @@
       ]
     },
     {
+      "tag": "20507",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 2,
+      "horas": 0.55,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.55,
+          "falhas": 2
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "04:04",
+          "fim": "04:18",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "23:34",
+          "fim": "23:53",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.3167,
+          "motivo": "AJUSTE NA MORDAÇA SUPERIOR",
+          "obs": "troca de mola e ajustes "
+        }
+      ]
+    },
+    {
+      "tag": "20505",
+      "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.0833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0833,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "08:45",
+          "fim": "08:50",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE DO ESTICADOR",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20487",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK A ",
+      "equipamento": "MESPACK A",
+      "falhas": 1,
+      "horas": 0.15,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.15,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "17:17",
+          "fim": "17:26",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "TROCA DE MOLA DAS PINÇAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20504",
+      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.0833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0833,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "11:24",
+          "fim": "11:29",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE DE VENTOSAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20512",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK B",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.25,
+      "por_turno": {
+        "1": {
+          "horas": 0.25,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "11:47",
+          "fim": "12:02",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.25,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "30833",
       "componente": "ELEVADOR MAGNETICO DESPALETIZADOR LINHA 60L1",
       "equipamento": "60L1",
@@ -1734,6 +1971,40 @@
           "horas": 0.15,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "soldando pistao do despaletizador "
+        }
+      ]
+    },
+    {
+      "tag": "ELETRICA01",
+      "componente": "AGUARDANDO ELETRICA",
+      "equipamento": "MESPACK C",
+      "falhas": 1,
+      "horas": 0.0667,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0667,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "00:22",
+          "fim": "00:26",
+          "turno": 3,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AGUARDANDO ELETRICISTA",
+          "obs": ""
         }
       ]
     },
@@ -1863,6 +2134,141 @@
       ]
     },
     {
+      "tag": "20532",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK C",
+      "equipamento": "MESPACK C",
+      "falhas": 3,
+      "horas": 0.7167,
+      "por_turno": {
+        "1": {
+          "horas": 0.5667,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.15,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "00:26",
+          "fim": "00:35",
+          "turno": 3,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "Foi realizada a manutenção na valvula do bico n° 03"
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "08:14",
+          "fim": "08:23",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "11:51",
+          "fim": "12:16",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.4167,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": "Limpeza da eletro valvula e troca da eletro valvula ."
+        }
+      ]
+    },
+    {
+      "tag": "20507",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 2,
+      "horas": 0.55,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.55,
+          "falhas": 2
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "04:04",
+          "fim": "04:18",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "23:34",
+          "fim": "23:53",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.3167,
+          "motivo": "AJUSTE NA MORDAÇA SUPERIOR",
+          "obs": "troca de mola e ajustes "
+        }
+      ]
+    },
+    {
+      "tag": "20512",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK B",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.25,
+      "por_turno": {
+        "1": {
+          "horas": 0.25,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "11:47",
+          "fim": "12:02",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.25,
+          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "30433",
       "componente": "CABEÇOTE SUPERIOR 60L1",
       "equipamento": "60L1",
@@ -1942,6 +2348,40 @@
       ]
     },
     {
+      "tag": "20487",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK A ",
+      "equipamento": "MESPACK A",
+      "falhas": 1,
+      "horas": 0.15,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.15,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "17:17",
+          "fim": "17:26",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "TROCA DE MOLA DAS PINÇAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "MECANICA01",
       "componente": "AGUARDANDO MECANICO",
       "equipamento": "60l2",
@@ -1971,6 +2411,108 @@
           "falhas": 1,
           "horas": 0.1,
           "motivo": "AGUARDANDO MECÂNICO",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20505",
+      "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.0833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0833,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "08:45",
+          "fim": "08:50",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE DO ESTICADOR",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20504",
+      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.0833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0833,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "11:24",
+          "fim": "11:29",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE DE VENTOSAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "ELETRICA01",
+      "componente": "AGUARDANDO ELETRICA",
+      "equipamento": "MESPACK C",
+      "falhas": 1,
+      "horas": 0.0667,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0667,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "00:22",
+          "fim": "00:26",
+          "turno": 3,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AGUARDANDO ELETRICISTA",
           "obs": ""
         }
       ]
