@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "updated_at": "2026-12-01T11:33",
+  "updated_at": "2026-12-01T11:48",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1023,8 +1023,8 @@
           "horas": 0.15,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "reposição de solvente ",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "INK05",
+          "componente": "INKJET MESPACK E"
         },
         {
           "data": "2026-11-27",
@@ -2107,6 +2107,51 @@
       ]
     },
     {
+      "tag": "INK05",
+      "componente": "INKJET MESPACK E",
+      "equipamento": "MESPACK E",
+      "falhas": 2,
+      "horas": 0.4667,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.3167,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.15,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "03:43",
+          "fim": "03:52",
+          "turno": 3,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "reposição de solvente "
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "19:45",
+          "fim": "20:04",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.3167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "20487",
       "componente": "CONJUNTO CARRO MOVEL MESPACK A ",
       "equipamento": "MESPACK A",
@@ -2136,40 +2181,6 @@
           "falhas": 1,
           "horas": 0.15,
           "motivo": "TROCA DE MOLA DAS PINÇAS",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "20504",
-      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK B ",
-      "equipamento": "MESPACK B",
-      "falhas": 1,
-      "horas": 0.0833,
-      "por_turno": {
-        "1": {
-          "horas": 0.0833,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-27",
-          "inicio": "11:24",
-          "fim": "11:29",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "AJUSTE DE VENTOSAS",
           "obs": ""
         }
       ]
@@ -2523,6 +2534,51 @@
       ]
     },
     {
+      "tag": "INK05",
+      "componente": "INKJET MESPACK E",
+      "equipamento": "MESPACK E",
+      "falhas": 2,
+      "horas": 0.4667,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.3167,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.15,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-27",
+          "inicio": "03:43",
+          "fim": "03:52",
+          "turno": 3,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "reposição de solvente "
+        },
+        {
+          "data": "2026-11-27",
+          "inicio": "19:45",
+          "fim": "20:04",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.3167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "MECANICA01",
       "componente": "AGUARDANDO MECANICO",
       "equipamento": "60l2",
@@ -2608,40 +2664,6 @@
           "falhas": 1,
           "horas": 0.3,
           "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "INK05",
-      "componente": "INKJET MESPACK E",
-      "equipamento": "MESPACK E",
-      "falhas": 1,
-      "horas": 0.3167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.3167,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-27",
-          "inicio": "19:45",
-          "fim": "20:04",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.3167,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": ""
         }
       ]

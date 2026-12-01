@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-12-01T11:33",
+  "updated_at": "2026-12-01T11:48",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -34,8 +34,8 @@
           "horas": 0.1833,
           "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NO GUIA DE EMBALAGEM"
+          "tag": "20567",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK E "
         },
         {
           "data": "2026-11-29",
@@ -47,8 +47,8 @@
           "horas": 8.0833,
           "motivo": "AGUARDANDO MECÂNICO",
           "obs": "",
-          "tag": "",
-          "componente": "AGUARDANDO MECÂNICO"
+          "tag": "MECANICA01",
+          "componente": "AGUARDANDO MECANICO"
         },
         {
           "data": "2026-11-29",
@@ -60,8 +60,8 @@
           "horas": 3.0667,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "20567",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK E "
         },
         {
           "data": "2026-11-29",
@@ -99,8 +99,8 @@
           "horas": 0.1167,
           "motivo": "AJUSTE NA MORDAÇA VERTICAL",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NA MORDAÇA VERTICAL"
+          "tag": "20560",
+          "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK E "
         },
         {
           "data": "2026-11-29",
@@ -281,8 +281,8 @@
           "horas": 1.1333,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "troca do cilindro do perfurador ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "20556",
+          "componente": "CONJUNTO DESBOBINADOR MESPACK E "
         },
         {
           "data": "2026-11-29",
@@ -307,8 +307,8 @@
           "horas": 0.3833,
           "motivo": "AJUSTE NO PEGADOR",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NO PEGADOR"
+          "tag": "20567",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK E "
         },
         {
           "data": "2026-11-29",
@@ -320,8 +320,8 @@
           "horas": 0.2667,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "troca da conexão do perfurador ",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "20556",
+          "componente": "CONJUNTO DESBOBINADOR MESPACK E "
         },
         {
           "data": "2026-11-29",
@@ -346,8 +346,8 @@
           "horas": 0.6167,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "Troca da chapa do triângulo formador",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "20557",
+          "componente": "CONJUNTO FORMADOR DE EMBALAGEM MESPACK E "
         }
       ]
     },
@@ -1865,6 +1865,73 @@
       ]
     },
     {
+      "tag": "20567",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK E ",
+      "equipamento": "MESPACK E",
+      "falhas": 4,
+      "horas": 3.7,
+      "por_turno": {
+        "1": {
+          "horas": 0.0667,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.3833,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 3.25,
+          "falhas": 2
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "00:20",
+          "fim": "00:31",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1833,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "00:39",
+          "fim": "03:43",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 3.0667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "08:12",
+          "fim": "08:16",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "19:22",
+          "fim": "19:45",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.3833,
+          "motivo": "AJUSTE NO PEGADOR",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "INK05",
       "componente": "INKJET MESPACK E",
       "equipamento": "MESPACK E",
@@ -1921,6 +1988,96 @@
       ]
     },
     {
+      "tag": "ELETRICA01",
+      "componente": "AGUARDANDO ELETRICA",
+      "equipamento": "MESPACK C",
+      "falhas": 2,
+      "horas": 0.2833,
+      "por_turno": {
+        "1": {
+          "horas": 0.2833,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "08:37",
+          "fim": "08:43",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AGUARDANDO ELETRICISTA",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "14:30",
+          "fim": "14:41",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.1833,
+          "motivo": "AGUARDANDO ELETRICISTA",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20556",
+      "componente": "CONJUNTO DESBOBINADOR MESPACK E ",
+      "equipamento": "MESPACK E",
+      "falhas": 2,
+      "horas": 1.4,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 1.4,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "17:50",
+          "fim": "18:58",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 1.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "troca do cilindro do perfurador "
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "20:51",
+          "fim": "21:07",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.2667,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "troca da conexão do perfurador "
+        }
+      ]
+    },
+    {
       "tag": "20547",
       "componente": "CONJUNTO CARRO MOVEL MESPACK D ",
       "equipamento": "MESPACK D",
@@ -1966,19 +2123,19 @@
       ]
     },
     {
-      "tag": "ELETRICA01",
-      "componente": "AGUARDANDO ELETRICA",
-      "equipamento": "MESPACK C",
-      "falhas": 2,
-      "horas": 0.2833,
+      "tag": "20481",
+      "componente": "CONJUNTO DE SELAGEM DE RESFRIAMENTO INFERIOR MESPACK A ",
+      "equipamento": "MESPACK A",
+      "falhas": 1,
+      "horas": 0.0333,
       "por_turno": {
         "1": {
-          "horas": 0.2833,
-          "falhas": 2
-        },
-        "2": {
           "horas": 0.0,
           "falhas": 0
+        },
+        "2": {
+          "horas": 0.0333,
+          "falhas": 1
         },
         "3": {
           "horas": 0.0,
@@ -1988,25 +2145,14 @@
       "ocorrencias": [
         {
           "data": "2026-11-29",
-          "inicio": "08:37",
-          "fim": "08:43",
-          "turno": 1,
-          "departamento": "Elétrica",
+          "inicio": "16:31",
+          "fim": "16:33",
+          "turno": 2,
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.1,
-          "motivo": "AGUARDANDO ELETRICISTA",
-          "obs": ""
-        },
-        {
-          "data": "2026-11-29",
-          "inicio": "14:30",
-          "fim": "14:41",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1833,
-          "motivo": "AGUARDANDO ELETRICISTA",
-          "obs": ""
+          "horas": 0.0333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "mordaça superior de resfriamento."
         }
       ]
     },
@@ -2079,74 +2225,6 @@
       ]
     },
     {
-      "tag": "20481",
-      "componente": "CONJUNTO DE SELAGEM DE RESFRIAMENTO INFERIOR MESPACK A ",
-      "equipamento": "MESPACK A",
-      "falhas": 1,
-      "horas": 0.0333,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0333,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "16:31",
-          "fim": "16:33",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "mordaça superior de resfriamento."
-        }
-      ]
-    },
-    {
-      "tag": "20544",
-      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK D ",
-      "equipamento": "MESPACK D",
-      "falhas": 1,
-      "horas": 0.1667,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.1667,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "22:10",
-          "fim": "22:20",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste na ventosa e ajuste de pinça "
-        }
-      ]
-    },
-    {
       "tag": "20539",
       "componente": "CONJUNTO DE SELAGEM SUPERIOR MESPACK D ",
       "equipamento": "MESPACK D",
@@ -2215,36 +2293,139 @@
       ]
     },
     {
-      "tag": "20552",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK D",
-      "equipamento": "MESPACK D",
+      "tag": "20560",
+      "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK E ",
+      "equipamento": "MESPACK E",
       "falhas": 1,
-      "horas": 0.1667,
+      "horas": 0.1167,
       "por_turno": {
         "1": {
           "horas": 0.0,
           "falhas": 0
         },
         "2": {
-          "horas": 0.1667,
-          "falhas": 1
-        },
-        "3": {
           "horas": 0.0,
           "falhas": 0
+        },
+        "3": {
+          "horas": 0.1167,
+          "falhas": 1
         }
       },
       "ocorrencias": [
         {
           "data": "2026-11-29",
-          "inicio": "21:55",
-          "fim": "22:05",
-          "turno": 2,
-          "departamento": "Elétrica",
+          "inicio": "05:38",
+          "fim": "05:45",
+          "turno": 3,
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "limpeza da eletro válvula dos 4 bicos"
+          "horas": 0.1167,
+          "motivo": "AJUSTE NA MORDAÇA VERTICAL",
+          "obs": ""
+        }
+      ]
+    }
+  ],
+  "parada_componentes": [
+    {
+      "tag": "MECANICA01",
+      "componente": "AGUARDANDO MECANICO",
+      "equipamento": "MESPACK E",
+      "falhas": 1,
+      "horas": 8.0833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 8.0833,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "00:34",
+          "fim": "08:39",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 8.0833,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20567",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK E ",
+      "equipamento": "MESPACK E",
+      "falhas": 4,
+      "horas": 3.7,
+      "por_turno": {
+        "1": {
+          "horas": 0.0667,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.3833,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 3.25,
+          "falhas": 2
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "00:20",
+          "fim": "00:31",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1833,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "00:39",
+          "fim": "03:43",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 3.0667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "08:12",
+          "fim": "08:16",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "19:22",
+          "fim": "19:45",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.3833,
+          "motivo": "AJUSTE NO PEGADOR",
+          "obs": ""
         }
       ]
     },
@@ -2281,23 +2462,21 @@
           "obs": "painel hv desarmou"
         }
       ]
-    }
-  ],
-  "parada_componentes": [
+    },
     {
-      "tag": "20659",
-      "componente": "PAINEL DE OPERAÇÃO - ENCHEDEIRA 3100/4KG",
-      "equipamento": "ENCHEDEIRA COPO/LATA",
-      "falhas": 1,
-      "horas": 1.75,
+      "tag": "20556",
+      "componente": "CONJUNTO DESBOBINADOR MESPACK E ",
+      "equipamento": "MESPACK E",
+      "falhas": 2,
+      "horas": 1.4,
       "por_turno": {
         "1": {
-          "horas": 1.75,
-          "falhas": 1
-        },
-        "2": {
           "horas": 0.0,
           "falhas": 0
+        },
+        "2": {
+          "horas": 1.4,
+          "falhas": 2
         },
         "3": {
           "horas": 0.0,
@@ -2307,14 +2486,25 @@
       "ocorrencias": [
         {
           "data": "2026-11-29",
-          "inicio": "12:50",
-          "fim": "14:35",
-          "turno": 1,
+          "inicio": "17:50",
+          "fim": "18:58",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 1.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "troca do cilindro do perfurador "
+        },
+        {
+          "data": "2026-11-29",
+          "inicio": "20:51",
+          "fim": "21:07",
+          "turno": 2,
           "departamento": "Elétrica",
           "falhas": 1,
-          "horas": 1.75,
+          "horas": 0.2667,
           "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "painel hv desarmou"
+          "obs": "troca da conexão do perfurador "
         }
       ]
     },
@@ -2515,6 +2705,40 @@
           "horas": 0.2333,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "limpeza no canhão de tinta do vídeo-jet "
+        }
+      ]
+    },
+    {
+      "tag": "20557",
+      "componente": "CONJUNTO FORMADOR DE EMBALAGEM MESPACK E ",
+      "equipamento": "MESPACK E",
+      "falhas": 1,
+      "horas": 0.6167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.6167,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-29",
+          "inicio": "23:17",
+          "fim": "23:54",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.6167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Troca da chapa do triângulo formador"
         }
       ]
     },
@@ -2779,9 +3003,9 @@
       ]
     },
     {
-      "tag": "20532",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK C",
-      "equipamento": "MESPACK C",
+      "tag": "20560",
+      "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK E ",
+      "equipamento": "MESPACK E",
       "falhas": 1,
       "horas": 0.1167,
       "por_turno": {
@@ -2790,161 +3014,25 @@
           "falhas": 0
         },
         "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
           "horas": 0.1167,
           "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
         }
       },
       "ocorrencias": [
         {
           "data": "2026-11-29",
-          "inicio": "14:45",
-          "fim": "14:52",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1167,
-          "motivo": "LIMPEZA ELETROVÁLVULA",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "20567",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK E ",
-      "equipamento": "MESPACK E",
-      "falhas": 1,
-      "horas": 0.0667,
-      "por_turno": {
-        "1": {
-          "horas": 0.0667,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "08:12",
-          "fim": "08:16",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "20519",
-      "componente": "CONJUNTO DE SELAGEM SUPERIOR MESPACK C ",
-      "equipamento": "MESPACK C",
-      "falhas": 1,
-      "horas": 0.0667,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0667,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "01:54",
-          "fim": "01:58",
+          "inicio": "05:38",
+          "fim": "05:45",
           "turno": 3,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AJUSTE NA MORDAÇA SUPERIOR",
+          "horas": 0.1167,
+          "motivo": "AJUSTE NA MORDAÇA VERTICAL",
           "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "20562",
-      "componente": "CONJUNTO DE ARRASTE DE EMBALAGEM MESPACK E ",
-      "equipamento": "MESPACK E",
-      "falhas": 1,
-      "horas": 0.05,
-      "por_turno": {
-        "1": {
-          "horas": 0.05,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "08:43",
-          "fim": "08:46",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "Calibragem de fotocélula."
-        }
-      ]
-    },
-    {
-      "tag": "20481",
-      "componente": "CONJUNTO DE SELAGEM DE RESFRIAMENTO INFERIOR MESPACK A ",
-      "equipamento": "MESPACK A",
-      "falhas": 1,
-      "horas": 0.0333,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0333,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-29",
-          "inicio": "16:31",
-          "fim": "16:33",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "mordaça superior de resfriamento."
         }
       ]
     }
