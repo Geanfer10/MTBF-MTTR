@@ -1,18 +1,18 @@
 {
   "date": "2026-11-28",
-  "updated_at": "2026-12-01T13:03",
+  "updated_at": "2026-12-01T13:18",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
     {
       "name": "MESPACK R2",
-      "horas": 4.7833,
+      "horas": 4.5333,
       "horas_disponiveis": 22.1667,
-      "falhas": 37,
+      "falhas": 36,
       "por_turno": {
         "1": {
-          "horas": 2.4167,
-          "falhas": 20
+          "horas": 2.1667,
+          "falhas": 19
         },
         "2": {
           "horas": 2.3667,
@@ -34,8 +34,8 @@
           "horas": 0.0833,
           "motivo": "ROBO EMPILHADOR EM FALHA",
           "obs": "",
-          "tag": "",
-          "componente": "ROBO EMPILHADOR EM FALHA"
+          "tag": "RB09",
+          "componente": "ROBO  EMPILHADOR DE BANDEJA VEGETAIS"
         },
         {
           "data": "2026-11-28",
@@ -47,8 +47,8 @@
           "horas": 0.05,
           "motivo": "TROCA DE VENTOSAS",
           "obs": "",
-          "tag": "",
-          "componente": "TROCA DE VENTOSAS"
+          "tag": "31404",
+          "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -99,8 +99,8 @@
           "horas": 0.1333,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -138,8 +138,8 @@
           "horas": 0.4167,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "devido manutenção no sensor do nível do ferlo 06",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "31069",
+          "componente": "GARRAFA DE NIVEL DE ÁGUA FERLO 6"
         },
         {
           "data": "2026-11-28",
@@ -151,8 +151,8 @@
           "horas": 0.0833,
           "motivo": "ROBO EMPILHADOR EM FALHA",
           "obs": "",
-          "tag": "",
-          "componente": "ROBO EMPILHADOR EM FALHA"
+          "tag": "RB09",
+          "componente": "ROBO  EMPILHADOR DE BANDEJA VEGETAIS"
         },
         {
           "data": "2026-11-28",
@@ -177,8 +177,8 @@
           "horas": 0.0333,
           "motivo": "BICO DOSADOR ENTUPIDO",
           "obs": "",
-          "tag": "",
-          "componente": "BICO DOSADOR ENTUPIDO"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -190,8 +190,8 @@
           "horas": 0.05,
           "motivo": "BICO DOSADOR ENTUPIDO",
           "obs": "",
-          "tag": "",
-          "componente": "BICO DOSADOR ENTUPIDO"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -229,8 +229,8 @@
           "horas": 0.1167,
           "motivo": "AJUSTE NO BICO DE DOSAGEM",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NO BICO DE DOSAGEM"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -242,21 +242,8 @@
           "horas": 0.05,
           "motivo": "ALARME DE PRESSÃO DO LUBRIFICADOR",
           "obs": "",
-          "tag": "",
-          "componente": "ALARME DE PRESSÃO DO LUBRIFICADOR"
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "13:33",
-          "fim": "13:48",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.25,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "pistão travado ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
+          "tag": "31615",
+          "componente": "SISTEMA DE LUBRIFICAÇÃO MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -281,8 +268,8 @@
           "horas": 0.0833,
           "motivo": "AJUSTE NO BICO DE DOSAGEM",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NO BICO DE DOSAGEM"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -294,8 +281,8 @@
           "horas": 0.4,
           "motivo": "AJUSTE NO BICO DE DOSAGEM",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NO BICO DE DOSAGEM"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -307,8 +294,8 @@
           "horas": 0.0833,
           "motivo": "AJUSTE DO ESTICADOR",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DO ESTICADOR"
+          "tag": "31405",
+          "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -333,8 +320,8 @@
           "horas": 0.4167,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "limpeza do canhão e retirada a falha do indjet ",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "INK08",
+          "componente": "INKJET MESPACK R2"
         },
         {
           "data": "2026-11-28",
@@ -346,8 +333,8 @@
           "horas": 0.1167,
           "motivo": "REFAZEAMENTO DO LAGARTO",
           "obs": "",
-          "tag": "",
-          "componente": "REFAZEAMENTO DO LAGARTO"
+          "tag": "IDX-04",
+          "componente": "ESTEIRA INDEXIDAORA DE SASHE R2"
         },
         {
           "data": "2026-11-28",
@@ -398,8 +385,8 @@
           "horas": 0.2667,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "serviço de solda no conjunto de ventosas ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "31521",
+          "componente": "CONJUNTO DE SUPORTE VENTOSA ROBO MESPACK RETORT 02 COLETA DE SACHE"
         },
         {
           "data": "2026-11-28",
@@ -411,8 +398,8 @@
           "horas": 0.0333,
           "motivo": "BANDEJA ACAVALADA SOBRE A OUTRA",
           "obs": "",
-          "tag": "",
-          "componente": "BANDEJA ACAVALADA SOBRE A OUTRA"
+          "tag": "TP-BJ16",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-16"
         },
         {
           "data": "2026-11-28",
@@ -437,8 +424,8 @@
           "horas": 0.0833,
           "motivo": "BANDEJA ACAVALADA SOBRE A OUTRA",
           "obs": "",
-          "tag": "",
-          "componente": "BANDEJA ACAVALADA SOBRE A OUTRA"
+          "tag": "TP-BJ16",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-16"
         },
         {
           "data": "2026-11-28",
@@ -476,8 +463,8 @@
           "horas": 0.1167,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "falha na automação da tpbj 12",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "TP-BJ12",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-12"
         },
         {
           "data": "2026-11-28",
@@ -502,8 +489,8 @@
           "horas": 0.05,
           "motivo": "TROCA DE VENTOSAS",
           "obs": "",
-          "tag": "",
-          "componente": "TROCA DE VENTOSAS"
+          "tag": "31404",
+          "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R2"
         }
       ]
     },
@@ -1935,7 +1922,7 @@
   ],
   "turnos": {
     "Automação": {
-      "1": 3.0833,
+      "1": 2.8333,
       "2": 2.7,
       "3": 0.4167
     },
@@ -2449,69 +2436,158 @@
       ]
     },
     {
-      "tag": "20556",
-      "componente": "CONJUNTO DESBOBINADOR MESPACK E ",
-      "equipamento": "MESPACK E",
-      "falhas": 4,
-      "horas": 0.3667,
+      "tag": "31411",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 5,
+      "horas": 0.6833,
       "por_turno": {
         "1": {
-          "horas": 0.0667,
-          "falhas": 1
+          "horas": 0.2833,
+          "falhas": 4
         },
         "2": {
-          "horas": 0.2,
-          "falhas": 2
+          "horas": 0.4,
+          "falhas": 1
         },
         "3": {
-          "horas": 0.1,
-          "falhas": 1
+          "horas": 0.0,
+          "falhas": 0
         }
       },
       "ocorrencias": [
         {
           "data": "2026-11-28",
-          "inicio": "10:01",
-          "fim": "10:05",
+          "inicio": "11:39",
+          "fim": "11:41",
           "turno": 1,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "troca da faca de filme do desbobinador."
+          "horas": 0.0333,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
         },
         {
           "data": "2026-11-28",
-          "inicio": "19:56",
-          "fim": "20:04",
+          "inicio": "12:00",
+          "fim": "12:03",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "13:23",
+          "fim": "13:30",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "14:09",
+          "fim": "14:14",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "14:45",
+          "fim": "15:09",
           "turno": 2,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste na faca do desbobinador "
+          "horas": 0.4,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "RB09",
+      "componente": "ROBO  EMPILHADOR DE BANDEJA VEGETAIS",
+      "equipamento": "MESPACK R1",
+      "falhas": 5,
+      "horas": 0.3333,
+      "por_turno": {
+        "1": {
+          "horas": 0.2667,
+          "falhas": 4
         },
+        "2": {
+          "horas": 0.0667,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
         {
           "data": "2026-11-28",
-          "inicio": "20:08",
-          "fim": "20:12",
-          "turno": 2,
-          "departamento": "Mecânica",
+          "inicio": "06:36",
+          "fim": "06:40",
+          "turno": 1,
+          "departamento": "Automação",
           "falhas": 1,
           "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste na faca do desbobinador "
+          "motivo": "ROBO EMPILHADOR EM FALHA",
+          "obs": ""
         },
         {
           "data": "2026-11-28",
-          "inicio": "23:57",
-          "fim": "00:03",
-          "turno": 3,
-          "departamento": "Mecânica",
+          "inicio": "06:38",
+          "fim": "06:43",
+          "turno": 1,
+          "departamento": "Automação",
           "falhas": 1,
-          "horas": 0.1,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "Manutenção no desbobinador "
+          "horas": 0.0833,
+          "motivo": "ROBO EMPILHADOR EM FALHA",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "11:09",
+          "fim": "11:11",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "ROBO EMPILHADOR EM FALHA",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "11:09",
+          "fim": "11:14",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "ROBO EMPILHADOR EM FALHA",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "14:56",
+          "fim": "15:00",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "ROBO EMPILHADOR EM FALHA",
+          "obs": ""
         }
       ]
     },
@@ -2583,58 +2659,69 @@
       ]
     },
     {
-      "tag": "31194",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK R1",
-      "equipamento": "MESPACK R1",
-      "falhas": 3,
-      "horas": 0.3833,
+      "tag": "20556",
+      "componente": "CONJUNTO DESBOBINADOR MESPACK E ",
+      "equipamento": "MESPACK E",
+      "falhas": 4,
+      "horas": 0.3667,
       "por_turno": {
         "1": {
           "horas": 0.0667,
           "falhas": 1
         },
         "2": {
-          "horas": 0.3167,
+          "horas": 0.2,
           "falhas": 2
         },
         "3": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.1,
+          "falhas": 1
         }
       },
       "ocorrencias": [
         {
           "data": "2026-11-28",
-          "inicio": "11:05",
-          "fim": "11:09",
+          "inicio": "10:01",
+          "fim": "10:05",
           "turno": 1,
           "departamento": "Mecânica",
           "falhas": 1,
           "horas": 0.0667,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "troca da faca de filme do desbobinador."
         },
         {
           "data": "2026-11-28",
-          "inicio": "18:07",
-          "fim": "18:10",
+          "inicio": "19:56",
+          "fim": "20:04",
           "turno": 2,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.05,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
+          "horas": 0.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste na faca do desbobinador "
         },
         {
           "data": "2026-11-28",
-          "inicio": "22:06",
-          "fim": "22:22",
+          "inicio": "20:08",
+          "fim": "20:12",
           "turno": 2,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.2667,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
+          "horas": 0.0667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste na faca do desbobinador "
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "23:57",
+          "fim": "00:03",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Manutenção no desbobinador "
         }
       ]
     },
@@ -2695,74 +2782,18 @@
       ]
     },
     {
-      "tag": "RB09",
-      "componente": "ROBO  EMPILHADOR DE BANDEJA VEGETAIS",
+      "tag": "31194",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK R1",
       "equipamento": "MESPACK R1",
       "falhas": 3,
-      "horas": 0.1667,
-      "por_turno": {
-        "1": {
-          "horas": 0.1,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0667,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "06:36",
-          "fim": "06:40",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "ROBO EMPILHADOR EM FALHA",
-          "obs": ""
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "11:09",
-          "fim": "11:11",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "ROBO EMPILHADOR EM FALHA",
-          "obs": ""
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "14:56",
-          "fim": "15:00",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "ROBO EMPILHADOR EM FALHA",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "30463",
-      "componente": "CABEÇOTE SUPERIOR 60L2",
-      "equipamento": "60l2",
-      "falhas": 2,
       "horas": 0.3833,
       "por_turno": {
         "1": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.0667,
+          "falhas": 1
         },
         "2": {
-          "horas": 0.3833,
+          "horas": 0.3167,
           "falhas": 2
         },
         "3": {
@@ -2773,159 +2804,35 @@
       "ocorrencias": [
         {
           "data": "2026-11-28",
-          "inicio": "15:57",
-          "fim": "16:16",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.3167,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "troca rolete 2-operacao, polimento placa 1"
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "19:56",
-          "fim": "20:00",
-          "turno": 2,
+          "inicio": "11:05",
+          "fim": "11:09",
+          "turno": 1,
           "departamento": "Mecânica",
           "falhas": 1,
           "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento placa 6"
-        }
-      ]
-    },
-    {
-      "tag": "31505",
-      "componente": "SISTEMA DE MANGUEIRA DE AR COMPRIMIDO ROBO MESPACK RETORT 01 COLETA DE SACHE",
-      "equipamento": "MESPACK R1",
-      "falhas": 2,
-      "horas": 0.4167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.4167,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "19:28",
-          "fim": "19:33",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "automação "
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "20:08",
-          "fim": "20:28",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.3333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "automação "
-        }
-      ]
-    },
-    {
-      "tag": "20572",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK E",
-      "equipamento": "MESPACK E",
-      "falhas": 2,
-      "horas": 0.9833,
-      "por_turno": {
-        "1": {
-          "horas": 0.9833,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "10:35",
-          "fim": "11:04",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.4833,
-          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "motivo": "AJUSTE NAS PINÇAS",
           "obs": ""
         },
         {
           "data": "2026-11-28",
-          "inicio": "11:04",
-          "fim": "11:34",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.5,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "Ajuste de eletro válvula "
-        }
-      ]
-    },
-    {
-      "tag": "20492",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK A",
-      "equipamento": "MESPACK A",
-      "falhas": 2,
-      "horas": 0.6167,
-      "por_turno": {
-        "1": {
-          "horas": 0.2333,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.3833,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "14:21",
-          "fim": "14:35",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.2333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "limpeza na valvula "
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "20:01",
-          "fim": "20:24",
+          "inicio": "18:07",
+          "fim": "18:10",
           "turno": 2,
-          "departamento": "Elétrica",
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.3833,
-          "motivo": "LIMPEZA ELETROVÁLVULA",
+          "horas": 0.05,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "22:06",
+          "fim": "22:22",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2667,
+          "motivo": "AJUSTE NAS PINÇAS",
           "obs": ""
         }
       ]
@@ -2972,6 +2879,141 @@
           "horas": 0.45,
           "motivo": "LIMPEZA ELETROVÁLVULA",
           "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "31404",
+      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 2,
+      "horas": 0.1,
+      "por_turno": {
+        "1": {
+          "horas": 0.05,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.05,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-28",
+          "inicio": "07:04",
+          "fim": "07:07",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "TROCA DE VENTOSAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "22:39",
+          "fim": "22:42",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "TROCA DE VENTOSAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "32299",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK G",
+      "equipamento": "MESPACK G",
+      "falhas": 2,
+      "horas": 0.2333,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.2333,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-28",
+          "inicio": "16:43",
+          "fim": "16:53",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "17:21",
+          "fim": "17:25",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "32304",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK G",
+      "equipamento": "MESPACK G",
+      "falhas": 2,
+      "horas": 0.6,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.1833,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.4167,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-28",
+          "inicio": "01:35",
+          "fim": "02:00",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.4167,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "21:11",
+          "fim": "21:22",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste no bico 06"
         }
       ]
     }
@@ -3588,6 +3630,84 @@
       ]
     },
     {
+      "tag": "31411",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 5,
+      "horas": 0.6833,
+      "por_turno": {
+        "1": {
+          "horas": 0.2833,
+          "falhas": 4
+        },
+        "2": {
+          "horas": 0.4,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-28",
+          "inicio": "11:39",
+          "fim": "11:41",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "12:00",
+          "fim": "12:03",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "13:23",
+          "fim": "13:30",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "14:09",
+          "fim": "14:14",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "14:45",
+          "fim": "15:09",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.4,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "20492",
       "componente": "SISTEMA DE DOSAGEM BICOS MESPACK A",
       "equipamento": "MESPACK A",
@@ -3757,51 +3877,6 @@
       ]
     },
     {
-      "tag": "31505",
-      "componente": "SISTEMA DE MANGUEIRA DE AR COMPRIMIDO ROBO MESPACK RETORT 01 COLETA DE SACHE",
-      "equipamento": "MESPACK R1",
-      "falhas": 2,
-      "horas": 0.4167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.4167,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "19:28",
-          "fim": "19:33",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "automação "
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "20:08",
-          "fim": "20:28",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.3333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "automação "
-        }
-      ]
-    },
-    {
       "tag": "INK15",
       "componente": "INKJET MESPACK G",
       "equipamento": "MESPACK G",
@@ -3847,6 +3922,119 @@
       ]
     },
     {
+      "tag": "INK08",
+      "componente": "INKJET MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 1,
+      "horas": 0.4167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.4167,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-28",
+          "inicio": "15:58",
+          "fim": "16:23",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.4167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "limpeza do canhão e retirada a falha do indjet "
+        }
+      ]
+    },
+    {
+      "tag": "31505",
+      "componente": "SISTEMA DE MANGUEIRA DE AR COMPRIMIDO ROBO MESPACK RETORT 01 COLETA DE SACHE",
+      "equipamento": "MESPACK R1",
+      "falhas": 2,
+      "horas": 0.4167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.4167,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-28",
+          "inicio": "19:28",
+          "fim": "19:33",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "automação "
+        },
+        {
+          "data": "2026-11-28",
+          "inicio": "20:08",
+          "fim": "20:28",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.3333,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "automação "
+        }
+      ]
+    },
+    {
+      "tag": "31069",
+      "componente": "GARRAFA DE NIVEL DE ÁGUA FERLO 6",
+      "equipamento": "MESPACK R2",
+      "falhas": 1,
+      "horas": 0.4167,
+      "por_turno": {
+        "1": {
+          "horas": 0.4167,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-11-28",
+          "inicio": "10:38",
+          "fim": "11:03",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.4167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "devido manutenção no sensor do nível do ferlo 06"
+        }
+      ]
+    },
+    {
       "tag": "30336",
       "componente": "MOTOR ELETRICO DO REDUTOR DA ESTEIRA DE SELECAO DE GRÃOS LINHA 001",
       "equipamento": "60L1",
@@ -3877,141 +4065,6 @@
           "horas": 0.3833,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "esteira do branqueador com defeito "
-        }
-      ]
-    },
-    {
-      "tag": "31194",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK R1",
-      "equipamento": "MESPACK R1",
-      "falhas": 3,
-      "horas": 0.3833,
-      "por_turno": {
-        "1": {
-          "horas": 0.0667,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.3167,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "11:05",
-          "fim": "11:09",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "18:07",
-          "fim": "18:10",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "22:06",
-          "fim": "22:22",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.2667,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "30463",
-      "componente": "CABEÇOTE SUPERIOR 60L2",
-      "equipamento": "60l2",
-      "falhas": 2,
-      "horas": 0.3833,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.3833,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "15:57",
-          "fim": "16:16",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.3167,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "troca rolete 2-operacao, polimento placa 1"
-        },
-        {
-          "data": "2026-11-28",
-          "inicio": "19:56",
-          "fim": "20:00",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento placa 6"
-        }
-      ]
-    },
-    {
-      "tag": "31189",
-      "componente": "CONJUNTO DE ARRASTE DE EMBALAGEM MESPACK R1",
-      "equipamento": "MESPACK R1",
-      "falhas": 1,
-      "horas": 0.3667,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.3667,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-28",
-          "inicio": "03:11",
-          "fim": "03:33",
-          "turno": 3,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.3667,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "calibragem da fotocélula "
         }
       ]
     }
@@ -4051,15 +4104,15 @@
     },
     {
       "mes": "novembro",
-      "falhas": 2885
+      "falhas": 2882
     }
   ],
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 255.3333,
-      "horas_paradas": 20.4,
-      "disponibilidade_pct": 92.0104,
-      "indisponibilidade_pct": 7.9896
+      "horas_paradas": 20.15,
+      "disponibilidade_pct": 92.1084,
+      "indisponibilidade_pct": 7.8916
     },
     "departamentos": {
       "Elétrica": {
@@ -4076,9 +4129,9 @@
       },
       "Automação": {
         "horas_disponiveis": 68.3333,
-        "horas_paradas": 6.2,
-        "disponibilidade_pct": 90.9268,
-        "indisponibilidade_pct": 9.0732
+        "horas_paradas": 5.95,
+        "disponibilidade_pct": 91.2927,
+        "indisponibilidade_pct": 8.7073
       }
     }
   },
@@ -4086,12 +4139,12 @@
     "mes": "novembro",
     "ano": 2026,
     "ate": "2026-11-28",
-    "falhas": 2769,
-    "horas_paradas": 508.1596,
+    "falhas": 2768,
+    "horas_paradas": 507.9096,
     "horas_disponiveis": 5542.3833,
-    "mtbf_min": 109.0839,
-    "disponibilidade_pct": 90.8314,
-    "indisponibilidade_pct": 9.1686,
+    "mtbf_min": 109.1288,
+    "disponibilidade_pct": 90.8359,
+    "indisponibilidade_pct": 9.1641,
     "meta_mtbf": 300,
     "status": "abaixo"
   }
