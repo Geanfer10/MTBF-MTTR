@@ -129,6 +129,9 @@
   .seg button{border:0; background:var(--panel); padding:6px 12px; font-size:12px; cursor:pointer; color:var(--text-dim); font-weight:600;}
   .seg button.on{background:var(--green); color:#fff;}
   .comp-table-wrap{max-height:420px; overflow:auto; margin-top:12px; border:1px solid var(--border); border-radius:10px;}
+  .comp-table-wrap.aberta{max-height:none;}
+  .btn-expandir{display:block; margin:10px auto 0; padding:7px 18px; border:1px solid var(--border); background:var(--panel-2); color:var(--text-dim); border-radius:999px; font:600 12px 'Inter',sans-serif; cursor:pointer;}
+  .btn-expandir:hover{border-color:var(--cyan); color:var(--cyan);}
   .comp-table{width:100%; border-collapse:collapse; font-size:12px;}
   .comp-table th{position:sticky; top:0; background:var(--panel-2); text-align:left; padding:8px 10px; font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--text-dim); z-index:1;}
   .comp-table td{padding:7px 10px; border-top:1px solid var(--border); vertical-align:top;}
@@ -382,10 +385,12 @@
         <div class="comp-sub" id="compRankSub"></div>
         <div class="chart-box top10"><canvas id="chartCompPareto"></canvas></div>
         <div class="comp-table-wrap"><table class="comp-table" id="tableComp"></table></div>
+        <button type="button" class="btn-expandir" onclick="alternaLista(this)">▼ Abrir lista completa</button>
       </div>
       <div class="card" style="margin-top:14px">
         <h3>Eventos de processo e espera <span class="comp-sub" style="display:inline">— falta de grelha, esteirão parado, aguardando mecânico/elétrica, falha de comunicação (fora do ranking de peças)</span></h3>
         <div class="comp-table-wrap"><table class="comp-table" id="tableEventos"></table></div>
+        <button type="button" class="btn-expandir" onclick="alternaLista(this)">▼ Abrir lista completa</button>
       </div>
     </div>
 
@@ -1902,6 +1907,12 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
 });
 
 init();
+function alternaLista(b){
+  const w=b.previousElementSibling, abrir=!w.classList.contains('aberta');
+  w.classList.toggle('aberta',abrir);
+  b.textContent=abrir?'▲ Minimizar lista':'▼ Abrir lista completa';
+  if(!abrir){ w.scrollTop=0; w.scrollIntoView({block:'nearest',behavior:'smooth'}); }
+}
 </script>
 </body>
 </html>
