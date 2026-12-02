@@ -26,9 +26,9 @@
       linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px) 0 0/34px 100%,
       var(--bg);
     color:var(--text); font-family:'Inter',sans-serif;
-    padding: 28px 20px 60px; min-height:100vh;
+    padding: 24px clamp(16px, 2vw, 40px) 60px; min-height:100vh;
   }
-  .wrap{max-width:1320px; margin:0 auto;}
+  .wrap{max-width:none; width:100%; margin:0 auto;}
   header{display:flex; justify-content:space-between; align-items:flex-end; padding-bottom:20px; margin-bottom:18px; border-bottom:2px solid var(--cyan); flex-wrap:wrap; gap:16px;}
   .eyebrow{font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.14em; color:var(--cyan); text-transform:uppercase; margin-bottom:8px; display:flex; align-items:center; gap:8px;}
   .eyebrow .dot{width:6px; height:6px; border-radius:50%; background:var(--cyan); box-shadow:0 0 8px var(--cyan); animation:pulse 2s infinite;}
