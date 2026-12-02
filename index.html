@@ -132,6 +132,24 @@
   .comp-table-wrap.aberta{max-height:none;}
   .btn-expandir{display:block; margin:10px auto 0; padding:7px 18px; border:1px solid var(--border); background:var(--panel-2); color:var(--text-dim); border-radius:999px; font:600 12px 'Inter',sans-serif; cursor:pointer;}
   .btn-expandir:hover{border-color:var(--cyan); color:var(--cyan);}
+  .pl-top{display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;}
+  .pl-chk{display:inline-flex; align-items:center; gap:7px; font-size:12px; color:var(--text-dim); cursor:pointer; user-select:none; border:1px solid var(--border); border-radius:8px; padding:6px 10px; background:var(--panel);}
+  .pl-kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:14px 0 4px;}
+  @media(max-width:820px){.pl-kpis{grid-template-columns:repeat(2,1fr);}}
+  .pl-bar{height:8px; background:var(--border-soft); border-radius:4px; overflow:hidden; min-width:60px;}
+  .pl-bar i{display:block; height:100%; background:var(--green); border-radius:4px;}
+  #tablePL tr.pl-fam td:nth-child(2){font-weight:600;}
+  #tablePL tr.pl-fam.aberta td{background:#E9F3EC;}
+  #tablePL tr.pl-det > td{background:#F7FBF8; padding:12px 14px 16px;}
+  .pl-chips{display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 12px;}
+  .pl-chip{border:1px solid var(--border); background:var(--panel); border-radius:999px; padding:3px 10px; font-size:11.5px; white-space:nowrap;}
+  .pl-chip b{font-family:'JetBrains Mono',monospace;}
+  .pl-sub{font-size:10.5px; text-transform:uppercase; letter-spacing:.05em; color:var(--text-dim); font-weight:600; margin-top:6px;}
+  .pl-mini{width:100%; border-collapse:collapse; font-size:11.5px; margin-top:4px;}
+  .pl-mini td, .pl-mini th{padding:4px 8px; border-top:1px solid var(--border); text-align:left;}
+  .pl-mini th{font-size:10px; color:var(--text-dim); text-transform:uppercase; border-top:0;}
+  .pl-mini td.n, .pl-mini th.n{text-align:right; font-family:'JetBrains Mono',monospace; white-space:nowrap;}
+  .pl-wrap{overflow-x:auto;}
   .comp-table{width:100%; border-collapse:collapse; font-size:12px;}
   .comp-table th{position:sticky; top:0; background:var(--panel-2); text-align:left; padding:8px 10px; font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--text-dim); z-index:1;}
   .comp-table td{padding:7px 10px; border-top:1px solid var(--border); vertical-align:top;}
@@ -288,6 +306,7 @@
   <div class="tabs">
     <button class="tab-btn active" data-tab="geral">Visão Geral</button>
     <button class="tab-btn" data-tab="avancado">Análise Avançada</button>
+    <button class="tab-btn" data-tab="longas">Paradas &gt; 10 min</button>
   </div>
 
   <!-- ==================== TAB 1: VISÃO GERAL ==================== -->
@@ -414,6 +433,24 @@
     <div class="section">
       <div class="section-head"><h2>Pareto 80/20 — equipamentos críticos</h2><div class="idx">12</div><div class="line"></div></div>
       <div class="card"><h3>Horas paradas x % acumulado</h3><div class="chart-box top10"><canvas id="chartPareto"></canvas></div></div>
+    </div>
+  </div>
+
+  <!-- ==================== TAB 3: PARADAS ACIMA DE 10 MIN ==================== -->
+  <div class="tab-content" id="tab-longas">
+    <div class="section">
+      <div class="card">
+        <div class="pl-top">
+          <div>
+            <h3 style="margin-bottom:2px">Paradas acima de 10 minutos — por família de componente</h3>
+            <div class="comp-sub" id="plSub">Soma todas as TAGs do mesmo item em todas as máquinas (ex.: todos os bicos de dosagem, todos os desbobinadores, todas as selagens).</div>
+          </div>
+          <label class="pl-chk"><input type="checkbox" id="plRobotica"> Incluir robótica (falta de grelha / esteirão parado)</label>
+        </div>
+        <div class="pl-kpis" id="plKpis"></div>
+        <div class="comp-sub">Clique numa família para ver as máquinas, os componentes somados e as maiores paradas.</div>
+        <div class="comp-table-wrap pl-wrap" style="max-height:none"><table class="comp-table" id="tablePL"></table></div>
+      </div>
     </div>
   </div>
 
@@ -975,6 +1012,7 @@ function render(data, periodHours, isPeriod, dayCount, equipamentoFiltro, equipP
 
   // Ranking Pareto de peças, eventos, matriz de criticidade e reincidência (base completa: componentes.json)
   renderComponentes();
+  renderParadasLongas();
 
   const paretoSorted = [...EQUIP].sort((a,b)=>b.horas-a.horas);
   let acc = 0;
@@ -1913,6 +1951,156 @@ function alternaLista(b){
   b.textContent=abrir?'▲ Minimizar lista':'▼ Abrir lista completa';
   if(!abrir){ w.scrollTop=0; w.scrollIntoView({block:'nearest',behavior:'smooth'}); }
 }
+
+// ==================== ABA: PARADAS ACIMA DE 10 MIN ====================
+let plBase = null, plCarregando = null, plAberta = null;
+const PL_REGRAS = [
+  ['Sistema de dosagem (bicos)', /DOSAGEM BICOS/],
+  ['Desbobinador', /DESBOBINADOR/],
+  ['Selagem (superior, inferior, vertical e resfriamento)', /SELAGEM/],
+  ['Carro móvel', /CARRO MOVEL/],
+  ['Cabeçote superior (envase / recravadeira)', /^CABE[ÇC]OTE SUPERIOR/],
+  ['Inkjet', /INKJET/],
+  ['Esteira indexadora de sachê (inclui canecas)', /INDEX/],
+  ['Arraste de embalagem', /ARRASTE DE EMBALAGEM/],
+  ['Facas', /CONJUNTO DE FACAS/],
+  ['Abridor de embalagem', /ABRIDOR DE EMBALAGEM/],
+  ['Esticador de embalagens', /ESTICADOR/],
+  ['Formador de embalagem', /FORMADOR DE EMBALAGEM/],
+  ['Falta de grelha (robótica)', /FALTA DE GRELHA/],
+  ['Esteirão parado (robótica)', /ESTEIR[ÃA]O PARADO/],
+  ['Robôs (garra, ventosa, desempilhador, empilhador, painel)', /ROBO|VENTOSA/],
+  ['Transfer / transferidor de bandeja', /TRANSFER/],
+  ['Esteiras e correntes de transporte (cadenas, coleta, rolos)', /CADENA|ESTEIRA COLETA|ESTEIRA TALISCADA|ESTEIRA DE ROLOS|CORRENTE TRANSPORTADORA|ROSCA SEM FIM/],
+  ['Painel operacional', /PAINEL OPERACIONAL|PAINEL DE OPERA/],
+  ['Rotuladeira TopDown', /ROTULAD/],
+  ['Dosador volumétrico TopDown', /DOSADOR VOLUMETRICO/],
+  ['Pasteurizador (inclui bombas e válvulas)', /PASTEURIZADOR/],
+  ['Motores e redutores', /^MOTOR|^REDUTOR/],
+  ['Bombas', /^BOMBA/],
+  ['Aguardando mecânico (espera)', /AGUARDANDO MEC/],
+  ['Aguardando elétrica (espera)', /AGUARDANDO ELE/],
+  ['Falha de comunicação / rede (FEL01, EtherCAT)', /COMUNICA|ETHERCAT/],
+  ['Inversor de frequência', /INVERSOR/],
+];
+const PL_OUTROS = 'Outros (itens isolados)';
+const plFamCache = {};
+function plFamilia(comp){
+  if(plFamCache[comp]) return plFamCache[comp];
+  const c = String(comp).toUpperCase();
+  let f = PL_OUTROS;
+  for(const [nome, rx] of PL_REGRAS){ if(rx.test(c)){ f = nome; break; } }
+  return (plFamCache[comp] = f);
+}
+function carregaPL(){
+  if(plBase) return Promise.resolve(plBase);
+  if(!plCarregando){
+    plCarregando = fetchJSON(DATA_DIR + 'paradas_longas.json')
+      .then(b => (plBase = b))
+      .catch(err => { console.warn('paradas_longas.json indisponível', err); plCarregando = null; return null; });
+  }
+  return plCarregando;
+}
+function plMin(m){ const t = Math.round(m || 0); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); }
+function plFiltra(datas){
+  const set = new Set(datas);
+  const turno = document.getElementById('turnoSelect').value;
+  const equip = document.getElementById('equipSelect').value;
+  const rob = document.getElementById('plRobotica').checked;
+  return plBase.linhas.filter(l => {
+    if(!set.has(l[0])) return false;
+    if(turno !== 'all' && String(l[3]) !== String(turno)) return false;
+    if(equip !== 'all' && l[1] !== String(equip).toUpperCase()) return false;
+    if(!rob && String(plBase.meta[l[4]][0]).startsWith('ROBOTICA')) return false;
+    return true;
+  });
+}
+function plAgrupa(linhas){
+  const fam = {};
+  linhas.forEach(l => {
+    const m = plBase.meta[l[4]], f = plFamilia(m[1]);
+    const o = fam[f] || (fam[f] = {f, n:0, min:0, max:0, maq:{}, comp:{}, oc:[]});
+    o.n++; o.min += l[5]; o.max = Math.max(o.max, l[5]);
+    const q = o.maq[l[1]] || (o.maq[l[1]] = {n:0, min:0}); q.n++; q.min += l[5];
+    const ck = l[4], c = o.comp[ck] || (o.comp[ck] = {tag:m[0], comp:m[1], n:0, min:0, maq:{}});
+    c.n++; c.min += l[5]; c.maq[l[1]] = (c.maq[l[1]] || 0) + 1;
+    o.oc.push(l);
+  });
+  return fam;
+}
+function renderParadasLongas(){
+  const tb = document.getElementById('tablePL');
+  if(!tb) return;
+  if(!plBase){
+    tb.innerHTML = '<tbody><tr><td>Carregando paradas…</td></tr></tbody>';
+    carregaPL().then(b => { if(b) renderParadasLongas(); else tb.innerHTML = '<tbody><tr><td>Base de paradas longas ainda não gerada — aguarde o próximo processamento do robô.</td></tr></tbody>'; });
+    return;
+  }
+  const todas = new Set(plBase.linhas.map(l => l[0]));
+  const datas = currentDates.slice();
+  const ant = periodoAnterior(datas);
+  const rot = rotulosPeriodo(datas, ant);
+  const temAnt = ant.length > 0;
+  const A = plFiltra(datas), B = plFiltra(ant);
+  const FA = plAgrupa(A), FB = plAgrupa(B);
+  const totN = A.length, totMin = A.reduce((s, l) => s + l[5], 0);
+  const lim = plBase.minimo || 10;
+
+  const turno = document.getElementById('turnoSelect').value, equip = document.getElementById('equipSelect').value;
+  const filtros = [turno !== 'all' ? `turno ${turno}` : 'todos os turnos', equip !== 'all' ? equip : 'todas as máquinas',
+    document.getElementById('plRobotica').checked ? 'com robótica' : 'sem robótica (ROBOTICA01-04)'].join(' · ');
+  document.getElementById('plSub').innerHTML = `Paradas com mais de ${lim} min, somando todas as TAGs do mesmo item em todas as máquinas (ex.: todos os bicos de dosagem, todos os desbobinadores, todas as selagens). <b>${esc(rot.atual)}</b> · ${esc(filtros)}.`;
+
+  const fams = Object.values(FA).sort((x, y) => (x.f === PL_OUTROS) - (y.f === PL_OUTROS) || y.n - x.n || y.min - x.min);
+  const top = fams.find(x => x.f !== PL_OUTROS);
+  const kp = [
+    {cls:'crit-falhas', label:`Paradas > ${lim} min`, value: totN, foot: temAnt ? `${esc(rot.anterior)}: ${B.length} · ${deltaHtml(totN, B.length, true)}` : 'sem período anterior'},
+    {cls:'crit-horas', label:'Tempo total', value: plMin(totMin), foot: temAnt ? `${esc(rot.anterior)}: ${plMin(B.reduce((s,l)=>s+l[5],0))}` : 'soma das paradas'},
+    {cls:'crit-dias', label:'Média por parada', value: totN ? (totMin / totN).toFixed(1).replace('.', ',') + ' min' : '—', foot:'tempo médio de cada parada longa'},
+    {cls:'crit-meta', label:'Família que mais parou', value: top ? top.n : '—', foot: top ? esc(top.f) + ' · ' + plMin(top.min) : 'sem paradas no período'},
+  ];
+  document.getElementById('plKpis').innerHTML = kp.map(k => `<div class="kpi ${k.cls}"><div class="label">${k.label}</div><div class="value">${k.value}</div><div class="foot">${k.foot}</div></div>`).join('');
+
+  const maxN = Math.max(1, ...fams.map(x => x.n));
+  if(!fams.length){ tb.innerHTML = '<tbody><tr><td>Nenhuma parada acima de ' + lim + ' min no período/filtro selecionado.</td></tr></tbody>'; return; }
+  const linhas = fams.map((o, i) => {
+    const b = FB[o.f] || {n:0, min:0};
+    const aberta = plAberta === o.f;
+    let det = '';
+    if(aberta){
+      const maqs = Object.entries(o.maq).sort((x, y) => y[1].n - x[1].n || y[1].min - x[1].min);
+      const comps = Object.values(o.comp).sort((x, y) => y.n - x.n || y.min - x.min);
+      const maiores = o.oc.slice().sort((x, y) => y[5] - x[5]).slice(0, 15);
+      det = `<tr class="pl-det"><td colspan="10">
+        <div class="pl-sub">Por máquina</div>
+        <div class="pl-chips">${maqs.map(([q, v]) => `<span class="pl-chip">${esc(q)} · <b>${v.n}</b> · ${plMin(v.min)}</span>`).join('')}</div>
+        <div class="pl-sub">Componentes somados nesta família</div>
+        <table class="pl-mini"><thead><tr><th>TAG</th><th>Componente</th><th>Máquina(s)</th><th class="n">Paradas</th><th class="n">Tempo</th></tr></thead><tbody>
+        ${comps.map(c => `<tr><td class="n" style="text-align:left">${esc(c.tag || '—')}</td><td>${esc(c.comp)}</td><td>${esc(Object.keys(c.maq).join(', '))}</td><td class="n">${c.n}</td><td class="n">${plMin(c.min)}</td></tr>`).join('')}
+        </tbody></table>
+        <div class="pl-sub" style="margin-top:12px">Maiores paradas</div>
+        <table class="pl-mini"><thead><tr><th>Data</th><th>Máquina</th><th class="n">Turno</th><th class="n">Início</th><th>Componente</th><th>Observação</th><th class="n">Min</th></tr></thead><tbody>
+        ${maiores.map(l => `<tr><td class="n" style="text-align:left">${fmtDateBR(l[0]).slice(0,5)}</td><td>${esc(l[1])}</td><td class="n">${l[3] || '—'}</td><td class="n">${esc(l[6])}</td><td>${esc(plBase.meta[l[4]][1])}</td><td>${esc(l[7])}</td><td class="n">${Math.round(l[5])}</td></tr>`).join('')}
+        </tbody></table>
+      </td></tr>`;
+    }
+    return `<tr class="click pl-fam${aberta ? ' aberta' : ''}" data-f="${esc(o.f)}">
+      <td class="n">${i + 1}</td><td>${aberta ? '▾' : '▸'} ${esc(o.f)}<div class="maq">${Object.keys(o.comp).length} componente(s) · ${Object.keys(o.maq).length} máquina(s)</div></td>
+      <td class="n"><b>${o.n}</b></td><td class="n">${temAnt ? b.n : '—'}</td><td class="n">${deltaHtml(o.n, b.n, temAnt)}</td>
+      <td class="n">${plMin(o.min)}</td><td class="n">${(o.min / o.n).toFixed(1).replace('.', ',')} min</td><td class="n">${Math.round(o.max)} min</td>
+      <td class="n">${(o.n / totN * 100).toFixed(1).replace('.', ',')}%</td><td><div class="pl-bar"><i style="width:${(o.n / maxN * 100).toFixed(1)}%"></i></div></td>
+    </tr>${det}`;
+  }).join('');
+  tb.innerHTML = `<thead><tr><th class="n">#</th><th>Família</th><th class="n">Paradas<br>${esc(rot.atual)}</th><th class="n">Paradas<br>${esc(rot.anterior)}</th><th class="n">Diferença</th><th class="n">Tempo</th><th class="n">Média</th><th class="n">Maior</th><th class="n">% paradas</th><th style="min-width:90px"></th></tr></thead>
+    <tbody>${linhas}<tr class="pl-total"><td></td><td><b>TOTAL</b></td><td class="n"><b>${totN}</b></td><td class="n">${temAnt ? B.length : '—'}</td><td class="n">${deltaHtml(totN, B.length, temAnt)}</td><td class="n"><b>${plMin(totMin)}</b></td><td class="n">${totN ? (totMin / totN).toFixed(1).replace('.', ',') + ' min' : '—'}</td><td></td><td class="n">100%</td><td></td></tr></tbody>`;
+}
+document.addEventListener('click', e => {
+  const tr = e.target.closest && e.target.closest('#tablePL tr.pl-fam');
+  if(!tr) return;
+  plAberta = plAberta === tr.dataset.f ? null : tr.dataset.f;
+  renderParadasLongas();
+});
+document.addEventListener('change', e => { if(e.target && e.target.id === 'plRobotica') renderParadasLongas(); });
 </script>
 </body>
 </html>

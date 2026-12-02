@@ -315,6 +315,43 @@ def process_date(df, target_date, args, hd_df=None):
 EVENTO_TAGS = {"ROBOTICA01", "ROBOTICA02", "ROBOTICA03", "ROBOTICA04", "MECANICA01", "ELETRICA01", "FEL01"}
 
 
+PARADA_LONGA_MIN = 10  # minutos: paradas acima disso vão para data/paradas_longas.json
+
+
+def build_paradas_longas(df, minimo=PARADA_LONGA_MIN):
+    """Cada parada acima de `minimo` minutos (uma linha por ocorrência), para a aba "Paradas > 10 min".
+
+    meta:   lista de [tag, componente, tipo]
+    linhas: [data, equipamento, departamento, turno, idx_meta, minutos, inicio, observação/motivo]
+    """
+    d = df.copy()
+    d["_min"] = (pd.to_numeric(d["Tempo Parada (h decimal)"], errors="coerce").fillna(0.0) * 60).round(2)
+    d = d[d["_min"] > minimo]
+    comp = d["Componente"].fillna(d["MOTIVO"])
+    d["_tag"] = d["TAG"].fillna("").astype(str).str.strip().str.upper().replace({"NAN": "", "NONE": ""})
+    d["_comp"] = comp.fillna("").astype(str).str.strip().str.upper().replace({"NAN": "SEM COMPONENTE", "": "SEM COMPONENTE"})
+    d = d.sort_values(["Data Inicio"])
+    meta, idx, linhas = [], {}, []
+    for _, o in d.iterrows():
+        k = (o["_tag"], o["_comp"])
+        if k not in idx:
+            idx[k] = len(meta)
+            meta.append([k[0], k[1], "evento" if k[0] in EVENTO_TAGS else "peca"])
+        obs = o.get("Observação")
+        txt = str(obs) if pd.notna(obs) and str(obs).strip() else (str(o["MOTIVO"]) if pd.notna(o["MOTIVO"]) else "")
+        linhas.append([
+            o["Data Inicio"].date().isoformat(),
+            str(o["Equipamento"]).strip().upper() if pd.notna(o["Equipamento"]) else "SEM MÁQUINA",
+            str(o["Departamento"]).strip() if pd.notna(o["Departamento"]) else "",
+            int(o["Turno"]) if pd.notna(o["Turno"]) else 0,
+            idx[k],
+            float(o["_min"]),
+            _fmt_hora(o.get("Hora Inicio")),
+            txt.strip()[:90],
+        ])
+    return {"gerado_em": datetime.now().isoformat(timespec="minutes"), "minimo": minimo, "meta": meta, "linhas": linhas}
+
+
 def build_componentes(df):
     """Todos os componentes de todos os dias, por máquina e turno, em formato compacto.
 
@@ -452,6 +489,13 @@ def main():
     with open(comp_path, "w", encoding="utf-8") as f:
         json.dump(comp, f, ensure_ascii=False, separators=(",", ":"))
     print(f"OK: {comp_path} gerado ({len(comp['meta'])} componentes, {len(comp['dias'])} dias)")
+
+    # Paradas longas (> 10 min), uma linha por ocorrência
+    pl = build_paradas_longas(df)
+    pl_path = os.path.join(args.outdir, "paradas_longas.json")
+    with open(pl_path, "w", encoding="utf-8") as f:
+        json.dump(pl, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"OK: {pl_path} gerado ({len(pl['linhas'])} paradas acima de {pl['minimo']} min)")
 
 
 if __name__ == "__main__":
