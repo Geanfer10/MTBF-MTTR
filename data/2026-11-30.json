@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-12-02T21:42",
+  "updated_at": "2026-12-03T12:32",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1488,41 +1488,6 @@
           "componente": "CONJUNTO DE SELAGEM SUPERIOR MESPACK D "
         }
       ]
-    },
-    {
-      "name": "ROBO 011 ENCAIXOTAMENTO VEGETAIS LADO ESQUERDO",
-      "horas": 0.3333,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 0.3333,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-11-30",
-          "inicio": "06:51",
-          "fim": "07:11",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.3333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "troca de suporta quebrado da ventosa",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
-        }
-      ]
     }
   ],
   "turnos": {
@@ -1537,7 +1502,7 @@
       "3": 0.0538
     },
     "Mecânica": {
-      "1": 5.0333,
+      "1": 4.7,
       "2": 4.9833,
       "3": 3.4833
     }
@@ -3357,19 +3322,19 @@
     },
     {
       "mes": "novembro",
-      "falhas": 2982
+      "falhas": 2981
     },
     {
       "mes": "dezembro",
-      "falhas": 108
+      "falhas": 241
     }
   ],
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 192.6667,
-      "horas_paradas": 19.3872,
-      "disponibilidade_pct": 89.9375,
-      "indisponibilidade_pct": 10.0625
+      "horas_paradas": 19.0538,
+      "disponibilidade_pct": 90.1105,
+      "indisponibilidade_pct": 9.8895
     },
     "departamentos": {
       "Elétrica": {
@@ -3380,9 +3345,9 @@
       },
       "Mecânica": {
         "horas_disponiveis": 192.6667,
-        "horas_paradas": 13.5,
-        "disponibilidade_pct": 92.9931,
-        "indisponibilidade_pct": 7.0069
+        "horas_paradas": 13.1667,
+        "disponibilidade_pct": 93.1661,
+        "indisponibilidade_pct": 6.8339
       },
       "Automação": {
         "horas_disponiveis": 65.6667,
@@ -3396,12 +3361,12 @@
     "mes": "novembro",
     "ano": 2026,
     "ate": "2026-11-30",
-    "falhas": 2982,
-    "horas_paradas": 560.439,
+    "falhas": 2981,
+    "horas_paradas": 560.1056,
     "horas_disponiveis": 5921.3,
-    "mtbf_min": 107.8644,
-    "disponibilidade_pct": 90.5352,
-    "indisponibilidade_pct": 9.4648,
+    "mtbf_min": 107.9073,
+    "disponibilidade_pct": 90.5408,
+    "indisponibilidade_pct": 9.4592,
     "meta_mtbf": 300,
     "status": "abaixo"
   }
