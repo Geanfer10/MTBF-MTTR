@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "updated_at": "2026-12-04T12:16",
+  "updated_at": "2026-12-04T13:14",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -634,6 +634,145 @@
       ]
     },
     {
+      "name": "60L1",
+      "horas": 2.0735,
+      "horas_disponiveis": 15.0833,
+      "falhas": 9,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.8,
+          "falhas": 4
+        },
+        "3": {
+          "horas": 1.2735,
+          "falhas": 5
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-10-24",
+          "inicio": "03:23",
+          "fim": "03:28",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0735,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Polimento Cabeçote 3,5 e 6.",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "15:01",
+          "fim": "15:16",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.25,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 1,2, 3 e 5",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "15:42",
+          "fim": "15:51",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 3",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "18:20",
+          "fim": "18:28",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 1",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "18:37",
+          "fim": "18:53",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 3,1 e 5",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "23:04",
+          "fim": "23:08",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": "Aguardando mecânico.",
+          "tag": "MECANICA01",
+          "componente": "AGUARDANDO MECANICO"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "23:08",
+          "fim": "23:13",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Polimento.",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "23:19",
+          "fim": "23:27",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Polimento.",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-24",
+          "inicio": "23:27",
+          "fim": "00:22",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.9167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "Polimento e Ajuste.",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        }
+      ]
+    },
+    {
       "name": "MESPACK F",
       "horas": 1.7667,
       "horas_disponiveis": 19.5,
@@ -812,9 +951,9 @@
       ]
     },
     {
-      "name": "60l2",
+      "name": "60L2",
       "horas": 1.4333,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 15.0833,
       "falhas": 6,
       "por_turno": {
         "1": {
@@ -912,93 +1051,6 @@
       ]
     },
     {
-      "name": "60l1",
-      "horas": 1.2735,
-      "horas_disponiveis": 22.0,
-      "falhas": 5,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 1.2735,
-          "falhas": 5
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-10-24",
-          "inicio": "03:23",
-          "fim": "03:28",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0735,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "Polimento Cabeçote 3,5 e 6.",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-24",
-          "inicio": "23:04",
-          "fim": "23:08",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": "Aguardando mecânico.",
-          "tag": "MECANICA01",
-          "componente": "AGUARDANDO MECANICO"
-        },
-        {
-          "data": "2026-10-24",
-          "inicio": "23:08",
-          "fim": "23:13",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "Polimento.",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-24",
-          "inicio": "23:19",
-          "fim": "23:27",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "Polimento.",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-24",
-          "inicio": "23:27",
-          "fim": "00:22",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.9167,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "Polimento e Ajuste.",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        }
-      ]
-    },
-    {
       "name": "MESPACK D",
       "horas": 0.9167,
       "horas_disponiveis": 19.5,
@@ -1030,80 +1082,6 @@
           "obs": "ajuste das ventosas pinças e régua fixa",
           "tag": "20547",
           "componente": "CONJUNTO CARRO MOVEL MESPACK D "
-        }
-      ]
-    },
-    {
-      "name": "60L1",
-      "horas": 0.8,
-      "horas_disponiveis": 15.0833,
-      "falhas": 4,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.8,
-          "falhas": 4
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-10-24",
-          "inicio": "15:01",
-          "fim": "15:16",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.25,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 1,2, 3 e 5",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-24",
-          "inicio": "15:42",
-          "fim": "15:51",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.15,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 3",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-24",
-          "inicio": "18:20",
-          "fim": "18:28",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 1",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-24",
-          "inicio": "18:37",
-          "fim": "18:53",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.2667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 3,1 e 5",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
         }
       ]
     }
@@ -1684,7 +1662,7 @@
     {
       "tag": "30463",
       "componente": "CABEÇOTE SUPERIOR 60L2",
-      "equipamento": "60l2",
+      "equipamento": "60L2",
       "falhas": 6,
       "horas": 1.4333,
       "por_turno": {
@@ -1952,7 +1930,7 @@
     {
       "tag": "MECANICA01",
       "componente": "AGUARDANDO MECANICO",
-      "equipamento": "60l1",
+      "equipamento": "60L1",
       "falhas": 2,
       "horas": 0.1333,
       "por_turno": {
@@ -2378,7 +2356,7 @@
     {
       "tag": "30463",
       "componente": "CABEÇOTE SUPERIOR 60L2",
-      "equipamento": "60l2",
+      "equipamento": "60L2",
       "falhas": 6,
       "horas": 1.4333,
       "por_turno": {

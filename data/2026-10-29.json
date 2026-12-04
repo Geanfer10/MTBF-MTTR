@@ -1,6 +1,6 @@
 {
   "date": "2026-10-29",
-  "updated_at": "2026-12-04T12:16",
+  "updated_at": "2026-12-04T13:14",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1447,17 +1447,17 @@
     },
     {
       "name": "60L2",
-      "horas": 0.3333,
+      "horas": 0.4,
       "horas_disponiveis": 21.9833,
-      "falhas": 3,
+      "falhas": 4,
       "por_turno": {
         "1": {
           "horas": 0.15,
           "falhas": 2
         },
         "2": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.0667,
+          "falhas": 1
         },
         "3": {
           "horas": 0.1833,
@@ -1488,6 +1488,19 @@
           "horas": 0.05,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "polimento da placa 6",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        },
+        {
+          "data": "2026-10-29",
+          "inicio": "22:14",
+          "fim": "22:18",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 4",
           "tag": "30463",
           "componente": "CABEÇOTE SUPERIOR 60L2"
         },
@@ -1586,41 +1599,6 @@
           "obs": "Polimento de todos os cabeçotes.",
           "tag": "30433",
           "componente": "CABEÇOTE SUPERIOR 60L1"
-        }
-      ]
-    },
-    {
-      "name": "60l2",
-      "horas": 0.0667,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0667,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-10-29",
-          "inicio": "22:14",
-          "fim": "22:18",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 4",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
         }
       ]
     },

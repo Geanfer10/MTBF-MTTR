@@ -1,6 +1,6 @@
 {
   "date": "2026-10-21",
-  "updated_at": "2026-12-04T12:16",
+  "updated_at": "2026-12-04T13:14",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1011,6 +1011,158 @@
       ]
     },
     {
+      "name": "60L2",
+      "horas": 3.2667,
+      "horas_disponiveis": 23.3333,
+      "falhas": 10,
+      "por_turno": {
+        "1": {
+          "horas": 1.8333,
+          "falhas": 3
+        },
+        "2": {
+          "horas": 1.4333,
+          "falhas": 7
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-10-21",
+          "inicio": "06:50",
+          "fim": "06:54",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento nas placas 4 e 6",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "09:15",
+          "fim": "09:17",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento na placa 6",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "09:31",
+          "fim": "11:15",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 1.7333,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "falha no injekt ",
+          "tag": "INK11",
+          "componente": "INKJET RECRAVADEIRA 60L2"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "14:46",
+          "fim": "14:55",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": "",
+          "tag": "MECANICA01",
+          "componente": "AGUARDANDO MECANICO"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "14:55",
+          "fim": "15:00",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 2 e 5 ",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "15:07",
+          "fim": "15:11",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": "mecânico na 60l1",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "15:11",
+          "fim": "15:41",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.5,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 2 e 3 ",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "16:02",
+          "fim": "16:07",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 6",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "16:35",
+          "fim": "16:49",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": "mecânico na 60l1",
+          "tag": "MECANICA01",
+          "componente": "AGUARDANDO MECANICO"
+        },
+        {
+          "data": "2026-10-21",
+          "inicio": "16:49",
+          "fim": "17:08",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.3167,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento do rolete cabeçote 2",
+          "tag": "30463",
+          "componente": "CABEÇOTE SUPERIOR 60L2"
+        }
+      ]
+    },
+    {
       "name": "MESPACK R1",
       "horas": 2.7167,
       "horas_disponiveis": 24.0,
@@ -1332,67 +1484,6 @@
       ]
     },
     {
-      "name": "60l2",
-      "horas": 1.8333,
-      "horas_disponiveis": 22.0,
-      "falhas": 3,
-      "por_turno": {
-        "1": {
-          "horas": 1.8333,
-          "falhas": 3
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-10-21",
-          "inicio": "06:50",
-          "fim": "06:54",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento nas placas 4 e 6",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "09:15",
-          "fim": "09:17",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento na placa 6",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "09:31",
-          "fim": "11:15",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 1.7333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "falha no injekt ",
-          "tag": "INK11",
-          "componente": "INKJET RECRAVADEIRA 60L2"
-        }
-      ]
-    },
-    {
       "name": "MESPACK F",
       "horas": 1.7167,
       "horas_disponiveis": 15.9167,
@@ -1671,127 +1762,14 @@
       ]
     },
     {
-      "name": "60L2",
-      "horas": 1.4333,
-      "horas_disponiveis": 23.3333,
-      "falhas": 7,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 1.4333,
-          "falhas": 7
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-10-21",
-          "inicio": "14:46",
-          "fim": "14:55",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.15,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": "",
-          "tag": "MECANICA01",
-          "componente": "AGUARDANDO MECANICO"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "14:55",
-          "fim": "15:00",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 2 e 5 ",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "15:07",
-          "fim": "15:11",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": "mecânico na 60l1",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "15:11",
-          "fim": "15:41",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.5,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 2 e 3 ",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "16:02",
-          "fim": "16:07",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 6",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "16:35",
-          "fim": "16:49",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.2333,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": "mecânico na 60l1",
-          "tag": "MECANICA01",
-          "componente": "AGUARDANDO MECANICO"
-        },
-        {
-          "data": "2026-10-21",
-          "inicio": "16:49",
-          "fim": "17:08",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.3167,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento do rolete cabeçote 2",
-          "tag": "30463",
-          "componente": "CABEÇOTE SUPERIOR 60L2"
-        }
-      ]
-    },
-    {
       "name": "60L1",
-      "horas": 0.6167,
+      "horas": 0.75,
       "horas_disponiveis": 23.3333,
-      "falhas": 3,
+      "falhas": 4,
       "por_turno": {
         "1": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.1333,
+          "falhas": 1
         },
         "2": {
           "horas": 0.6167,
@@ -1803,6 +1781,19 @@
         }
       },
       "ocorrencias": [
+        {
+          "data": "2026-10-21",
+          "inicio": "06:56",
+          "fim": "07:04",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste na recravadeira ",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
         {
           "data": "2026-10-21",
           "inicio": "14:55",
@@ -1950,41 +1941,6 @@
           "obs": "",
           "tag": "20527",
           "componente": "CONJUNTO CARRO MOVEL MESPACK C "
-        }
-      ]
-    },
-    {
-      "name": "60l1",
-      "horas": 0.1333,
-      "horas_disponiveis": 22.0,
-      "falhas": 1,
-      "por_turno": {
-        "1": {
-          "horas": 0.1333,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-10-21",
-          "inicio": "06:56",
-          "fim": "07:04",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste na recravadeira ",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
         }
       ]
     }
@@ -3687,7 +3643,7 @@
     {
       "tag": "INK11",
       "componente": "INKJET RECRAVADEIRA 60L2",
-      "equipamento": "60l2",
+      "equipamento": "60L2",
       "falhas": 1,
       "horas": 1.7333,
       "por_turno": {

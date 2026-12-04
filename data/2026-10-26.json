@@ -1,6 +1,6 @@
 {
   "date": "2026-10-26",
-  "updated_at": "2026-12-04T12:16",
+  "updated_at": "2026-12-04T13:14",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -946,18 +946,18 @@
       ]
     },
     {
-      "name": "60l1",
-      "horas": 1.1833,
-      "horas_disponiveis": 22.0,
-      "falhas": 3,
+      "name": "60L1",
+      "horas": 1.65,
+      "horas_disponiveis": 19.5,
+      "falhas": 7,
       "por_turno": {
         "1": {
           "horas": 0.4167,
           "falhas": 1
         },
         "2": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.4667,
+          "falhas": 4
         },
         "3": {
           "horas": 0.7667,
@@ -990,6 +990,58 @@
           "obs": "Solda no encestador",
           "tag": "30511",
           "componente": "REDUTOR ESTEIRA PULMÃO ENCESTADOR LINHA 60L1"
+        },
+        {
+          "data": "2026-10-26",
+          "inicio": "16:10",
+          "fim": "16:20",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste no cabeçote 4",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-26",
+          "inicio": "16:46",
+          "fim": "16:51",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 3",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-26",
+          "inicio": "17:03",
+          "fim": "17:14",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 3",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
+        },
+        {
+          "data": "2026-10-26",
+          "inicio": "17:42",
+          "fim": "17:44",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa cabeçote 5",
+          "tag": "30433",
+          "componente": "CABEÇOTE SUPERIOR 60L1"
         },
         {
           "data": "2026-10-26",
@@ -1311,80 +1363,6 @@
       ]
     },
     {
-      "name": "60L1",
-      "horas": 0.4667,
-      "horas_disponiveis": 19.5,
-      "falhas": 4,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.4667,
-          "falhas": 4
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-10-26",
-          "inicio": "16:10",
-          "fim": "16:20",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste no cabeçote 4",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-26",
-          "inicio": "16:46",
-          "fim": "16:51",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 3",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-26",
-          "inicio": "17:03",
-          "fim": "17:14",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 3",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        },
-        {
-          "data": "2026-10-26",
-          "inicio": "17:42",
-          "fim": "17:44",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa cabeçote 5",
-          "tag": "30433",
-          "componente": "CABEÇOTE SUPERIOR 60L1"
-        }
-      ]
-    },
-    {
       "name": "MESPACK C",
       "horas": 0.3833,
       "horas_disponiveis": 22.5,
@@ -1420,9 +1398,9 @@
       ]
     },
     {
-      "name": "60l2",
+      "name": "60L2",
       "horas": 0.3667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 19.5,
       "falhas": 4,
       "por_turno": {
         "1": {
@@ -2316,7 +2294,7 @@
     {
       "tag": "30463",
       "componente": "CABEÇOTE SUPERIOR 60L2",
-      "equipamento": "60l2",
+      "equipamento": "60L2",
       "falhas": 4,
       "horas": 0.3667,
       "por_turno": {
@@ -3566,7 +3544,7 @@
     {
       "tag": "30511",
       "componente": "REDUTOR ESTEIRA PULMÃO ENCESTADOR LINHA 60L1",
-      "equipamento": "60l1",
+      "equipamento": "60L1",
       "falhas": 1,
       "horas": 0.4167,
       "por_turno": {
@@ -3701,7 +3679,7 @@
     {
       "tag": "30463",
       "componente": "CABEÇOTE SUPERIOR 60L2",
-      "equipamento": "60l2",
+      "equipamento": "60L2",
       "falhas": 4,
       "horas": 0.3667,
       "por_turno": {
