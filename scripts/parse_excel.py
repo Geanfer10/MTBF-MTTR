@@ -401,6 +401,8 @@ def main():
 
     df = pd.read_excel(args.file, sheet_name=SHEET)
     df["Data Inicio"] = pd.to_datetime(df["Data Inicio"], errors="coerce")
+    # Nome da máquina padronizado: "60l2" e "60L2" (ou "MESPACK A ") são a mesma máquina
+    df["Equipamento"] = df["Equipamento"].where(df["Equipamento"].isna(), df["Equipamento"].astype(str).str.strip().str.upper())
 
     # Linhas sem data (vazias ou com valor inválido) não têm como entrar em nenhum dia.
     # Em vez de quebrar o robô inteiro, ignora essas linhas e avisa quantas foram.
