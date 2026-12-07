@@ -1,13 +1,13 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-07T13:16",
+  "updated_at": "2026-12-07T13:31",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
     {
       "name": "MESPACK R2",
       "horas": 6.3,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 21.9833,
       "falhas": 29,
       "por_turno": {
         "1": {
@@ -406,7 +406,7 @@
     {
       "name": "MESPACK F",
       "horas": 6.1833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 30,
       "por_turno": {
         "1": {
@@ -818,7 +818,7 @@
     {
       "name": "MESPACK G",
       "horas": 4.55,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 23.5,
       "falhas": 6,
       "por_turno": {
         "1": {
@@ -918,7 +918,7 @@
     {
       "name": "MESPACK R1",
       "horas": 4.2667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 21.9833,
       "falhas": 37,
       "por_turno": {
         "1": {
@@ -1421,7 +1421,7 @@
     {
       "name": "MESPACK B",
       "horas": 4.0667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 20.0,
       "falhas": 15,
       "por_turno": {
         "1": {
@@ -1487,8 +1487,8 @@
           "horas": 0.7833,
           "motivo": "AJUSTE NA MORDAÇA SUPERIOR",
           "obs": "troca de molas",
-          "tag": "",
-          "componente": "AJUSTE NA MORDAÇA SUPERIOR"
+          "tag": "20499",
+          "componente": "CONJUNTO DE SELAGEM SUPERIOR MESPACK B "
         },
         {
           "data": "2026-12-04",
@@ -1500,8 +1500,8 @@
           "horas": 0.0333,
           "motivo": "AJUSTE NO BICO DE DOSAGEM",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NO BICO DE DOSAGEM"
+          "tag": "20512",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK B"
         },
         {
           "data": "2026-12-04",
@@ -1638,7 +1638,7 @@
     {
       "name": "MESPACK A",
       "horas": 2.7,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 20.0,
       "falhas": 7,
       "por_turno": {
         "1": {
@@ -1730,8 +1730,8 @@
           "horas": 1.3667,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "ajuste no esticador é gia ",
-          "tag": "20505",
-          "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK B "
+          "tag": "20485",
+          "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK A "
         },
         {
           "data": "2026-12-04",
@@ -1743,15 +1743,15 @@
           "horas": 0.15,
           "motivo": "AJUSTE NA MORDAÇA VERTICAL",
           "obs": "",
-          "tag": "20500",
-          "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK B "
+          "tag": "20480",
+          "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK A "
         }
       ]
     },
     {
       "name": "MESPACK E",
       "horas": 2.5333,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 24.0,
       "falhas": 21,
       "por_turno": {
         "1": {
@@ -2046,7 +2046,7 @@
     {
       "name": "MESPACK D",
       "horas": 2.1167,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 23.5,
       "falhas": 8,
       "por_turno": {
         "1": {
@@ -2172,7 +2172,7 @@
     {
       "name": "60L1",
       "horas": 1.95,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 21.9833,
       "falhas": 3,
       "por_turno": {
         "1": {
@@ -2233,7 +2233,7 @@
     {
       "name": "MESPACK C",
       "horas": 1.8333,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 23.5,
       "falhas": 9,
       "por_turno": {
         "1": {
@@ -2372,7 +2372,7 @@
     {
       "name": "60L2",
       "horas": 0.7667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 21.9833,
       "falhas": 5,
       "por_turno": {
         "1": {
@@ -2710,51 +2710,6 @@
       ]
     },
     {
-      "tag": "20492",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK A",
-      "equipamento": "MESPACK A",
-      "falhas": 2,
-      "horas": 0.3,
-      "por_turno": {
-        "1": {
-          "horas": 0.3,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-04",
-          "inicio": "10:05",
-          "fim": "10:18",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.2167,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "limpeza nas válvulas dos bicos "
-        },
-        {
-          "data": "2026-12-04",
-          "inicio": "11:35",
-          "fim": "11:40",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "limpeza na válvulas dos bicos "
-        }
-      ]
-    },
-    {
       "tag": "INK10",
       "componente": "INKJET RECRAVADEIRA 60L1",
       "equipamento": "60L1",
@@ -2800,8 +2755,53 @@
       ]
     },
     {
-      "tag": "20500",
-      "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK B ",
+      "tag": "20492",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK A",
+      "equipamento": "MESPACK A",
+      "falhas": 2,
+      "horas": 0.3,
+      "por_turno": {
+        "1": {
+          "horas": 0.3,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-04",
+          "inicio": "10:05",
+          "fim": "10:18",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "limpeza nas válvulas dos bicos "
+        },
+        {
+          "data": "2026-12-04",
+          "inicio": "11:35",
+          "fim": "11:40",
+          "turno": 1,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "limpeza na válvulas dos bicos "
+        }
+      ]
+    },
+    {
+      "tag": "20480",
+      "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK A ",
       "equipamento": "MESPACK A",
       "falhas": 1,
       "horas": 0.15,
@@ -2830,6 +2830,74 @@
           "horas": 0.15,
           "motivo": "AJUSTE NA MORDAÇA VERTICAL",
           "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "20499",
+      "componente": "CONJUNTO DE SELAGEM SUPERIOR MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.7833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.7833,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-04",
+          "inicio": "02:08",
+          "fim": "02:55",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.7833,
+          "motivo": "AJUSTE NA MORDAÇA SUPERIOR",
+          "obs": "troca de molas"
+        }
+      ]
+    },
+    {
+      "tag": "20485",
+      "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK A ",
+      "equipamento": "MESPACK A",
+      "falhas": 1,
+      "horas": 1.3667,
+      "por_turno": {
+        "1": {
+          "horas": 1.3667,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-04",
+          "inicio": "11:41",
+          "fim": "13:03",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 1.3667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste no esticador é gia "
         }
       ]
     },
@@ -2868,36 +2936,36 @@
       ]
     },
     {
-      "tag": "20505",
-      "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK B ",
-      "equipamento": "MESPACK A",
+      "tag": "20512",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK B",
+      "equipamento": "MESPACK B",
       "falhas": 1,
-      "horas": 1.3667,
+      "horas": 0.0333,
       "por_turno": {
         "1": {
-          "horas": 1.3667,
-          "falhas": 1
+          "horas": 0.0,
+          "falhas": 0
         },
         "2": {
           "horas": 0.0,
           "falhas": 0
         },
         "3": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.0333,
+          "falhas": 1
         }
       },
       "ocorrencias": [
         {
           "data": "2026-12-04",
-          "inicio": "11:41",
-          "fim": "13:03",
-          "turno": 1,
+          "inicio": "03:09",
+          "fim": "03:11",
+          "turno": 3,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 1.3667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste no esticador é gia "
+          "horas": 0.0333,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
         }
       ]
     }
@@ -2949,8 +3017,8 @@
       ]
     },
     {
-      "tag": "20505",
-      "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK B ",
+      "tag": "20485",
+      "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK A ",
       "equipamento": "MESPACK A",
       "falhas": 1,
       "horas": 1.3667,
@@ -3035,6 +3103,40 @@
           "horas": 0.4167,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "ajuste no guia é de pinça "
+        }
+      ]
+    },
+    {
+      "tag": "20499",
+      "componente": "CONJUNTO DE SELAGEM SUPERIOR MESPACK B ",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.7833,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.7833,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-04",
+          "inicio": "02:08",
+          "fim": "02:55",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.7833,
+          "motivo": "AJUSTE NA MORDAÇA SUPERIOR",
+          "obs": "troca de molas"
         }
       ]
     },
@@ -3162,8 +3264,8 @@
       ]
     },
     {
-      "tag": "20500",
-      "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK B ",
+      "tag": "20480",
+      "componente": "CONJUNTO DE SELAGEM VERTICAL MESPACK A ",
       "equipamento": "MESPACK A",
       "falhas": 1,
       "horas": 0.15,
@@ -3228,6 +3330,40 @@
           "obs": "polimento na placa do cabeçote 3"
         }
       ]
+    },
+    {
+      "tag": "20512",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK B",
+      "equipamento": "MESPACK B",
+      "falhas": 1,
+      "horas": 0.0333,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0333,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-04",
+          "inicio": "03:09",
+          "fim": "03:11",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": ""
+        }
+      ]
     }
   ],
   "evolucao_mensal": [
@@ -3274,29 +3410,29 @@
   ],
   "disponibilidade": {
     "geral": {
-      "horas_disponiveis": 286.0,
+      "horas_disponiveis": 262.4333,
       "horas_paradas": 37.9251,
-      "disponibilidade_pct": 86.7395,
-      "indisponibilidade_pct": 13.2605
+      "disponibilidade_pct": 85.5487,
+      "indisponibilidade_pct": 14.4513
     },
     "departamentos": {
       "Elétrica": {
-        "horas_disponiveis": 286.0,
+        "horas_disponiveis": 262.4333,
         "horas_paradas": 10.4667,
-        "disponibilidade_pct": 96.3403,
-        "indisponibilidade_pct": 3.6597
+        "disponibilidade_pct": 96.0117,
+        "indisponibilidade_pct": 3.9883
       },
       "Mecânica": {
-        "horas_disponiveis": 286.0,
+        "horas_disponiveis": 262.4333,
         "horas_paradas": 21.6433,
-        "disponibilidade_pct": 92.4324,
-        "indisponibilidade_pct": 7.5676
+        "disponibilidade_pct": 91.7528,
+        "indisponibilidade_pct": 8.2472
       },
       "Automação": {
-        "horas_disponiveis": 88.0,
+        "horas_disponiveis": 91.9667,
         "horas_paradas": 5.8151,
-        "disponibilidade_pct": 93.3919,
-        "indisponibilidade_pct": 6.6081
+        "disponibilidade_pct": 93.6769,
+        "indisponibilidade_pct": 6.3231
       }
     }
   },
@@ -3306,10 +3442,10 @@
     "ate": "2026-12-04",
     "falhas": 570,
     "horas_paradas": 114.1084,
-    "horas_disponiveis": 768.4667,
-    "mtbf_min": 68.8798,
-    "disponibilidade_pct": 85.1512,
-    "indisponibilidade_pct": 14.8488,
+    "horas_disponiveis": 1030.9,
+    "mtbf_min": 96.5044,
+    "disponibilidade_pct": 88.9312,
+    "indisponibilidade_pct": 11.0688,
     "meta_mtbf": 300,
     "status": "abaixo"
   }

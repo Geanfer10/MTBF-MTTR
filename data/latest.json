@@ -1,13 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-07T13:16",
+  "updated_at": "2026-12-07T13:31",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
     {
       "name": "MESPACK F",
       "horas": 4.2333,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 19.3333,
       "falhas": 24,
       "por_turno": {
         "1": {
@@ -341,7 +341,7 @@
     {
       "name": "MESPACK E",
       "horas": 3.9667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 19.3333,
       "falhas": 32,
       "por_turno": {
         "1": {
@@ -779,7 +779,7 @@
     {
       "name": "MESPACK R1",
       "horas": 2.8833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 14.7333,
       "falhas": 31,
       "por_turno": {
         "1": {
@@ -1204,7 +1204,7 @@
     {
       "name": "MESPACK R2",
       "horas": 2.6667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 14.7333,
       "falhas": 28,
       "por_turno": {
         "1": {
@@ -1590,7 +1590,7 @@
     {
       "name": "MESPACK G",
       "horas": 1.0833,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 20.0,
       "falhas": 6,
       "por_turno": {
         "1": {
@@ -1751,7 +1751,7 @@
     {
       "name": "MESPACK C",
       "horas": 0.25,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 18.6667,
       "falhas": 1,
       "por_turno": {
         "1": {
@@ -1786,7 +1786,7 @@
     {
       "name": "MESPACK B",
       "horas": 0.2167,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 19.3333,
       "falhas": 1,
       "por_turno": {
         "1": {
@@ -1821,7 +1821,7 @@
     {
       "name": "MESPACK A",
       "horas": 0.1667,
-      "horas_disponiveis": 22.0,
+      "horas_disponiveis": 19.3333,
       "falhas": 1,
       "por_turno": {
         "1": {
@@ -2226,29 +2226,29 @@
   ],
   "disponibilidade": {
     "geral": {
-      "horas_disponiveis": 286.0,
+      "horas_disponiveis": 235.6,
       "horas_paradas": 16.1,
-      "disponibilidade_pct": 94.3706,
-      "indisponibilidade_pct": 5.6294
+      "disponibilidade_pct": 93.1664,
+      "indisponibilidade_pct": 6.8336
     },
     "departamentos": {
       "Elétrica": {
-        "horas_disponiveis": 286.0,
+        "horas_disponiveis": 235.6,
         "horas_paradas": 2.5833,
-        "disponibilidade_pct": 99.0967,
-        "indisponibilidade_pct": 0.9033
+        "disponibilidade_pct": 98.9035,
+        "indisponibilidade_pct": 1.0965
       },
       "Mecânica": {
-        "horas_disponiveis": 286.0,
+        "horas_disponiveis": 235.6,
         "horas_paradas": 8.8167,
-        "disponibilidade_pct": 96.9172,
-        "indisponibilidade_pct": 3.0828
+        "disponibilidade_pct": 96.2578,
+        "indisponibilidade_pct": 3.7422
       },
       "Automação": {
-        "horas_disponiveis": 88.0,
+        "horas_disponiveis": 68.1333,
         "horas_paradas": 4.7,
-        "disponibilidade_pct": 94.6591,
-        "indisponibilidade_pct": 5.3409
+        "disponibilidade_pct": 93.1018,
+        "indisponibilidade_pct": 6.8982
       }
     }
   },
@@ -2258,10 +2258,10 @@
     "ate": "2026-12-05",
     "falhas": 698,
     "horas_paradas": 130.2084,
-    "horas_disponiveis": 768.4667,
-    "mtbf_min": 54.8646,
-    "disponibilidade_pct": 83.0561,
-    "indisponibilidade_pct": 16.9439,
+    "horas_disponiveis": 1266.5,
+    "mtbf_min": 97.6755,
+    "disponibilidade_pct": 89.719,
+    "indisponibilidade_pct": 10.281,
     "meta_mtbf": 300,
     "status": "abaixo"
   }
