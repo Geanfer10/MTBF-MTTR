@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-15T19:11",
+  "updated_at": "2026-12-15T19:41",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1318,8 +1318,8 @@
           "horas": 0.1167,
           "motivo": "AJUSTE DO ESTICADOR",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DO ESTICADOR"
+          "tag": "31192",
+          "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK R1"
         },
         {
           "data": "2026-12-13",
@@ -1474,8 +1474,8 @@
           "horas": 0.0333,
           "motivo": "AJUSTE DE VENTOSAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DE VENTOSAS"
+          "tag": "31191",
+          "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R1"
         },
         {
           "data": "2026-12-13",
@@ -4277,12 +4277,12 @@
       "tag": "31191",
       "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R1",
       "equipamento": "MESPACK R1",
-      "falhas": 1,
-      "horas": 0.75,
+      "falhas": 2,
+      "horas": 0.7833,
       "por_turno": {
         "1": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.0333,
+          "falhas": 1
         },
         "2": {
           "horas": 0.75,
@@ -4294,6 +4294,17 @@
         }
       },
       "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "13:46",
+          "fim": "13:48",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "AJUSTE DE VENTOSAS",
+          "obs": ""
+        },
         {
           "data": "2026-12-13",
           "inicio": "16:00",
