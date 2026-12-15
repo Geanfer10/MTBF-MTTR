@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-14T14:46",
+  "updated_at": "2026-12-15T19:11",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
@@ -1024,288 +1024,6 @@
       ]
     },
     {
-      "name": "MESPACK R1",
-      "horas": 3.4,
-      "horas_disponiveis": 17.1667,
-      "falhas": 20,
-      "por_turno": {
-        "1": {
-          "horas": 1.5833,
-          "falhas": 13
-        },
-        "2": {
-          "horas": 1.7,
-          "falhas": 6
-        },
-        "3": {
-          "horas": 0.1167,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-13",
-          "inicio": "00:56",
-          "fim": "01:03",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1167,
-          "motivo": "AJUSTE DO ESTICADOR",
-          "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DO ESTICADOR"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "06:35",
-          "fim": "06:50",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.25,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": "",
-          "tag": "",
-          "componente": "AGUARDANDO MECÂNICO"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "06:40",
-          "fim": "06:45",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "06:50",
-          "fim": "06:55",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
-          "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "07:02",
-          "fim": "07:06",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AJUSTE DO ESTICADOR",
-          "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DO ESTICADOR"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "07:16",
-          "fim": "07:39",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.3833,
-          "motivo": "CADENA 3 CHEIA",
-          "obs": "autoclave travado ",
-          "tag": "",
-          "componente": "CADENA 3 CHEIA"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "08:28",
-          "fim": "08:31",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
-          "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "08:44",
-          "fim": "08:48",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AJUSTE NA MORDAÇA INFERIOR",
-          "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NA MORDAÇA INFERIOR"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "08:58",
-          "fim": "09:02",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "FALTA DE GRELHA (BANDEJA)",
-          "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "10:31",
-          "fim": "10:39",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "FALTA DE GRELHA (BANDEJA)",
-          "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "11:04",
-          "fim": "11:14",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
-          "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "12:13",
-          "fim": "12:22",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.15,
-          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
-          "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "12:48",
-          "fim": "12:51",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
-          "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "13:46",
-          "fim": "13:48",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "AJUSTE DE VENTOSAS",
-          "obs": "",
-          "tag": "",
-          "componente": "AJUSTE DE VENTOSAS"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "14:45",
-          "fim": "15:10",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.4167,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "no injekt ",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "15:14",
-          "fim": "15:23",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.15,
-          "motivo": "FALTA DE GRELHA (BANDEJA)",
-          "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "16:00",
-          "fim": "16:45",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.75,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "troca das ventosas ,mant nas ventosas e troca de mola do conjunto de acionamento de ventosas",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "16:59",
-          "fim": "17:07",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "FALTA DE GRELHA (BANDEJA)",
-          "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "20:53",
-          "fim": "21:05",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.2,
-          "motivo": "FALTA DE GRELHA (BANDEJA)",
-          "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "21:32",
-          "fim": "21:35",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "FALTA DE GRELHA (BANDEJA)",
-          "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
-        }
-      ]
-    },
-    {
       "name": "MESPACK C",
       "horas": 3.3,
       "horas_disponiveis": 24.0,
@@ -1567,6 +1285,275 @@
           "obs": "rearmado o motor da seladora de tampas",
           "tag": "20393",
           "componente": "MOTOR ELÉTRICO REDUTOR ESTEIRA TRANSPORTE DE FRASCOS ROTULADEIRA TOPDOWN"
+        }
+      ]
+    },
+    {
+      "name": "MESPACK R1",
+      "horas": 3.0167,
+      "horas_disponiveis": 17.1667,
+      "falhas": 19,
+      "por_turno": {
+        "1": {
+          "horas": 1.2,
+          "falhas": 12
+        },
+        "2": {
+          "horas": 1.7,
+          "falhas": 6
+        },
+        "3": {
+          "horas": 0.1167,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "00:56",
+          "fim": "01:03",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "AJUSTE DO ESTICADOR",
+          "obs": "",
+          "tag": "",
+          "componente": "AJUSTE DO ESTICADOR"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "06:35",
+          "fim": "06:50",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.25,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": "",
+          "tag": "MECANICA01",
+          "componente": "AGUARDANDO MECANICO"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "06:40",
+          "fim": "06:45",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "",
+          "tag": "31194",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "06:50",
+          "fim": "06:55",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": "",
+          "tag": "TP-BJ11",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-11"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "07:02",
+          "fim": "07:06",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AJUSTE DO ESTICADOR",
+          "obs": "",
+          "tag": "31192",
+          "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "08:28",
+          "fim": "08:31",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": "",
+          "tag": "TP-BJ11",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-11"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "08:44",
+          "fim": "08:48",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AJUSTE NA MORDAÇA INFERIOR",
+          "obs": "",
+          "tag": "31185",
+          "componente": "CONJUNTO DE SELAGEM INFERIOR MESPACK R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "08:58",
+          "fim": "09:02",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": "",
+          "tag": "ROBOTICA03",
+          "componente": "FALTA DE GRELHA R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "10:31",
+          "fim": "10:39",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": "",
+          "tag": "ROBOTICA03",
+          "componente": "FALTA DE GRELHA R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "11:04",
+          "fim": "11:14",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": "",
+          "tag": "TP-BJ11",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-11"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "12:13",
+          "fim": "12:22",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": "",
+          "tag": "TP-BJ11",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-11"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "12:48",
+          "fim": "12:51",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": "",
+          "tag": "TP-BJ11",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-11"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "13:46",
+          "fim": "13:48",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "AJUSTE DE VENTOSAS",
+          "obs": "",
+          "tag": "",
+          "componente": "AJUSTE DE VENTOSAS"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "14:45",
+          "fim": "15:10",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.4167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "no injekt ",
+          "tag": "INK07",
+          "componente": "INKJET MESPACK R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "15:14",
+          "fim": "15:23",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": "",
+          "tag": "ROBOTICA03",
+          "componente": "FALTA DE GRELHA R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "16:00",
+          "fim": "16:45",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.75,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "troca das ventosas ,mant nas ventosas e troca de mola do conjunto de acionamento de ventosas",
+          "tag": "31191",
+          "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "16:59",
+          "fim": "17:07",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": "",
+          "tag": "ROBOTICA03",
+          "componente": "FALTA DE GRELHA R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "20:53",
+          "fim": "21:05",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.2,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": "",
+          "tag": "ROBOTICA03",
+          "componente": "FALTA DE GRELHA R1"
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "21:32",
+          "fim": "21:35",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": "",
+          "tag": "ROBOTICA03",
+          "componente": "FALTA DE GRELHA R1"
         }
       ]
     },
@@ -2181,7 +2168,7 @@
   ],
   "turnos": {
     "Automação": {
-      "1": 4.2167,
+      "1": 3.8333,
       "2": 3.4292,
       "3": 2.1167
     },
@@ -2839,6 +2826,173 @@
       ]
     },
     {
+      "tag": "ROBOTICA03",
+      "componente": "FALTA DE GRELHA R1",
+      "equipamento": "MESPACK R1",
+      "falhas": 6,
+      "horas": 0.7333,
+      "por_turno": {
+        "1": {
+          "horas": 0.2,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.5333,
+          "falhas": 4
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "08:58",
+          "fim": "09:02",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "10:31",
+          "fim": "10:39",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "15:14",
+          "fim": "15:23",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "16:59",
+          "fim": "17:07",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "20:53",
+          "fim": "21:05",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.2,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "21:32",
+          "fim": "21:35",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "TP-BJ11",
+      "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-11",
+      "equipamento": "MESPACK R1",
+      "falhas": 5,
+      "horas": 0.5,
+      "por_turno": {
+        "1": {
+          "horas": 0.5,
+          "falhas": 5
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "06:50",
+          "fim": "06:55",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "08:28",
+          "fim": "08:31",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "11:04",
+          "fim": "11:14",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "12:13",
+          "fim": "12:22",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "12:48",
+          "fim": "12:51",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "30463",
       "componente": "CABEÇOTE SUPERIOR 60L2",
       "equipamento": "60L2",
@@ -3107,62 +3261,6 @@
       ]
     },
     {
-      "tag": "20527",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK C ",
-      "equipamento": "MESPACK C",
-      "falhas": 3,
-      "horas": 0.2333,
-      "por_turno": {
-        "1": {
-          "horas": 0.1333,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.1,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-13",
-          "inicio": "13:45",
-          "fim": "13:50",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "AJUSTE NAS PINÇAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "13:58",
-          "fim": "14:01",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.05,
-          "motivo": "TROCA DE MOLA DAS PINÇAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "21:40",
-          "fim": "21:46",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        }
-      ]
-    },
-    {
       "tag": "20532",
       "componente": "SISTEMA DE DOSAGEM BICOS MESPACK C",
       "equipamento": "MESPACK C",
@@ -3219,6 +3317,62 @@
       ]
     },
     {
+      "tag": "20527",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK C ",
+      "equipamento": "MESPACK C",
+      "falhas": 3,
+      "horas": 0.2333,
+      "por_turno": {
+        "1": {
+          "horas": 0.1333,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.1,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "13:45",
+          "fim": "13:50",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "13:58",
+          "fim": "14:01",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "TROCA DE MOLA DAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "21:40",
+          "fim": "21:46",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "20525",
       "componente": "CONJUNTO ESTICADOR DE EMBALAGENS MESPACK C ",
       "equipamento": "MESPACK C",
@@ -3260,96 +3414,6 @@
           "horas": 0.0833,
           "motivo": "AJUSTE DO ESTICADOR",
           "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "INK11",
-      "componente": "INKJET RECRAVADEIRA 60L2",
-      "equipamento": "60L2",
-      "falhas": 2,
-      "horas": 0.3,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.3,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-13",
-          "inicio": "18:15",
-          "fim": "18:25",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "falha no indjet"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "21:00",
-          "fim": "21:08",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "defeito no pistão "
-        }
-      ]
-    },
-    {
-      "tag": "20367",
-      "componente": "DOSADOR VOLUMETRICO ROTATIVO ENCHEDEIRA TOPDOWN",
-      "equipamento": "ENCHEDEIRA TOP DOWN",
-      "falhas": 2,
-      "horas": 1.0167,
-      "por_turno": {
-        "1": {
-          "horas": 0.6333,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.3833,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-13",
-          "inicio": "08:20",
-          "fim": "08:58",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.6333,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "manutenção do bico 2"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "17:22",
-          "fim": "17:45",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.3833,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "troca do pistão "
         }
       ]
     }
@@ -4210,6 +4274,40 @@
       ]
     },
     {
+      "tag": "31191",
+      "componente": "CONJUNTO ABRIDOR DE EMBALAGEM MESPACK R1",
+      "equipamento": "MESPACK R1",
+      "falhas": 1,
+      "horas": 0.75,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.75,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "16:00",
+          "fim": "16:45",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.75,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "troca das ventosas ,mant nas ventosas e troca de mola do conjunto de acionamento de ventosas"
+        }
+      ]
+    },
+    {
       "tag": "30463",
       "componente": "CABEÇOTE SUPERIOR 60L2",
       "equipamento": "60L2",
@@ -4284,6 +4382,95 @@
           "horas": 0.25,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "troca de placa\najuste nos roletes primeira e segunda operação (altura e aperto"
+        }
+      ]
+    },
+    {
+      "tag": "ROBOTICA03",
+      "componente": "FALTA DE GRELHA R1",
+      "equipamento": "MESPACK R1",
+      "falhas": 6,
+      "horas": 0.7333,
+      "por_turno": {
+        "1": {
+          "horas": 0.2,
+          "falhas": 2
+        },
+        "2": {
+          "horas": 0.5333,
+          "falhas": 4
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "08:58",
+          "fim": "09:02",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "10:31",
+          "fim": "10:39",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "15:14",
+          "fim": "15:23",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "16:59",
+          "fim": "17:07",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "20:53",
+          "fim": "21:05",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.2,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "21:32",
+          "fim": "21:35",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
         }
       ]
     },
@@ -4434,94 +4621,15 @@
       ]
     },
     {
-      "tag": "INK11",
-      "componente": "INKJET RECRAVADEIRA 60L2",
-      "equipamento": "60L2",
-      "falhas": 2,
-      "horas": 0.3,
+      "tag": "TP-BJ11",
+      "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-11",
+      "equipamento": "MESPACK R1",
+      "falhas": 5,
+      "horas": 0.5,
       "por_turno": {
         "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.3,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-13",
-          "inicio": "18:15",
-          "fim": "18:25",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1667,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "falha no indjet"
-        },
-        {
-          "data": "2026-12-13",
-          "inicio": "21:00",
-          "fim": "21:08",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "defeito no pistão "
-        }
-      ]
-    },
-    {
-      "tag": "20393",
-      "componente": "MOTOR ELÉTRICO REDUTOR ESTEIRA TRANSPORTE DE FRASCOS ROTULADEIRA TOPDOWN",
-      "equipamento": "ENCHEDEIRA TOP DOWN",
-      "falhas": 1,
-      "horas": 0.25,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.25,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-13",
-          "inicio": "23:45",
-          "fim": "00:00",
-          "turno": 3,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.25,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "rearmado o motor da seladora de tampas"
-        }
-      ]
-    },
-    {
-      "tag": "20563",
-      "componente": "CONJUNTO DE FACAS MESPACK E ",
-      "equipamento": "MESPACK E",
-      "falhas": 1,
-      "horas": 0.25,
-      "por_turno": {
-        "1": {
-          "horas": 0.25,
-          "falhas": 1
+          "horas": 0.5,
+          "falhas": 5
         },
         "2": {
           "horas": 0.0,
@@ -4535,70 +4643,92 @@
       "ocorrencias": [
         {
           "data": "2026-12-13",
-          "inicio": "09:11",
-          "fim": "09:26",
+          "inicio": "06:50",
+          "fim": "06:55",
           "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.25,
-          "motivo": "AJUSTE DE FACA",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "20527",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK C ",
-      "equipamento": "MESPACK C",
-      "falhas": 3,
-      "horas": 0.2333,
-      "por_turno": {
-        "1": {
-          "horas": 0.1333,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.1,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-13",
-          "inicio": "13:45",
-          "fim": "13:50",
-          "turno": 1,
-          "departamento": "Mecânica",
+          "departamento": "Automação",
           "falhas": 1,
           "horas": 0.0833,
-          "motivo": "AJUSTE NAS PINÇAS",
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
           "obs": ""
         },
         {
           "data": "2026-12-13",
-          "inicio": "13:58",
-          "fim": "14:01",
+          "inicio": "08:28",
+          "fim": "08:31",
           "turno": 1,
-          "departamento": "Mecânica",
+          "departamento": "Automação",
           "falhas": 1,
           "horas": 0.05,
-          "motivo": "TROCA DE MOLA DAS PINÇAS",
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
           "obs": ""
         },
         {
           "data": "2026-12-13",
-          "inicio": "21:40",
-          "fim": "21:46",
-          "turno": 2,
-          "departamento": "Mecânica",
+          "inicio": "11:04",
+          "fim": "11:14",
+          "turno": 1,
+          "departamento": "Automação",
           "falhas": 1,
-          "horas": 0.1,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "horas": 0.1667,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
           "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "12:13",
+          "fim": "12:22",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-13",
+          "inicio": "12:48",
+          "fim": "12:51",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "INK07",
+      "componente": "INKJET MESPACK R1",
+      "equipamento": "MESPACK R1",
+      "falhas": 1,
+      "horas": 0.4167,
+      "por_turno": {
+        "1": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "2": {
+          "horas": 0.4167,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-13",
+          "inicio": "14:45",
+          "fim": "15:10",
+          "turno": 2,
+          "departamento": "Elétrica",
+          "falhas": 1,
+          "horas": 0.4167,
+          "motivo": "MANUTENÇÃO ELÉTRICA",
+          "obs": "no injekt "
         }
       ]
     }
@@ -4642,15 +4772,15 @@
     },
     {
       "mes": "dezembro",
-      "falhas": 1568
+      "falhas": 1567
     }
   ],
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 247.0833,
-      "horas_paradas": 26.3459,
-      "disponibilidade_pct": 89.3372,
-      "indisponibilidade_pct": 10.6628
+      "horas_paradas": 25.9626,
+      "disponibilidade_pct": 89.4924,
+      "indisponibilidade_pct": 10.5076
     },
     "departamentos": {
       "Elétrica": {
@@ -4667,9 +4797,9 @@
       },
       "Automação": {
         "horas_disponiveis": 82.3333,
-        "horas_paradas": 9.7626,
-        "disponibilidade_pct": 88.1426,
-        "indisponibilidade_pct": 11.8574
+        "horas_paradas": 9.3792,
+        "disponibilidade_pct": 88.6082,
+        "indisponibilidade_pct": 11.3918
       }
     }
   },
@@ -4677,12 +4807,12 @@
     "mes": "dezembro",
     "ano": 2026,
     "ate": "2026-12-13",
-    "falhas": 1568,
-    "horas_paradas": 274.9394,
+    "falhas": 1567,
+    "horas_paradas": 274.5561,
     "horas_disponiveis": 3034.7167,
-    "mtbf_min": 105.6037,
-    "disponibilidade_pct": 90.9402,
-    "indisponibilidade_pct": 9.0598,
+    "mtbf_min": 105.6858,
+    "disponibilidade_pct": 90.9528,
+    "indisponibilidade_pct": 9.0472,
     "meta_mtbf": 300,
     "status": "abaixo"
   }
