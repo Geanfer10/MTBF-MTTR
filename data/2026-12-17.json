@@ -1,26 +1,26 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-18T17:42",
+  "updated_at": "2026-12-18T17:58",
   "meta_mtbf": 300,
   "dias_parados": 0,
   "equip": [
     {
       "name": "MESPACK R2",
-      "horas": 10.8167,
+      "horas": 10.3833,
       "horas_disponiveis": 21.9833,
-      "falhas": 46,
+      "falhas": 43,
       "por_turno": {
         "1": {
           "horas": 4.8833,
           "falhas": 20
         },
         "2": {
-          "horas": 2.4167,
-          "falhas": 18
+          "horas": 2.3833,
+          "falhas": 17
         },
         "3": {
-          "horas": 3.5167,
-          "falhas": 8
+          "horas": 3.1167,
+          "falhas": 6
         }
       },
       "ocorrencias": [
@@ -34,8 +34,8 @@
           "horas": 0.2333,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "ajuste no carro movel",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -47,8 +47,8 @@
           "horas": 0.1167,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -60,21 +60,8 @@
           "horas": 2.0833,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "ajuste na pinça da água móvel, ajuste na pinça da régua fixa, foi realizado a solda no bico 2,troca do rolamento do came do bico dosador troca do \nparafuso de a",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "04:17",
-          "fim": "04:28",
-          "turno": 3,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.1833,
-          "motivo": "ROBO EMPILHADOR EM FALHA",
-          "obs": "falta de base no robô ",
-          "tag": "",
-          "componente": "ROBO EMPILHADOR EM FALHA"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -86,21 +73,8 @@
           "horas": 0.25,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "ajuste de pinças ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "05:12",
-          "fim": "05:25",
-          "turno": 3,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.2167,
-          "motivo": "ROBO EMPILHADOR EM FALHA",
-          "obs": "falta de base no robo",
-          "tag": "",
-          "componente": "ROBO EMPILHADOR EM FALHA"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -112,8 +86,8 @@
           "horas": 0.2333,
           "motivo": "QUEBRA DE CORRENTE",
           "obs": "",
-          "tag": "",
-          "componente": "QUEBRA DE CORRENTE"
+          "tag": "31878",
+          "componente": "CORRENTE ESTEIRA TRANSPORTE CADENA TP-BJ-10"
         },
         {
           "data": "2026-12-17",
@@ -125,8 +99,8 @@
           "horas": 0.35,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "troca do suporte de ventosa do robô encaixotamento ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "32238",
+          "componente": "CONJUNTO DE SUPORTE VENTOSA ROBO ENCAIXOTAMENTO VEGETAIS LADO ESQUERDO"
         },
         {
           "data": "2026-12-17",
@@ -138,7 +112,7 @@
           "horas": 0.2167,
           "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
           "obs": "",
-          "tag": "",
+          "tag": "FEL01",
           "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS"
         },
         {
@@ -151,8 +125,8 @@
           "horas": 0.0833,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "ajuste na pinça ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -164,7 +138,7 @@
           "horas": 0.1667,
           "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
           "obs": "",
-          "tag": "",
+          "tag": "FEL01",
           "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS"
         },
         {
@@ -177,8 +151,8 @@
           "horas": 0.05,
           "motivo": "AJUSTE NO BICO DE DOSAGEM",
           "obs": "ajuste no pico de pato 2 e 3",
-          "tag": "",
-          "componente": "AJUSTE NO BICO DE DOSAGEM"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -190,8 +164,8 @@
           "horas": 0.2333,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -203,7 +177,7 @@
           "horas": 0.05,
           "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
           "obs": "",
-          "tag": "",
+          "tag": "FEL01",
           "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS"
         },
         {
@@ -216,8 +190,8 @@
           "horas": 0.0667,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -229,8 +203,8 @@
           "horas": 0.15,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -242,7 +216,7 @@
           "horas": 0.0833,
           "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
           "obs": "",
-          "tag": "",
+          "tag": "FEL01",
           "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS"
         },
         {
@@ -255,8 +229,8 @@
           "horas": 0.0667,
           "motivo": "BASE PRESA NAS CADENAS E TRANSFERIDORES",
           "obs": "",
-          "tag": "",
-          "componente": "BASE PRESA NAS CADENAS E TRANSFERIDORES"
+          "tag": "TP-BJ9",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-9"
         },
         {
           "data": "2026-12-17",
@@ -268,8 +242,8 @@
           "horas": 0.1167,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -281,8 +255,8 @@
           "horas": 1.0833,
           "motivo": "AGUARDANDO MECÂNICO",
           "obs": "",
-          "tag": "",
-          "componente": "AGUARDANDO MECÂNICO"
+          "tag": "MECANICA01",
+          "componente": "AGUARDANDO MECANICO"
         },
         {
           "data": "2026-12-17",
@@ -294,8 +268,8 @@
           "horas": 0.5333,
           "motivo": "MANUTENÇÃO MECÂNICA",
           "obs": "serviço de solda na bandeja ",
-          "tag": "",
-          "componente": "MANUTENÇÃO MECÂNICA"
+          "tag": "MP08",
+          "componente": "MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -307,8 +281,8 @@
           "horas": 0.15,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -320,8 +294,8 @@
           "horas": 0.05,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -333,8 +307,8 @@
           "horas": 0.05,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -346,8 +320,8 @@
           "horas": 1.0,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "ajuste de pinça ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -359,8 +333,8 @@
           "horas": 0.0333,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -372,8 +346,8 @@
           "horas": 0.35,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "ajuste na pinça ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -385,8 +359,8 @@
           "horas": 0.1167,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -398,8 +372,8 @@
           "horas": 0.2167,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "Mateus ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -411,8 +385,8 @@
           "horas": 0.1,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "Mateus ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -424,8 +398,8 @@
           "horas": 0.2167,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -437,8 +411,8 @@
           "horas": 0.1,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "Mateus ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -450,8 +424,8 @@
           "horas": 0.2333,
           "motivo": "MANUTENÇÃO ELÉTRICA",
           "obs": "falha do videojet ",
-          "tag": "",
-          "componente": "MANUTENÇÃO ELÉTRICA"
+          "tag": "INK08",
+          "componente": "INKJET MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -463,8 +437,8 @@
           "horas": 0.4,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "Mateus ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -476,21 +450,8 @@
           "horas": 0.1,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "Mateus ",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "18:05",
-          "fim": "18:07",
-          "turno": 2,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "ALARME DE PRESSÃO DO LUBRIFICADOR",
-          "obs": "",
-          "tag": "",
-          "componente": "ALARME DE PRESSÃO DO LUBRIFICADOR"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -502,8 +463,8 @@
           "horas": 0.1333,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -515,8 +476,8 @@
           "horas": 0.1,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -528,8 +489,8 @@
           "horas": 0.15,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -541,8 +502,8 @@
           "horas": 0.0833,
           "motivo": "BICO DOSADOR ENTUPIDO",
           "obs": "bico 2",
-          "tag": "",
-          "componente": "BICO DOSADOR ENTUPIDO"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -554,8 +515,8 @@
           "horas": 0.15,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -567,8 +528,8 @@
           "horas": 0.0667,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -580,8 +541,8 @@
           "horas": 0.05,
           "motivo": "BANDEJA ACAVALADA SOBRE A OUTRA",
           "obs": "",
-          "tag": "",
-          "componente": "BANDEJA ACAVALADA SOBRE A OUTRA"
+          "tag": "TP-BJ7",
+          "componente": "ESTEIRA DE TRANSPORTE CADENA TP-BJ-7"
         },
         {
           "data": "2026-12-17",
@@ -593,8 +554,8 @@
           "horas": 0.1333,
           "motivo": "FALTA DE GRELHA (BANDEJA)",
           "obs": "",
-          "tag": "",
-          "componente": "FALTA DE GRELHA (BANDEJA)"
+          "tag": "ROBOTICA04",
+          "componente": "FALTA DE GRELHA R2"
         },
         {
           "data": "2026-12-17",
@@ -606,8 +567,8 @@
           "horas": 0.0333,
           "motivo": "BICO DOSADOR ENTUPIDO",
           "obs": "bico 1",
-          "tag": "",
-          "componente": "BICO DOSADOR ENTUPIDO"
+          "tag": "31411",
+          "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2"
         },
         {
           "data": "2026-12-17",
@@ -619,8 +580,8 @@
           "horas": 0.2,
           "motivo": "AJUSTE NAS PINÇAS",
           "obs": "",
-          "tag": "",
-          "componente": "AJUSTE NAS PINÇAS"
+          "tag": "31407",
+          "componente": "CONJUNTO CARRO MOVEL MESPACK R2"
         }
       ]
     },
@@ -2382,8 +2343,8 @@
   "turnos": {
     "Automação": {
       "1": 8.6833,
-      "2": 0.75,
-      "3": 2.2667
+      "2": 0.7167,
+      "3": 1.8667
     },
     "Elétrica": {
       "1": 2.8333,
@@ -2397,6 +2358,216 @@
     }
   },
   "top_falhas": [
+    {
+      "tag": "31407",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 17,
+      "horas": 3.85,
+      "por_turno": {
+        "1": {
+          "horas": 1.4333,
+          "falhas": 3
+        },
+        "2": {
+          "horas": 1.7333,
+          "falhas": 11
+        },
+        "3": {
+          "horas": 0.6833,
+          "falhas": 3
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "00:16",
+          "fim": "00:30",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste no carro movel"
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "04:24",
+          "fim": "04:39",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.25,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste de pinças "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:12",
+          "fim": "08:17",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "ajuste na pinça "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "13:11",
+          "fim": "14:11",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 1.0,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "ajuste de pinça "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "13:29",
+          "fim": "13:50",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.35,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "ajuste na pinça "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "15:08",
+          "fim": "15:21",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "15:54",
+          "fim": "16:00",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "16:02",
+          "fim": "16:15",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "16:23",
+          "fim": "16:29",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "16:54",
+          "fim": "17:18",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.4,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "17:26",
+          "fim": "17:32",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "19:14",
+          "fim": "19:22",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "19:50",
+          "fim": "19:56",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:25",
+          "fim": "20:34",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:43",
+          "fim": "20:52",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:53",
+          "fim": "20:57",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "22:55",
+          "fim": "23:07",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        }
+      ]
+    },
     {
       "tag": "ROBOTICA01",
       "componente": "ESTEIRÃO PARADO MESPACK E",
@@ -2891,6 +3062,272 @@
           "falhas": 1,
           "horas": 0.0667,
           "motivo": "ESTEIRÃO PARADO (AUTOMAÇÃO)",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "ROBOTICA04",
+      "componente": "FALTA DE GRELHA R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 11,
+      "horas": 1.2167,
+      "por_turno": {
+        "1": {
+          "horas": 0.85,
+          "falhas": 8
+        },
+        "2": {
+          "horas": 0.25,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 0.1167,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "00:35",
+          "fim": "00:42",
+          "turno": 3,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:44",
+          "fim": "08:58",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:44",
+          "fim": "09:48",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:57",
+          "fim": "10:06",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "10:58",
+          "fim": "11:05",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "12:17",
+          "fim": "12:26",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "12:35",
+          "fim": "12:38",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "12:49",
+          "fim": "12:52",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "13:16",
+          "fim": "13:18",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "15:00",
+          "fim": "15:07",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "21:14",
+          "fim": "21:22",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "FEL01",
+      "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+      "equipamento": "MESPACK R1",
+      "falhas": 9,
+      "horas": 0.9167,
+      "por_turno": {
+        "1": {
+          "horas": 0.9167,
+          "falhas": 9
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "07:52",
+          "fim": "08:01",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "07:52",
+          "fim": "08:05",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:16",
+          "fim": "08:25",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:17",
+          "fim": "08:27",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:21",
+          "fim": "09:23",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:22",
+          "fim": "09:25",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "10:16",
+          "fim": "10:18",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "10:16",
+          "fim": "10:21",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "11:09",
+          "fim": "11:11",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
           "obs": ""
         }
       ]
@@ -3063,80 +3500,136 @@
       ]
     },
     {
-      "tag": "FEL01",
-      "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
-      "equipamento": "MESPACK R1",
-      "falhas": 5,
-      "horas": 0.4,
+      "tag": "31314",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK F",
+      "equipamento": "MESPACK F",
+      "falhas": 4,
+      "horas": 0.3833,
       "por_turno": {
         "1": {
-          "horas": 0.4,
-          "falhas": 5
+          "horas": 0.0667,
+          "falhas": 1
         },
         "2": {
           "horas": 0.0,
           "falhas": 0
         },
         "3": {
-          "horas": 0.0,
-          "falhas": 0
+          "horas": 0.3167,
+          "falhas": 3
         }
       },
       "ocorrencias": [
         {
           "data": "2026-12-17",
-          "inicio": "07:52",
-          "fim": "08:01",
-          "turno": 1,
-          "departamento": "Automação",
+          "inicio": "02:21",
+          "fim": "02:27",
+          "turno": 3,
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.15,
-          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "horas": 0.1,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
           "obs": ""
         },
         {
           "data": "2026-12-17",
-          "inicio": "08:16",
-          "fim": "08:25",
-          "turno": 1,
-          "departamento": "Automação",
+          "inicio": "04:08",
+          "fim": "04:16",
+          "turno": 3,
+          "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.15,
-          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "horas": 0.1333,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
           "obs": ""
         },
         {
           "data": "2026-12-17",
-          "inicio": "09:21",
-          "fim": "09:23",
+          "inicio": "04:44",
+          "fim": "04:49",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "06:54",
+          "fim": "06:58",
           "turno": 1,
-          "departamento": "Automação",
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "polimento da placa do cabeçote 4"
+        }
+      ]
+    },
+    {
+      "tag": "31411",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 4,
+      "horas": 2.25,
+      "por_turno": {
+        "1": {
+          "horas": 0.05,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 0.1167,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 2.0833,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "01:45",
+          "fim": "03:50",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 2.0833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste na pinça da água móvel, ajuste na pinça da régua fixa, foi realizado a solda no bico 2,troca do rolamento do came do bico dosador troca do \nparafuso de a"
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:27",
+          "fim": "08:30",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": "ajuste no pico de pato 2 e 3"
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:36",
+          "fim": "20:41",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": "bico 2"
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "21:40",
+          "fim": "21:42",
+          "turno": 2,
+          "departamento": "Mecânica",
           "falhas": 1,
           "horas": 0.0333,
-          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "10:16",
-          "fim": "10:18",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "11:09",
-          "fim": "11:11",
-          "turno": 1,
-          "departamento": "Automação",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
-          "obs": ""
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": "bico 1"
         }
       ]
     },
@@ -3208,73 +3701,6 @@
       ]
     },
     {
-      "tag": "31314",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK F",
-      "equipamento": "MESPACK F",
-      "falhas": 4,
-      "horas": 0.3833,
-      "por_turno": {
-        "1": {
-          "horas": 0.0667,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.3167,
-          "falhas": 3
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "02:21",
-          "fim": "02:27",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "04:08",
-          "fim": "04:16",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.1333,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "04:44",
-          "fim": "04:49",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "06:54",
-          "fim": "06:58",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "polimento da placa do cabeçote 4"
-        }
-      ]
-    },
-    {
       "tag": "20552",
       "componente": "SISTEMA DE DOSAGEM BICOS MESPACK D",
       "equipamento": "MESPACK D",
@@ -3340,174 +3766,6 @@
           "obs": ""
         }
       ]
-    },
-    {
-      "tag": "20567",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK E ",
-      "equipamento": "MESPACK E",
-      "falhas": 3,
-      "horas": 2.1667,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 2.1667,
-          "falhas": 3
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "14:50",
-          "fim": "15:29",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.65,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "vários ajustes "
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "18:55",
-          "fim": "20:05",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 1.1667,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "18:57",
-          "fim": "19:18",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.35,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste nas ventosas e pinças"
-        }
-      ]
-    },
-    {
-      "tag": "ELETRICA01",
-      "componente": "AGUARDANDO ELETRICA",
-      "equipamento": "MESPACK B",
-      "falhas": 3,
-      "horas": 0.2833,
-      "por_turno": {
-        "1": {
-          "horas": 0.1,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.1833,
-          "falhas": 2
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "00:54",
-          "fim": "01:03",
-          "turno": 3,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.15,
-          "motivo": "AGUARDANDO ELETRICISTA",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "11:10",
-          "fim": "11:16",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1,
-          "motivo": "AGUARDANDO ELETRICISTA",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "23:17",
-          "fim": "23:19",
-          "turno": 3,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.0333,
-          "motivo": "AGUARDANDO ELETRICISTA",
-          "obs": ""
-        }
-      ]
-    },
-    {
-      "tag": "32299",
-      "componente": "CONJUNTO CARRO MOVEL MESPACK G",
-      "equipamento": "MESPACK G",
-      "falhas": 3,
-      "horas": 0.2167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.0667,
-          "falhas": 1
-        },
-        "3": {
-          "horas": 0.15,
-          "falhas": 2
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "00:30",
-          "fim": "00:35",
-          "turno": 3,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "falha de movimentação da máquina "
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "04:27",
-          "fim": "04:31",
-          "turno": 3,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "16:25",
-          "fim": "16:29",
-          "turno": 2,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.0667,
-          "motivo": "AJUSTE NO GUIA DE EMBALAGEM",
-          "obs": ""
-        }
-      ]
     }
   ],
   "parada_componentes": [
@@ -3542,6 +3800,272 @@
           "horas": 4.1667,
           "motivo": "ESTEIRÃO PARADO (AUTOMAÇÃO)",
           "obs": "falha no encolder do eixo A6 do robo 1"
+        }
+      ]
+    },
+    {
+      "tag": "31407",
+      "componente": "CONJUNTO CARRO MOVEL MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 17,
+      "horas": 3.85,
+      "por_turno": {
+        "1": {
+          "horas": 1.4333,
+          "falhas": 3
+        },
+        "2": {
+          "horas": 1.7333,
+          "falhas": 11
+        },
+        "3": {
+          "horas": 0.6833,
+          "falhas": 3
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "00:16",
+          "fim": "00:30",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste no carro movel"
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "04:24",
+          "fim": "04:39",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.25,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste de pinças "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:12",
+          "fim": "08:17",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "ajuste na pinça "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "13:11",
+          "fim": "14:11",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 1.0,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "ajuste de pinça "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "13:29",
+          "fim": "13:50",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.35,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "ajuste na pinça "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "15:08",
+          "fim": "15:21",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "15:54",
+          "fim": "16:00",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "16:02",
+          "fim": "16:15",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "16:23",
+          "fim": "16:29",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "16:54",
+          "fim": "17:18",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.4,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "17:26",
+          "fim": "17:32",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": "Mateus "
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "19:14",
+          "fim": "19:22",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "19:50",
+          "fim": "19:56",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:25",
+          "fim": "20:34",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:43",
+          "fim": "20:52",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:53",
+          "fim": "20:57",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "22:55",
+          "fim": "23:07",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.2,
+          "motivo": "AJUSTE NAS PINÇAS",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "MECANICA01",
+      "componente": "AGUARDANDO MECANICO",
+      "equipamento": "MESPACK B",
+      "falhas": 3,
+      "horas": 3.4667,
+      "por_turno": {
+        "1": {
+          "horas": 1.0833,
+          "falhas": 1
+        },
+        "2": {
+          "horas": 2.2667,
+          "falhas": 1
+        },
+        "3": {
+          "horas": 0.1167,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "01:53",
+          "fim": "02:00",
+          "turno": 3,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "11:20",
+          "fim": "12:25",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 1.0833,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "17:45",
+          "fim": "20:01",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 2.2667,
+          "motivo": "AGUARDANDO MECÂNICO",
+          "obs": "aguardando mecânico em serviço mespack G"
         }
       ]
     },
@@ -3978,47 +4502,69 @@
       ]
     },
     {
-      "tag": "MECANICA01",
-      "componente": "AGUARDANDO MECANICO",
-      "equipamento": "MESPACK B",
-      "falhas": 2,
-      "horas": 2.3833,
+      "tag": "31411",
+      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 4,
+      "horas": 2.25,
       "por_turno": {
         "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 2.2667,
+          "horas": 0.05,
           "falhas": 1
         },
-        "3": {
+        "2": {
           "horas": 0.1167,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 2.0833,
           "falhas": 1
         }
       },
       "ocorrencias": [
         {
           "data": "2026-12-17",
-          "inicio": "01:53",
-          "fim": "02:00",
+          "inicio": "01:45",
+          "fim": "03:50",
           "turno": 3,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 0.1167,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": ""
+          "horas": 2.0833,
+          "motivo": "MANUTENÇÃO MECÂNICA",
+          "obs": "ajuste na pinça da água móvel, ajuste na pinça da régua fixa, foi realizado a solda no bico 2,troca do rolamento do came do bico dosador troca do \nparafuso de a"
         },
         {
           "data": "2026-12-17",
-          "inicio": "17:45",
-          "fim": "20:01",
+          "inicio": "08:27",
+          "fim": "08:30",
+          "turno": 1,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "AJUSTE NO BICO DE DOSAGEM",
+          "obs": "ajuste no pico de pato 2 e 3"
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "20:36",
+          "fim": "20:41",
           "turno": 2,
           "departamento": "Mecânica",
           "falhas": 1,
-          "horas": 2.2667,
-          "motivo": "AGUARDANDO MECÂNICO",
-          "obs": "aguardando mecânico em serviço mespack G"
+          "horas": 0.0833,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": "bico 2"
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "21:40",
+          "fim": "21:42",
+          "turno": 2,
+          "departamento": "Mecânica",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "BICO DOSADOR ENTUPIDO",
+          "obs": "bico 1"
         }
       ]
     },
@@ -4169,6 +4715,150 @@
       ]
     },
     {
+      "tag": "ROBOTICA04",
+      "componente": "FALTA DE GRELHA R2",
+      "equipamento": "MESPACK R2",
+      "falhas": 11,
+      "horas": 1.2167,
+      "por_turno": {
+        "1": {
+          "horas": 0.85,
+          "falhas": 8
+        },
+        "2": {
+          "horas": 0.25,
+          "falhas": 2
+        },
+        "3": {
+          "horas": 0.1167,
+          "falhas": 1
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "00:35",
+          "fim": "00:42",
+          "turno": 3,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:44",
+          "fim": "08:58",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.2333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:44",
+          "fim": "09:48",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0667,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:57",
+          "fim": "10:06",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "10:58",
+          "fim": "11:05",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "12:17",
+          "fim": "12:26",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "12:35",
+          "fim": "12:38",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "12:49",
+          "fim": "12:52",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "13:16",
+          "fim": "13:18",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "15:00",
+          "fim": "15:07",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1167,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "21:14",
+          "fim": "21:22",
+          "turno": 2,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1333,
+          "motivo": "FALTA DE GRELHA (BANDEJA)",
+          "obs": ""
+        }
+      ]
+    },
+    {
       "tag": "20552",
       "componente": "SISTEMA DE DOSAGEM BICOS MESPACK D",
       "equipamento": "MESPACK D",
@@ -4231,6 +4921,128 @@
           "falhas": 1,
           "horas": 0.1015,
           "motivo": "LIMPEZA ELETROVÁLVULA",
+          "obs": ""
+        }
+      ]
+    },
+    {
+      "tag": "FEL01",
+      "componente": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+      "equipamento": "MESPACK R1",
+      "falhas": 9,
+      "horas": 0.9167,
+      "por_turno": {
+        "1": {
+          "horas": 0.9167,
+          "falhas": 9
+        },
+        "2": {
+          "horas": 0.0,
+          "falhas": 0
+        },
+        "3": {
+          "horas": 0.0,
+          "falhas": 0
+        }
+      },
+      "ocorrencias": [
+        {
+          "data": "2026-12-17",
+          "inicio": "07:52",
+          "fim": "08:01",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "07:52",
+          "fim": "08:05",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.2167,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:16",
+          "fim": "08:25",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.15,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "08:17",
+          "fim": "08:27",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.1667,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:21",
+          "fim": "09:23",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "09:22",
+          "fim": "09:25",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.05,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "10:16",
+          "fim": "10:18",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "10:16",
+          "fim": "10:21",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0833,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
+          "obs": ""
+        },
+        {
+          "data": "2026-12-17",
+          "inicio": "11:09",
+          "fim": "11:11",
+          "turno": 1,
+          "departamento": "Automação",
+          "falhas": 1,
+          "horas": 0.0333,
+          "motivo": "FALHA DE COMUNICAÇÃO ENTRE AS LINHAS",
           "obs": ""
         }
       ]
@@ -4445,175 +5257,6 @@
           "obs": ""
         }
       ]
-    },
-    {
-      "tag": "31905",
-      "componente": "PISTÃO DE TRAVAMENTO DE BANDEJA ESTEIRA DE TRANSPORTE CADENA TP-BJ-9",
-      "equipamento": "MESPACK R1",
-      "falhas": 1,
-      "horas": 0.5,
-      "por_turno": {
-        "1": {
-          "horas": 0.5,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "11:27",
-          "fim": "11:57",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.5,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "ajuste no pistão da cadena 9"
-        }
-      ]
-    },
-    {
-      "tag": "MP09",
-      "componente": "MESPACK G",
-      "equipamento": "MESPACK G",
-      "falhas": 2,
-      "horas": 0.4333,
-      "por_turno": {
-        "1": {
-          "horas": 0.25,
-          "falhas": 1
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.1833,
-          "falhas": 1
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "04:01",
-          "fim": "04:12",
-          "turno": 3,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1833,
-          "motivo": "ESTEIRA ENTRADA DO TUNEL EM FALHA",
-          "obs": ""
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "13:52",
-          "fim": "14:07",
-          "turno": 1,
-          "departamento": "Mecânica",
-          "falhas": 1,
-          "horas": 0.25,
-          "motivo": "MANUTENÇÃO MECÂNICA",
-          "obs": "esteirão com travamento "
-        }
-      ]
-    },
-    {
-      "tag": "20556",
-      "componente": "CONJUNTO DESBOBINADOR MESPACK E ",
-      "equipamento": "MESPACK E",
-      "falhas": 2,
-      "horas": 0.4167,
-      "por_turno": {
-        "1": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "2": {
-          "horas": 0.4167,
-          "falhas": 2
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "14:45",
-          "fim": "14:50",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.0833,
-          "motivo": "LIMPEZA ELETROVÁLVULA",
-          "obs": "limpeza nas Eletro válvulas do perfurador "
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "19:35",
-          "fim": "19:55",
-          "turno": 2,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.3333,
-          "motivo": "LIMPEZA ELETROVÁLVULA",
-          "obs": "limpeza nas Eletro válvulas do perfurador "
-        }
-      ]
-    },
-    {
-      "tag": "20512",
-      "componente": "SISTEMA DE DOSAGEM BICOS MESPACK B",
-      "equipamento": "MESPACK B",
-      "falhas": 2,
-      "horas": 0.4,
-      "por_turno": {
-        "1": {
-          "horas": 0.4,
-          "falhas": 2
-        },
-        "2": {
-          "horas": 0.0,
-          "falhas": 0
-        },
-        "3": {
-          "horas": 0.0,
-          "falhas": 0
-        }
-      },
-      "ocorrencias": [
-        {
-          "data": "2026-12-17",
-          "inicio": "11:16",
-          "fim": "11:22",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.1,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "limpeza na eletrovalvula "
-        },
-        {
-          "data": "2026-12-17",
-          "inicio": "14:16",
-          "fim": "14:34",
-          "turno": 1,
-          "departamento": "Elétrica",
-          "falhas": 1,
-          "horas": 0.3,
-          "motivo": "MANUTENÇÃO ELÉTRICA",
-          "obs": "limpeza na eletrovalvula "
-        }
-      ]
     }
   ],
   "evolucao_mensal": [
@@ -4655,15 +5298,15 @@
     },
     {
       "mes": "dezembro",
-      "falhas": 2233
+      "falhas": 2230
     }
   ],
   "disponibilidade": {
     "geral": {
       "horas_disponiveis": 236.05,
-      "horas_paradas": 40.8849,
-      "disponibilidade_pct": 82.6796,
-      "indisponibilidade_pct": 17.3204
+      "horas_paradas": 40.4515,
+      "disponibilidade_pct": 82.8632,
+      "indisponibilidade_pct": 17.1368
     },
     "departamentos": {
       "Elétrica": {
@@ -4680,9 +5323,9 @@
       },
       "Automação": {
         "horas_disponiveis": 83.9667,
-        "horas_paradas": 11.7,
-        "disponibilidade_pct": 86.0659,
-        "indisponibilidade_pct": 13.9341
+        "horas_paradas": 11.2667,
+        "disponibilidade_pct": 86.582,
+        "indisponibilidade_pct": 13.418
       }
     }
   },
@@ -4690,12 +5333,12 @@
     "mes": "dezembro",
     "ano": 2026,
     "ate": "2026-12-17",
-    "falhas": 2233,
-    "horas_paradas": 409.9006,
-    "horas_disponiveis": 4022.5333,
-    "mtbf_min": 97.0703,
-    "disponibilidade_pct": 89.8099,
-    "indisponibilidade_pct": 10.1901,
+    "falhas": 2230,
+    "horas_paradas": 409.4673,
+    "horas_disponiveis": 4015.5333,
+    "mtbf_min": 97.0242,
+    "disponibilidade_pct": 89.8029,
+    "indisponibilidade_pct": 10.1971,
     "meta_mtbf": 300,
     "status": "abaixo"
   }
